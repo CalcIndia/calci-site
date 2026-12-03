@@ -24,8 +24,6 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Course","name":"CalC Trading Academy","description":"Free trading course in 3 levels: 25 animated Amateur lessons on past Nifty and Crude Oil Mini charts, 35 Pro and 29 Legend chapters, calculators and a practice room with every indicator. Education only, not advice.","provider":{"@type":"Organization","name":"CalC","sameAs":"https://calci.co.in/"},"isAccessibleForFree":true,"inLanguage":"en-IN"}</script>
 </head>
 <body>
-
-
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap">
 <style>
@@ -352,6 +350,35 @@ svg.plot .ax{font-size:11px;fill:var(--muted);font-family:var(--mono)}svg.plot .
 .patgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:10px}
 .pat{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:8px;display:flex;flex-direction:column;gap:4px;font-size:13.5px}
 .chap-nav .btn{max-width:100%;white-space:normal;text-align:left}
+/* ---------- glossary ---------- */
+abbr.jg{text-decoration:none;border-bottom:1.5px dotted color-mix(in srgb,var(--accent) 70%,var(--muted));cursor:help;border-radius:2px}
+abbr.jg:hover,abbr.jg:focus{background:color-mix(in srgb,var(--accent) 14%,transparent);outline:none}
+.jg-tip{position:fixed;z-index:9999;background:var(--ink);color:var(--bg);font-size:13.5px;line-height:1.45;padding:9px 12px;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.25);pointer-events:none;font-weight:400;text-transform:none;letter-spacing:0}
+.gl-tools{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:4px 0 10px}
+.gl-tools input{flex:1;min-width:220px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);font-size:15px}
+.gl-list{margin:0}
+.gl-letter{font-family:var(--display);font-size:20px;margin:18px 0 6px;color:var(--accent);border-bottom:1px solid var(--line);padding-bottom:4px}
+.gl-row{display:grid;grid-template-columns:220px 1fr;gap:4px 16px;padding:7px 0;border-bottom:1px dashed var(--line)}
+.gl-row dt{font-weight:700}.gl-row dd{margin:0;line-height:1.5}
+@media (max-width:640px){.gl-row{grid-template-columns:1fr}}
+/* ---------- chart walkthroughs ---------- */
+.walk{background:var(--surface2);border:1px solid var(--line);border-radius:14px;padding:14px;margin:18px 0;display:flex;flex-direction:column;gap:10px}
+.walk-head h2{margin:4px 0 0;font-size:clamp(17px,2.2vw,21px)}
+.walk-tag{font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+.walk-screen{position:relative;border-radius:10px;overflow:hidden;background:#0b0f14}
+.walk-cv{display:block;width:100%;height:380px}
+.walk-day{padding:7px 12px 0;font:600 11.5px/1.3 var(--mono, monospace);color:#8b98a6}
+.walk-cap{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px 14px;min-height:96px}
+.walk-of{font-size:12px;color:var(--muted);font-weight:600}
+.walk-text{margin:4px 0 0;line-height:1.6;font-size:15px}
+.walk-ctl{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.walk-ctl .btn{border:1px solid var(--line);background:var(--surface);border-radius:9px;padding:7px 14px;font-weight:600;font-size:14px;color:var(--ink)}
+.walk-ctl .btn.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.walk-ctl .btn:disabled{opacity:.45}
+.walk-dots{display:flex;gap:6px;margin-left:auto}
+.walk-dots button{width:11px;height:11px;border-radius:50%;border:1px solid var(--line);background:var(--surface);padding:0}
+.walk-dots button.on{background:var(--accent);border-color:var(--accent)}
+@media (max-width:640px){.walk{padding:10px}.walk-day{font-size:10.5px}.walk-text{font-size:14.5px}.walk-dots{margin-left:0;width:100%}}
 </style>
 
 <div class="wrap">
@@ -359,7 +386,7 @@ svg.plot .ax{font-size:11px;fill:var(--muted);font-family:var(--mono)}svg.plot .
     <button class="btn menu-btn" id="menuBtn" aria-label="Open course menu">☰</button>
     <a class="acad-brand" href="#home"><span class="logo">CalC</span><span class="brand-t">Trading Academy</span></a>
     <span class="spacer"></span>
-    <a class="note top-link" href="/">← All calculators</a>
+    <a class="note top-link" href="https://calci.co.in/">← calci.co.in</a>
     <button class="btn theme-btn" id="themeBtn" aria-label="Switch dark or light mode">◐ Theme</button>
   </header>
   <div class="disc" role="note"><b>Education only.</b> CalC is not registered with SEBI as an investment adviser or research analyst. Nothing here is a recommendation to buy or sell. Market data shown is at least 30 days old. Trading in futures and options is very risky: SEBI found about 9 in 10 individual F&amp;O traders lost money in FY25 and FY26.</div>
@@ -408,11 +435,14 @@ svg.plot .ax{font-size:11px;fill:var(--muted);font-family:var(--mono)}svg.plot .
     <div class="levels" id="homeLevels"></div>
     <section class="panel how"><h2>How this course works</h2><ol>
       <li><b>Amateur</b> has 25 animated lessons on real Crude Oil Mini and Nifty charts, a strategy library and a trade checklist.</li>
-      <li><b>Pro</b> and <b>Legend</b> have written chapters with diagrams and calculators you can play with.</li>
+      <li><b>Pro</b> and <b>Legend</b> have in-depth chapters with diagrams, calculators and step-by-step chart walkthroughs on real past days.</li>
+      <li>Not sure what a word means? Words with a dotted underline explain themselves when you hover or tap, and <b>Trading words A–Z</b> in the menu lists them all.</li>
       <li>All chapters are open: read in order or jump to what you need. A tick marks chapters you have read.</li><li>The <b>Practice room</b> (in every level's menu) replays real Crude Oil Mini and Nifty days candle by candle. Pick a random day, switch on any indicator from the course, decide call, put or skip, and see what really happened.</li>
       <li>Nothing here is advice. Use the tools to learn and to check your own ideas, with small size.</li></ol></section>
   </section>
   <section id="view-chapter" class="view" hidden><article class="chap" id="chapBody"></article></section>
+  <section id="view-glossary" class="view" hidden><div class="chap"><div class="chap-head"><span class="chip">All levels</span><h1>Trading words A–Z</h1><p class="chap-intro">Every trading word used in this course, in plain English. In the lessons, words with a dotted underline show their meaning when you hover over them or tap them.</p></div>
+    <div class="gl-tools"><input id="glSearch" type="search" placeholder="Search a word, e.g. VWAP, theta, drawdown" aria-label="Search trading words"><span class="note" id="glCount"></span></div><dl class="gl-list" id="glList"></dl></div></section>
   <section id="view-exam" class="view" hidden><div class="chap"><div class="chap-head" id="examHead"></div><div id="examCert" hidden></div><div id="examBody"></div></div></section>
   <!-- STRATEGIES -->
   <section id="view-strategies" class="view" hidden>
@@ -3032,7 +3062,7 @@ function lvProgress(lv){const L=chList(lv);return {done:L.filter(c=>passed(c.id)
 
 /* ---------- sidebar ---------- */
 function buildSide(){const s=$('#acadSide');const cur=ACAD.cur||{};
-  let h=`<button class="side-home ${cur.v==='home'?'on':''}" data-go="home">🏠 Academy home</button>`;
+  let h=`<button class="side-home ${cur.v==='home'?'on':''}" data-go="home">🏠 Academy home</button><button class="side-home ${cur.v==='glossary'?'on':''}" data-go="glossary">📖 Trading words A–Z</button>`;
   for(const L of LEVELS){const open=ACAD.st.open===L.id;const p=lvProgress(L.id);
     h+=`<div class="lvl ${open?'open':''}"><button class="lvl-head" data-lvl="${L.id}" aria-expanded="${open}"><span class="lvl-name">${L.name}</span><span class="lvl-prog">${p.done}/${p.total}</span><span class="chev">${open?'▾':'▸'}</span></button>`;
     if(open){h+='<div class="lvl-body">';
@@ -3053,13 +3083,14 @@ function hideAll(){document.querySelectorAll('.view').forEach(s=>{s.hidden=true;
 
 /* ---------- routing ---------- */
 function goView(v,lv){if(v==='home'){hideAll();$('#view-home').hidden=false;renderHome();setCur({v:'home'});location.hash='home';return}
-  lv=lv||ACAD.st.open||'amateur';hideAll();showView(v);ACAD.st.open=lv;acadSave();setCur({v,lv})}
+  if(v==='glossary'){hideAll();$('#view-glossary').hidden=false;renderGlossary();setCur({v:'glossary'});location.hash='glossary';return}
+  lv=lv||ACAD.st.open||'amateur';hideAll();showView(v);ACAD.st.open=lv;acadSave();setCur({v,lv});if(typeof glossStatic==='function')setTimeout(glossStatic,50)}
 function goChapter(lv,i){if(lv==='amateur'){hideAll();showView('lessons');openLesson(i,0);ACAD.st.open='amateur';setCur({v:'lesson',lv,i});return}
   hideAll();$('#view-chapter').hidden=false;renderChapter(lv,i);ACAD.st.open=lv;acadSave();setCur({v:'chapter',lv,i});location.hash=lv+'-'+(i+1)}
 function goExam(lv){hideAll();$('#view-exam').hidden=false;renderExam(lv);ACAD.st.open=lv;setCur({v:'exam',lv});location.hash=lv+'-final'}
 function routeHash(){const h=location.hash.replace('#','');let m;
   if(!h||h==='home')return goView('home');
-  if(['practice','checklist','strategies'].includes(h))return goView(h);
+  if(['practice','checklist','strategies','glossary'].includes(h))return goView(h);
   if((m=/^lesson-(\d+)$/.exec(h))){const i=clamp(+m[1]-1,0,LESSONS.length-1);return goChapter('amateur',unlocked('amateur',i)?i:0)}
   if((m=/^(pro|legend)-(\d+)$/.exec(h))){const lv=m[1],i=clamp(+m[2]-1,0,chList(lv).length-1);return goChapter(lv,unlocked(lv,i)?i:0)}
   goView('home')}
@@ -3261,6 +3292,273 @@ function buildIndPanel(){const host=$('#indPanel');if(!host)return;host.innerHTM
   host.querySelector('[data-iall]').addEventListener('click',()=>{Object.keys(IND).forEach(k=>IND[k]=!(k==='rsi'&&true)||IND[k]);IND.rsi=false;IND.rsi6040=true;try{localStorage.setItem('calc_ind',JSON.stringify(IND))}catch(e){}buildIndPanel();prRender()});
   host.querySelector('[data-inone]').addEventListener('click',()=>{Object.keys(IND).forEach(k=>IND[k]=false);IND.vwap=IND.ma9=IND.vol=true;try{localStorage.setItem('calc_ind',JSON.stringify(IND))}catch(e){}buildIndPanel();prRender()})}
 
+/* ================= GLOSSARY: plain meanings, shown on hover / tap ================= */
+const GLOSS=[
+['Candle','One bar on a chart that sums up a period (for example 5 minutes): where price opened, its highest and lowest point, and where it closed.',['candles','candlestick','candlesticks']],
+['Open','The first price traded in a period.',[]],
+['Close','The last price traded in a period. The most important price of a candle.',['closes','closing price']],
+['Wick','The thin line above or below a candle\'s body: prices reached but pushed back.',['wicks','shadow']],
+['Body','The thick part of a candle, between the open and the close.',[]],
+['Timeframe','How much time one candle covers: 5 minutes, 15 minutes, a day.',['timeframes']],
+['Volume','How many lots or shares were traded in a period. It shows how many people took part.',[]],
+['Relative volume','Volume compared with the usual volume for the same time of day. 3 means three times normal.',['RVOL']],
+['VWAP','Volume-Weighted Average Price: the day\'s average traded price, where busy prices count more. The day\'s "fair price".',[]],
+['Anchored VWAP','A VWAP that starts counting from a chosen event (a gap, a big high or low) instead of the day\'s open.',[]],
+['Moving average','The average of the last few closing prices, redrawn on every candle. It smooths out the noise.',['moving averages','average line']],
+['EMA','Exponential Moving Average: a moving average that gives more weight to the latest prices, so it reacts faster.',['EMAs']],
+['SMA','Simple Moving Average: the plain average of the last N closing prices.',[]],
+['RSI','Relative Strength Index: a 0–100 score of how one-sided recent price moves were. Above 70 = stretched up, below 30 = stretched down.',[]],
+['MACD','A momentum tool comparing a fast and a slow average of price. It shows whether the push behind a move is growing or fading.',[]],
+['Stochastic','A 0–100 tool showing where the close sits within the recent high–low range.',[]],
+['ADX','Average Directional Index: measures how strong a trend is (not its direction). Above about 25 = trending.',[]],
+['ATR','Average True Range: the typical size of one candle\'s full move. A ruler for "normal noise".',['Average True Range']],
+['Bollinger Bands','Lines drawn 2 standard deviations above and below a 20-candle average. They widen when the market is wild and narrow when it is calm.',['Bollinger']],
+['Keltner channel','Lines drawn a set number of ATRs above and below an EMA.',['Keltner channels','Keltner']],
+['Donchian channel','Lines at the highest high and lowest low of the last N candles. A close outside them is a breakout.',['Donchian']],
+['OBV','On-Balance Volume: a running total that adds volume on up candles and subtracts it on down candles.',['on-balance volume']],
+['Oscillator','An indicator that swings between fixed levels (like RSI from 0 to 100) to show momentum.',['oscillators']],
+['Indicator','A calculation drawn on a chart (like RSI or a moving average) to help read price.',['indicators']],
+['Momentum','The speed and force of a price move.',[]],
+['Divergence','When price makes a new high (or low) but an indicator like RSI does not. A sign the move is weakening.',['divergences']],
+['Overbought','Price has risen so far, so fast, that a pause or pullback becomes more likely. Not a guarantee.',[]],
+['Oversold','Price has fallen so far, so fast, that a bounce becomes more likely. Not a guarantee.',[]],
+['Trend','A sustained move in one direction: higher highs and higher lows (up) or lower highs and lower lows (down).',['trends','uptrend','downtrend','trending']],
+['Range','A period when price moves sideways between a ceiling and a floor.',['ranging','range-bound']],
+['Support','A price level where buyers have stopped falls before. Also called a floor.',[]],
+['Resistance','A price level where sellers have stopped rises before. Also called a ceiling.',[]],
+['Breakout','A candle closing outside a range or level, suggesting a new move has started.',['breakouts','breakdown']],
+['Fake breakout','A breakout that quickly falls back inside the range. Also called a false break.',['false breakout']],
+['Pullback','A short move against the trend before it continues. Also called a dip (in an uptrend).',['pullbacks','retracement']],
+['Reversal','When the trend changes direction.',['reversals']],
+['Swing high','A peak with lower highs on both sides.',['swing highs','swing low','swing lows']],
+['Break of structure','A close beyond the last swing point, showing the trend may be ending.',[]],
+['Gap','A jump between the previous close and the next open, with no trading in between.',['gaps','gap up','gap down']],
+['Opening range','The high and low of the first minutes of the day (often 15 or 30 minutes).',[]],
+['Pivot point','A level calculated from yesterday\'s high, low and close that many traders watch: (H + L + C) ÷ 3.',['pivot points','pivots','R1','S1']],
+['Fibonacci','Ratios (38.2%, 50%, 61.8%) traders use to mark how far a pullback might go.',['Fibonacci retracement']],
+['Volume profile','A chart of how much was traded at each price, drawn sideways.',[]],
+['Point of control','The price with the most trading volume in a session.',['POC']],
+['Value area','The price band holding about 70% of a session\'s volume.',[]],
+['Confluence','When several reasons (levels, indicators) point to the same price or direction.',[]],
+['Index','A number calculated from many share prices, such as Nifty 50 (50 big companies). The index itself is not traded.',['indices']],
+['Nifty','Nifty 50: India\'s main stock index made from 50 large companies on NSE.',['Nifty 50']],
+['Bank Nifty','An index of the biggest Indian bank stocks.',['Nifty Bank']],
+['India VIX','NSE\'s "fear gauge": the market\'s expected Nifty volatility over the next 30 days, worked out from option prices.',['VIX']],
+['GIFT Nifty','A Nifty contract traded overnight in GIFT City that hints at where Nifty may open.',[]],
+['Sensex','BSE\'s index of 30 large Indian companies.',[]],
+['F&O','Futures and Options: derivative contracts traded on exchanges.',[]],
+['Derivative','A contract whose value comes from something else, such as an index or a stock. Futures and options are derivatives.',['derivatives']],
+['Option','A contract giving the right (not the duty) to buy (call) or sell (put) at a set price before expiry.',['options']],
+['Call option','An option that gains value when the price goes up.',['call options','CALL','calls']],
+['Put option','An option that gains value when the price goes down.',['put options','PUT']],
+['Premium','The price of an option.',['premiums']],
+['Strike price','The fixed price written into an option contract.',['strike','strikes']],
+['Expiry','The date an option or futures contract ends.',['expiries','expiry day','expiration']],
+['Weekly expiry','Options that expire every week (Nifty\'s currently expire on Tuesdays). Check the exchange for the current day.',[]],
+['At the money','An option whose strike is closest to the current price.',['ATM']],
+['In the money','A call with a strike below the price (or a put with a strike above it). It already has value if it expired now.',['ITM']],
+['Out of the money','A call with a strike above the price (or a put with a strike below it). Cheaper, but worthless if the price doesn\'t get there.',['OTM']],
+['Intrinsic value','What an option would be worth if it expired right now.',[]],
+['Time value','The part of an option\'s price paid for the chance of further moves. It melts to zero by expiry.',[]],
+['Time decay','The daily loss in an option\'s value as time passes.',['decay']],
+['Greeks','Numbers that describe how an option\'s price reacts: delta, gamma, theta and vega.',['Greek']],
+['Delta','How much an option\'s price moves for a 1-point move in the market. About 0.5 at the money.',[]],
+['Gamma','How fast delta changes as the market moves. Highest at the money near expiry.',[]],
+['Theta','How much value an option loses per day from time passing.',[]],
+['Vega','How much an option\'s price changes when implied volatility moves 1 percentage point.',[]],
+['Volatility','How much and how fast prices move.',[]],
+['Implied volatility','The volatility built into option prices: the market\'s guess of future movement.',['IV']],
+['Historical volatility','How much prices actually moved in the past. Also called realised volatility.',['realised volatility']],
+['IV crush','The sharp fall in option prices after a big event, when implied volatility drops.',[]],
+['IV rank','Where today\'s implied volatility sits within its range over the past year (0 = lowest, 100 = highest).',[]],
+['Skew','When options at different strikes have different implied volatility. Index puts usually cost more than calls.',['put skew']],
+['Term structure','How implied volatility differs across expiry dates.',[]],
+['Black–Scholes','A famous formula that calculates a fair option price from price, strike, time, volatility and interest.',['Black-Scholes']],
+['Put-call parity','The fixed link between a call and a put at the same strike: Call − Put ≈ Futures − Strike.',[]],
+['Futures','A contract to buy or sell at an agreed price on a future date. Moves point-for-point with the index.',['future','futures contract']],
+['Lot size','The fixed number of units in one contract (for example, Nifty: 65 units).',['lot','lots']],
+['Margin','Money you deposit with the broker to hold a futures or option-selling position. A deposit, not the full cost.',[]],
+['Leverage','Controlling a large position with a small amount of money. It magnifies both gains and losses.',['leveraged']],
+['Mark-to-market','Daily settling of profit and loss on futures positions.',['MTM']],
+['Rollover','Closing a contract near expiry and opening the same position in the next month.',['rolling over']],
+['Basis','The gap between the futures price and the spot (index) price.',[]],
+['Open interest','The number of contracts still open. It shows how many positions exist, not how many trades happened.',['OI']],
+['Option chain','A table of all strikes for an expiry with their prices, volume and open interest.',[]],
+['PCR','Put-Call Ratio: total put open interest divided by total call open interest. A mood gauge.',['put-call ratio']],
+['Max pain','The strike where option buyers in total would lose the most at expiry. Weak evidence as a signal.',[]],
+['Long buildup','Price up and open interest up: new buyers entering.',[]],
+['Short buildup','Price down and open interest up: new sellers entering.',[]],
+['Short covering','Price up and open interest down: sellers buying back to exit.',[]],
+['Long unwinding','Price down and open interest down: buyers selling to exit.',[]],
+['Spread','Either (1) the gap between the best buy and sell price, or (2) an option strategy that buys one option and sells another.',['spreads','bid-ask spread','debit spread','credit spread']],
+['Bull call spread','Buy a call and sell a higher-strike call: cheaper, with capped profit.',[]],
+['Bear put spread','Buy a put and sell a lower-strike put: cheaper, with capped profit.',[]],
+['Straddle','Buying (or selling) a call and a put at the same strike: a bet on the size of a move, not its direction.',['straddles']],
+['Strangle','Like a straddle but with out-of-the-money strikes: cheaper, needs a bigger move.',['strangles']],
+['Iron condor','A range trade: sell a call spread and a put spread together. Profits if the price stays inside a band.',[]],
+['Covered call','Holding shares and selling a call against them for extra income, capping the upside.',[]],
+['Protective put','Buying a put to insure shares or futures you hold.',[]],
+['Collar','A protective put paid for by selling a call.',[]],
+['Hedge','A second position that gains when your main position loses, like insurance.',['hedging','hedged']],
+['Naked','Selling an option without a protective position. Risk can be unlimited.',['naked selling']],
+['Defined risk','A position whose maximum loss is known in advance.',[]],
+['Bid','The highest price a buyer is offering right now.',['bids']],
+['Ask','The lowest price a seller is accepting right now. Also called the offer.',['asks']],
+['Order book','The live list of buy and sell orders at each price. Also called market depth.',['market depth']],
+['Market order','An order to buy or sell immediately at the best available price.',['market orders']],
+['Limit order','An order to buy or sell only at your price or better.',['limit orders']],
+['Stop-loss','A planned exit price that limits your loss if the trade goes wrong.',['stop loss','stop','stops','stop-losses']],
+['Trailing stop','A stop that moves with the price to lock in profit.',['trailing stops','trail']],
+['Target','The planned exit price for taking profit.',['targets']],
+['Slippage','The difference between the price you expected and the price you actually got.',[]],
+['Liquidity','How easily you can buy or sell without moving the price. High liquidity = tight spreads.',['liquid','illiquid']],
+['Entry','The price where you get into a trade.',[]],
+['Long','A position that profits when the price rises.',['go long']],
+['Short','A position that profits when the price falls.',['shorts','short selling','go short']],
+['Square off','Closing a position.',[]],
+['Intraday','Opened and closed on the same day.',[]],
+['Swing trade','A trade held for a few days to a few weeks.',['swing trading']],
+['Scalping','Very short trades aiming for a few points each.',['scalp']],
+['Position sizing','Deciding how many lots or shares to trade so the loss at the stop is acceptable.',['position size']],
+['Risk-reward','How much you could gain compared with how much you could lose. 2:1 means the target is twice as far as the stop.',['reward-to-risk','risk/reward','reward ÷ risk']],
+['R-multiple','A trade\'s result measured in units of the risk taken. Stopped out = −1R; made twice the risk = +2R.',['R multiple','1R']],
+['Expectancy','The average profit or loss per trade over many trades. Positive expectancy = an edge.',[]],
+['Edge','A real, tested advantage that makes money on average after costs.',[]],
+['Win rate','The share of trades that make money.',['win-rate']],
+['Profit factor','Total profits divided by total losses. Above 1 means the strategy made money.',[]],
+['Drawdown','How far the account has fallen from its highest point.',['drawdowns','max drawdown','maximum drawdown']],
+['Risk of ruin','The chance of losing so much that you cannot continue trading.',[]],
+['Kelly criterion','A formula for the bet size that grows capital fastest. Professionals use half of it or less.',['Kelly','half Kelly']],
+['Sharpe ratio','Return above a safe rate divided by the ups and downs of returns. Higher = smoother returns.',['Sharpe']],
+['Sortino ratio','Like Sharpe, but only counts the downside swings.',['Sortino']],
+['Calmar ratio','Yearly return divided by the worst drawdown.',['Calmar','MAR']],
+['CAGR','Compound Annual Growth Rate: the steady yearly growth rate between two values.',[]],
+['Standard deviation','A measure of how spread out results are around their average.',['SD']],
+['Standard error','How uncertain an average is. It shrinks as the number of trades grows.',[]],
+['Correlation','How closely two things move together, from −1 (opposite) to +1 (together).',['correlated']],
+['Fat tails','Extreme moves happening far more often than a normal bell curve predicts.',['fat-tailed','tail risk']],
+['Expected value','The average result of a decision if you could repeat it many times.',['EV']],
+['Backtest','Testing a set of rules on past data to see how they would have done.',['backtesting','backtests']],
+['Out-of-sample','Data kept aside and used only once, at the end, to test rules honestly. Also "unseen data".',['unseen data','unseen years']],
+['Overfitting','Tuning rules so tightly to past data that they fail on new data.',['overfitted']],
+['Walk-forward','Repeatedly building rules on a past window and testing on the next period.',['walk forward']],
+['Paper trading','Following a strategy with no real money to check it works in real time.',['paper trade','on paper']],
+['Monte Carlo','Running thousands of random simulations to see the range of possible outcomes.',[]],
+['Regime','The current character of the market: trending or ranging, calm or volatile.',['regimes']],
+['Mean reversion','The tendency of prices to come back towards their average after a big move.',[]],
+['Trend following','Strategies that buy strength and sell weakness, staying with moves until they end.',[]],
+['Pairs trading','Buying one asset and selling a closely related one, betting the gap between them closes.',[]],
+['Arbitrage','Profiting from price differences between related instruments with little directional risk.',[]],
+['Relative strength','How a stock performs compared with the index. Not the same as RSI.',['RS']],
+['Breadth','How many stocks are joining a move. Broad moves are healthier.',['advance-decline']],
+['Sector rotation','Money moving from one industry group to another as conditions change.',[]],
+['Market maker','A firm that constantly quotes buy and sell prices and earns the spread.',['market makers']],
+['HFT','High-Frequency Trading: computers trading in microseconds.',['high-frequency']],
+['Circuit breaker','An automatic trading halt when the index or a stock moves too far in a day.',['circuit breakers','upper circuit','lower circuit']],
+['Pre-open','The 9:00–9:15 session where the opening price of shares is decided.',[]],
+['T+1','Settlement of share trades on the next working day.',[]],
+['STT','Securities Transaction Tax: a tax on each trade, paid on the sell side for options and futures.',[]],
+['Brokerage','The fee your broker charges per order.',[]],
+['ELM','Extreme Loss Margin: extra margin the exchange collects for very large moves (higher for short options on expiry day).',['extreme loss margin']],
+['MWPL','Market-Wide Position Limit: the maximum open interest allowed in a stock\'s derivatives. Above 95% the stock enters a ban.',['F&O ban','ban period']],
+['Physical settlement','Settling a contract by actually delivering the shares instead of cash.',[]],
+['SEBI','The Securities and Exchange Board of India, the market regulator.',[]],
+['NSE','National Stock Exchange of India.',[]],
+['BSE','BSE (Bombay Stock Exchange), India\'s oldest stock exchange.',[]],
+['MCX','Multi Commodity Exchange, where crude oil, gold and other commodities trade.',[]],
+['Crude Oil Mini','A smaller MCX crude oil contract (10 barrels per lot).',[]],
+['FII','Foreign Institutional Investors: big overseas funds investing in India.',['FIIs','FPI']],
+['DII','Domestic Institutional Investors: Indian mutual funds, insurers and similar.',['DIIs']],
+['RBI','Reserve Bank of India: sets interest rates.',['MPC']],
+['CPI','Consumer Price Index: the main measure of inflation.',[]],
+['Research Analyst','A SEBI-registered person allowed to publish buy/sell research and recommendations.',['RA']],
+['Investment Adviser','A SEBI-registered person allowed to give personal investment advice for a fee.',['RIA']],
+['Algo trading','Trading where software places orders automatically by rules.',['algorithmic trading','algo']],
+['API','A connection that lets software talk to your broker to read data or place orders.',[]],
+['Kill switch','A button or rule that stops an automated system immediately.',[]],
+['FOMO','Fear Of Missing Out: chasing a move because others seem to be making money.',[]],
+['Revenge trading','Taking bigger, unplanned trades to win back a loss quickly.',[]],
+['Tilt','An emotional state where you stop following your rules.',[]],
+['Journal','A written record of every trade, the reason, the result and how you felt.',['trading journal']],
+['Base rate','How often something happens in general, before your own details are considered.',[]]
+];
+const GL_MAP={};const GL_PAT=[];
+for(const [t,d,al] of GLOSS){GL_MAP[t.toLowerCase()]={t,d};for(const a of al)GL_MAP[a.toLowerCase()]=GL_MAP[a.toLowerCase()]||{t,d};}
+const GL_CASE=['CALL','PUT','ATM','ITM','OTM','OI','IV','RS','RA','RIA','SD','EV','MAR','POC','MPC','API','R1','S1','1R','BSE','NSE','MCX','STT','ELM','PCR','OBV','ADX','ATR','RSI','MACD','EMA','SMA','VWAP','HFT','FII','DII','FPI','CPI','RBI','CAGR','SEBI','MTM','MWPL','T+1','F&O','VIX','RVOL','FOMO','FIIs','DIIs','EMAs','GIFT Nifty','India VIX'];
+const GL_CASEMAP={};GL_CASE.forEach(c=>GL_CASEMAP[c.toLowerCase()]=c);
+/* everyday words: kept in the A–Z page but not underlined in the text */
+const GL_NOAUTO=new Set(['open','close','closes','body','long','short','shorts','entry','ask','asks','bid','bids','edge','index','future','journal','stop','stops','trail','range','trend','trends','gap','gaps','decay','basis','tilt','collar','target','targets','calls','indicator','indicators','momentum','volume','spread','spreads','lot','lots','margin','strike','strikes','option','options','premium','scalp','breakdown','shadow','algo','RA','ranging','trending','go long','go short','closing price','swing high','swing low','support','resistance']);
+{const keys=Object.keys(GL_MAP).filter(k=>!GL_NOAUTO.has(k)).sort((a,b)=>b.length-a.length);const esc=s=>s.replace(/[.*+?^${}()|[\]\\\/]/g,'\\$&');
+ GL_PAT.push(new RegExp('(^|[^A-Za-z0-9&+])('+keys.map(esc).join('|')+')(?![A-Za-z0-9])','gi'))}
+const GL_SKIP=new Set(['BUTTON','SELECT','OPTION','INPUT','TEXTAREA','SCRIPT','STYLE','CANVAS','SVG','ABBR','A','H1','H2','H3','H4','TH','LABEL','SUMMARY']);
+function glossify(root){if(!root)return;const seen=new Set();const re=GL_PAT[0];
+  const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode(n){if(n.parentElement&&n.parentElement.closest('svg,.nogl'))return NodeFilter.FILTER_REJECT;let p=n.parentElement;while(p&&p!==root){if(GL_SKIP.has(p.tagName)||p.classList.contains('jg')||p.classList.contains('nogl'))return NodeFilter.FILTER_REJECT;p=p.parentElement}return n.nodeValue.trim().length>2?NodeFilter.FILTER_ACCEPT:NodeFilter.FILTER_REJECT}});
+  const nodes=[];while(walker.nextNode())nodes.push(walker.currentNode);
+  for(const n of nodes){const txt=n.nodeValue;re.lastIndex=0;let m,last=0,frag=null;
+    while((m=re.exec(txt))){const word=m[2];const lw=word.toLowerCase();if(GL_CASEMAP[lw]&&word!==GL_CASEMAP[lw])continue;
+      const g=GL_MAP[lw];if(!g||seen.has(g.t))continue;seen.add(g.t);
+      if(!frag)frag=document.createDocumentFragment();const s=m.index+m[1].length;frag.appendChild(document.createTextNode(txt.slice(last,s)));
+      const ab=document.createElement('abbr');ab.className='jg';ab.tabIndex=0;ab.textContent=word;ab.dataset.tip=g.t+': '+g.d;frag.appendChild(ab);last=s+word.length}
+    if(frag){frag.appendChild(document.createTextNode(txt.slice(last)));n.parentNode.replaceChild(frag,n)}}}
+/* one floating tooltip for the whole page */
+(function(){const tip=document.createElement('div');tip.className='jg-tip';tip.hidden=true;tip.setAttribute('role','tooltip');document.addEventListener('DOMContentLoaded',()=>document.body.appendChild(tip));if(document.body)document.body.appendChild(tip);
+  let cur=null,shownAt=0,touchAt=0;document.addEventListener('touchstart',()=>{touchAt=Date.now()},{passive:true,capture:true});const show=el=>{cur=el;shownAt=Date.now();tip.textContent=el.dataset.tip;tip.hidden=false;const r=el.getBoundingClientRect();const w=Math.min(320,window.innerWidth-24);tip.style.maxWidth=w+'px';const tw=tip.offsetWidth,th=tip.offsetHeight;let x=r.left+r.width/2-tw/2;x=Math.max(12,Math.min(window.innerWidth-tw-12,x));let y=r.top-th-8;if(y<8)y=r.bottom+8;tip.style.left=x+'px';tip.style.top=y+'px'};
+  const hide=()=>{cur=null;tip.hidden=true};
+  document.addEventListener('mouseover',e=>{const el=e.target.closest&&e.target.closest('.jg');if(el)show(el)});
+  document.addEventListener('mouseout',e=>{if(Date.now()-touchAt<1500)return;const el=e.target.closest&&e.target.closest('.jg');if(el&&!el.contains(e.relatedTarget))hide()});
+  document.addEventListener('focusin',e=>{if(e.target.classList&&e.target.classList.contains('jg'))show(e.target)});
+  document.addEventListener('focusout',e=>{if(Date.now()-touchAt<1500)return;if(e.target.classList&&e.target.classList.contains('jg'))hide()});
+  document.addEventListener('click',e=>{const el=e.target.closest&&e.target.closest('.jg');if(el){e.preventDefault();(cur===el&&!tip.hidden&&Date.now()-shownAt>500)?hide():show(el)}else hide()});
+  window.addEventListener('scroll',hide,{passive:true})})();
+function renderGlossary(){const inp=$('#glSearch');if(!inp.dataset.b){inp.dataset.b=1;inp.addEventListener('input',renderGlossary)}const q=($('#glSearch').value||'').toLowerCase().trim();const list=GLOSS.slice().sort((a,b)=>a[0].localeCompare(b[0]));
+  const rows=list.filter(([t,d,al])=>!q||t.toLowerCase().includes(q)||d.toLowerCase().includes(q)||al.some(a=>a.toLowerCase().includes(q)));
+  let cur='';$('#glList').innerHTML=rows.map(([t,d,al])=>{const L=t[0].toUpperCase();const h=L!==cur?`<h3 class="gl-letter">${(cur=L)}</h3>`:'';return h+`<div class="gl-row"><dt>${t}${al.length?` <span class="note">(${al.slice(0,3).join(', ')})</span>`:''}</dt><dd>${d}</dd></div>`}).join('')||'<p class="note">No matching word.</p>';
+  $('#glCount').textContent=rows.length+' of '+GLOSS.length+' words'}
+/* ---------- glue: underline jargon wherever text is shown ---------- */
+function glossEach(sel){document.querySelectorAll(sel).forEach(e=>glossify(e))}
+{const _gs=goStep;goStep=function(s,f){_gs(s,f);try{glossify($('#captionText'))}catch(e){}}}
+{const _rn=renderNotes;renderNotes=function(i){_rn(i);try{glossify($('#lessonBrief'));glossEach('#lessonNotes > *')}catch(e){}}}
+{const _rc=renderChapter;renderChapter=function(lv,i){_rc(lv,i);try{glossEach('#chapBody .chap-intro, #chapBody .chap-sec, #chapBody .keys li')}catch(e){}}}
+{const _rh=renderHome;renderHome=function(){_rh();try{glossEach('#view-home .how li, #view-home .lv-card p')}catch(e){}}}
+let GL_STATIC=false;function glossStatic(){if(GL_STATIC)return;GL_STATIC=true;try{glossEach('#view-strategies .panel p, #view-strategies .panel li, #view-strategies .scard, #view-checklist li, #view-checklist p, #view-practice .note, #view-practice p')}catch(e){}}
+/* ================= CHART WALKTHROUGHS for Pro and Legend chapters ================= */
+const WALKS={"p8":{"title":"Watch it: an uptrend, then a break of structure","day":"N:2026-07-31","ind":{},"panes":{},"after":0,"steps":[{"upto":"10:20","cap":"Nifty on 31 Jul 2026, 5-minute candles. Price made a first swing high at <b>24,363.0</b> (09:55) and pulled back to a swing low at <b>24,332.9</b> (10:15). A swing point here is a candle whose high (or low) beats the 3 candles on each side.","ov":[{"t":"mark","at":"09:55","side":"above","label":"Swing high 24,363.0","color":"#f87171"},{"t":"mark","at":"10:15","side":"below","label":"Swing low 24,332.9","color":"#34d399"}]},{"upto":"11:45","cap":"The next swing low at <b>24,334.2</b> (11:10) held above the first one (24,332.9): a <b>higher low</b>. Then price pushed to <b>24,375.0</b>, above 24,363.0: a <b>higher high</b>. Higher highs plus higher lows = an uptrend.","ov":[{"t":"mark","at":"10:15","side":"below","label":"L1","color":"#34d399"},{"t":"mark","at":"11:10","side":"below","label":"L2 higher","color":"#34d399"},{"t":"mark","at":"09:55","side":"above","label":"H1","color":"#f87171"},{"t":"mark","at":"11:25","side":"above","label":"H2 higher","color":"#f87171"}]},{"upto":"13:50","cap":"The pattern kept going: low <b>24,357.8</b> at 11:40, high <b>24,429.4</b> at 13:25, low <b>24,390.2</b> at 13:45. Each low higher than the last. The most recent higher low (24,390.2) is now the line that matters: while price stays above it, the uptrend is intact.","ov":[{"t":"mark","at":"11:40","side":"below","label":"L3","color":"#34d399"},{"t":"mark","at":"13:25","side":"above","label":"H3 24,429.4","color":"#f87171"},{"t":"mark","at":"13:45","side":"below","label":"L4 24,390.2","color":"#34d399"},{"t":"lvl","price":24390.2,"color":"#facc15","dash":[6,4],"label":"Last higher low 24,390.2"}]},{"upto":"14:30","cap":"At 14:00 the bounce stopped at <b>24,413.8</b>, below the 24,429.4 high: the first <b>lower high</b>. Then the 14:30 candle closed at <b>24,375.1</b>, below the last higher low 24,390.2. That close is the <b>break of structure</b>: the uptrend's rules are broken.","ov":[{"t":"mark","at":"14:00","side":"above","label":"Lower high 24,413.8","color":"#fb923c"},{"t":"lvl","price":24390.2,"color":"#facc15","dash":[6,4],"label":"Last higher low 24,390.2"},{"t":"ring","at":"14:30","color":"#facc15"}]},{"upto":"15:25","cap":"What happened next: the day's low after the break was <b>24,355.0</b> and the close was <b>24,366.7</b>. A break of structure does not promise a fall. It only tells you the uptrend is no longer proven, so you stop buying dips and wait for a new structure.","ov":[{"t":"lvl","price":24390.2,"color":"#facc15","dash":[6,4],"label":"Broken level 24,390.2"},{"t":"exit","at":"15:25","price":24366.7,"label":"Close 24,366.7","color":"#e6edf3"}]}]},"p16":{"title":"Watch it: tight stop vs ATR stop on the same trade","day":"N:2026-10-29","ind":{"vwap":1,"orng":1},"panes":{"atr":1},"after":0,"steps":[{"upto":"09:30","cap":"Nifty, 29 Oct 2026. The first 15 minutes (three 5-minute candles) set the <b>opening range</b>: high <b>22,745.8</b>, low <b>22,656.8</b>. A simple practice rule: buy the first close above the range high, before 1 pm.","ov":[]},{"upto":"09:35","cap":"At 09:35 a candle closed at <b>22,758.2</b>, above 22,745.8. Entry 22,758.2. Now: where does the stop go? Two choices are shown on the next steps.","ov":[{"t":"mark","at":"09:35","side":"below","label":"Entry 22,758.2","color":"#60a5fa"}]},{"upto":"09:35","cap":"<b>Tight stop</b>: under the entry candle's low, <b>22,727.4</b>. Risk = 30.8 points. <b>ATR stop</b>: ATR (the panel below) was <b>69.2</b> points, so 1.5 × ATR = 103.8 points, stop at <b>22,654.4</b>. Same trade, two very different stops.","ov":[{"t":"trade","at":"09:35","entry":22758.2,"stop":22727.4,"stopLabel":"Tight stop "},{"t":"lvl","price":22654.423209079552,"color":"#fb923c","dash":[6,4],"label":"1.5 ATR stop 22,654.4"}]},{"upto":"09:40","cap":"At 09:40 price dipped to <b>22,721.8</b>. The tight stop at 22,727.4 is hit: a loss of <b>30.8</b> points. The ATR stop at 22,654.4 is still far away. That dip was ordinary noise: it was smaller than one ATR from the entry.","ov":[{"t":"lvl","price":22727.4,"color":"#f87171","label":"Tight stop hit"},{"t":"lvl","price":22654.423209079552,"color":"#fb923c","dash":[6,4],"label":"1.5 ATR stop 22,654.4"},{"t":"exit","at":"09:40","price":22727.4,"label":"Stopped −30.8","color":"#f87171","below":true}]},{"upto":"15:10","cap":"By the close price was <b>22,940.8</b>. The ATR stop was never touched: <b>+182.6</b> points at the close. The same entry lost money with the tight stop and made money with the wider one.","ov":[{"t":"lvl","price":22654.423209079552,"color":"#fb923c","dash":[6,4],"label":"1.5 ATR stop never hit"},{"t":"exit","at":"15:10","price":22940.8,"label":"Close +182.6","color":"#34d399"}]},{"upto":"15:10","cap":"Honest check over all 79 days in this data with this entry rule: the tight stop was hit on <b>57</b> days, the 1.5 ATR stop on <b>37</b>. Total result: tight +1,143.3 points, ATR +559.3 points (index points, before costs). So in this sample the <i>tight</i> stop actually made more in total: one good example proves nothing. A wider stop also means fewer lots for the same rupee risk. Test both on your own rule before choosing.","ov":[{"t":"hud","text":"79 days: tight stop hit 57 · ATR stop hit 37","color":"#facc15"}]}]},"p17":{"title":"Watch it: three exits for one trade","day":"N:2026-09-11","ind":{"vwap":1,"orng":1},"panes":{"atr":1},"after":0,"steps":[{"upto":"10:05","cap":"Nifty 11 Sept 2026. Opening-range breakout (the rule from the stop-loss chapter), entry <b>23,284.7</b> at 10:05, stop 1.5 × ATR below at <b>23,238.9</b>. Risk = <b>45.8</b> points = 1R. Now compare three ways to get out.","ov":[{"t":"trade","at":"10:05","entry":23284.7,"stop":23238.9,"target":23376.3}]},{"upto":"13:05","cap":"<b>Exit 1: chandelier trailing stop</b> = highest high since entry minus 2 × ATR. It rises as price rises and never moves down. It was finally hit at 13:05 at <b>23,327.7</b>: <b>+43.0</b> points (0.9R).","ov":[{"t":"lvl","price":23376.3,"color":"#34d399","dash":[6,4],"label":"2R target 23,376.3"},{"t":"exit","at":"13:05","price":23327.70728423618,"label":"Trail exit +43.0","color":"#fb923c","below":true}]},{"upto":"13:50","cap":"<b>Exit 2: fixed 2R target</b> at 23,284.7 + 2 × 45.8 = <b>23,376.3</b>. It was reached at 13:50: <b>+91.6</b> points (+2R). Simple and calm, but the trade is over.","ov":[{"t":"trade","at":"10:05","entry":23284.7,"stop":23238.9,"target":23376.3},{"t":"exit","at":"13:50","price":23376.3,"label":"2R target +91.6","color":"#34d399"}]},{"upto":"15:10","cap":"<b>Exit 3: hold to the close</b>: price ended at <b>23,435.3</b>, <b>+150.6</b> points (3.3R). On this day holding to the close did best (+150.6), then the 2R target (+91.6), then the trailing stop (+43.0). On a choppy day the fixed target usually wins. No exit is best every day: pick one, write it in your plan, and test it over many days.","ov":[{"t":"lvl","price":23376.3,"color":"#34d399","dash":[6,4],"label":"2R target"},{"t":"exit","at":"15:10","price":23435.3,"label":"Close +150.6","color":"#e6edf3"}]}]},"p18":{"title":"Watch it: a bullish engulfing candle at yesterday's low","day":"N:2026-08-14","extra":["pl"],"ind":{"vwap":1,"pdhl":1},"panes":{},"after":0,"view":["11:00","15:10"],"steps":[{"upto":"13:30","cap":"Nifty, 14 Aug 2026. The pink line is <b>yesterday's low, 24,311.4</b>. The 13:30 candle fell towards it and closed red at <b>24,330.0</b>.","ov":[{"t":"ring","at":"13:30","price":24328.4,"color":"#f87171"}]},{"upto":"13:35","cap":"The next candle (13:35) opened at 24,329.8 and closed at <b>24,348.3</b>. Its green body covers the whole red body before it: a <b>bullish engulfing</b> candle. It formed right above a level many traders watch (24,311.4, 16.0 points away).","ov":[{"t":"mark","at":"13:35","side":"below","label":"Bullish engulfing","color":"#34d399"}]},{"upto":"14:05","cap":"30 minutes later (14:05) Nifty was at <b>24,390.0</b>, +41.7 points from the engulfing close. Pattern + level worked this time.","ov":[{"t":"mark","at":"13:35","side":"below","label":"Engulfing 24,348.3","color":"#34d399"},{"t":"exit","at":"14:05","price":24390,"label":"30 min later 24,390.0","color":"#34d399"}]},{"upto":"15:10","cap":"How often does it work? Every bullish engulfing candle within 0.3% of yesterday's low in this data: <b>26</b> cases, price higher 30 minutes later in <b>17</b> (65%). Better than a coin flip, but 26 cases is a tiny sample. A candle pattern is a reason to look, not a reason to buy.","ov":[{"t":"hud","text":"26 cases · higher after 30 min: 17 (65%)","color":"#facc15"}]}]},"p19":{"title":"Watch it: a range breakout and its measured move","day":"N:2026-07-13","ind":{"vwap":1},"panes":{},"after":0,"steps":[{"upto":"10:10","cap":"Nifty, 13 Jul 2026. For the first hour price stayed inside a box: ceiling <b>24,128.8</b>, floor <b>24,000.2</b>. Height = <b>128.6</b> points.","ov":[{"t":"box","from":"09:15","to":"10:15"}]},{"upto":"10:25","cap":"At 10:25 a candle closed at <b>24,145.8</b>, above the ceiling: a breakout. The <b>measured move</b> idea: add the box height to the ceiling. 24,128.8 + 128.6 = <b>24,257.4</b>.","ov":[{"t":"box","from":"09:15","to":"10:15"},{"t":"mark","at":"10:25","side":"below","label":"Breakout","color":"#34d399"},{"t":"lvl","price":24257.399999999998,"color":"#34d399","dash":[6,4],"label":"Measured target 24,257.4"}]},{"upto":"12:50","cap":"The target 24,257.4 was reached at <b>12:50</b>.","ov":[{"t":"box","from":"09:15","to":"10:15"},{"t":"lvl","price":24257.399999999998,"color":"#34d399","dash":[6,4],"label":"Measured target 24,257.4"},{"t":"exit","at":"12:50","price":24257.399999999998,"label":"Target reached","color":"#34d399"}]},{"upto":"15:25","cap":"Honest count with the same rule (first-hour box, breakout close before 1 pm) on every day in this data: <b>68</b> breakouts, measured target reached on <b>13</b> (19%). Measured moves are a sensible place to plan profit-taking, not a forecast.","ov":[{"t":"box","from":"09:15","to":"10:15"},{"t":"hud","text":"68 breakouts · target reached 13 (19%)","color":"#facc15"}]}]},"p20":{"title":"Watch it: EMA 20/50 cross, then a pullback entry","day":"N:2026-09-24","ind":{"ema20":1,"ema50":1,"vwap":0},"panes":{},"after":0,"steps":[{"upto":"10:15","cap":"Nifty, 24 Sept 2026. Yellow = <b>EMA 20</b> (fast), purple = <b>EMA 50</b> (slow), both on 5-minute closes. The fast line was above the slow line early on.","ov":[]},{"upto":"10:20","cap":"At 10:20 EMA 20 (23,229.2) crossed below EMA 50 (23,229.3). Short-term trend has turned down. A cross alone is late and whipsaws a lot, so the rule waits for a pullback.","ov":[{"t":"ring","at":"10:20","price":23229.172758289253,"color":"#facc15"}]},{"upto":"10:40","cap":"At 10:40 price bounced up into EMA 20 (high 23,230.5, EMA 23,226.9) and closed back below both lines at <b>23,218.5</b>. That is the pullback entry for a short (or a put).","ov":[{"t":"mark","at":"10:40","side":"above","label":"Pullback sell 23,218.5","color":"#f87171"}]},{"upto":"15:10","cap":"At the close Nifty was <b>23,083.4</b>: 135.1 points in favour of the short. Over every day in this data the same rule gave <b>40</b> trades, <b>18</b> winners, total <b>-56.5</b> points held to the close (before costs). Moving averages describe the trend; they do not create an edge by themselves.","ov":[{"t":"exit","at":"15:10","price":23083.4,"label":"Close 23,083.4","color":"#34d399"},{"t":"hud","text":"40 trades · 18 winners · total -56.5 pts","color":"#facc15"}]}]},"p21":{"title":"Watch it: ADX on a trend day and a choppy day","day":"N:2026-10-08","ind":{"vwap":1},"panes":{"adx":1,"rsi":1},"after":0,"steps":[{"upto":"11:00","cap":"Nifty, 8 Oct 2026: a strong down day. Bottom panels: <b>ADX</b> (white) measures trend strength, <b>RSI</b> measures momentum. By 11:00 ADX was <b>65.5</b>, above 25 = trending.","ov":[]},{"upto":"14:00","cap":"At 14:00 ADX was <b>67.4</b>. RSI spent <b>57</b> candles below 40 after 10:00. Lesson: in a strong trend RSI \"oversold\" stays oversold. Buying because RSI is low would have fought the trend all day.","ov":[]},{"upto":"15:10","cap":"The day closed at <b>22,215.8</b>, 383.2 points below the open.","ov":[{"t":"exit","at":"15:10","price":22215.8,"label":"Close 22,215.8","color":"#f87171"}]},{"day":"N:2026-08-06","upto":"14:00","cap":"Now a choppy day: 6 Aug 2026. ADX at 14:00 was only <b>11.6</b>. Price crossed VWAP <b>20</b> times during the day and the whole day's range was 72.8 points.","ov":[{"t":"cross","from":"09:30","to":"15:10","color":"#facc15"}]},{"day":"N:2026-08-06","upto":"15:10","cap":"On days like this breakouts keep failing, and tools that fade the edges of the range usually do better. ADX does not tell you direction, only whether to use trend tools (ADX above 25) or range tools (ADX below 20).","ov":[{"t":"hud","text":"Trend day ADX 67.4 · Choppy day ADX 11.6","color":"#facc15"}]}]},"p22":{"title":"Watch it: a Bollinger squeeze and the breakout","day":"N:2026-07-08","ind":{"bb":1,"vwap":0},"panes":{"atr":1},"after":0,"view":["11:00","15:25"],"steps":[{"upto":"13:40","cap":"Nifty, 8 Jul 2026. Blue dashed lines = <b>Bollinger Bands</b> (20 candles, 2 SD). Before noon the bands were on average <b>84.5</b> points apart. By 13:40 they had shrunk to <b>41.8</b> points, the narrowest of the day so far. That is a <b>squeeze</b>: the market is resting.","ov":[{"t":"ring","at":"13:40","price":24205.2,"color":"#60a5fa"}]},{"upto":"13:45","cap":"At 13:45 a candle closed at <b>24,120.2</b>, below the lower band (24,163.4). The squeeze released downward.","ov":[{"t":"mark","at":"13:45","side":"above","label":"Close below lower band","color":"#f87171"}]},{"upto":"14:45","cap":"One hour later Nifty was at <b>23,840.6</b>: <b>279.6</b> points lower. ATR (bottom panel) jumped from 17.6 to 38.8. Quiet periods are often followed by fast ones.","ov":[{"t":"exit","at":"14:45","price":23840.6,"label":"1 hour later −279.6","color":"#f87171"}]},{"upto":"15:25","cap":"Caution: a squeeze tells you a big move is <i>more likely</i>, not which way. Many squeezes break out, fail and reverse. Use the first close outside the band only with a stop on the other side of the squeeze.","ov":[]}]},"p23":{"title":"Watch it: a relative-volume spike in Crude Oil Mini","day":"2026-08-04","ind":{"vwap":1,"vwb":1},"panes":{"vol":1},"after":0,"view":["16:00","20:30"],"steps":[{"upto":"18:45","cap":"Crude Oil Mini (MCX), 4 Aug 2026, 5-minute candles. Yellow = VWAP, dotted = <b>VWAP bands</b> at ±1 and ±2 standard deviations. Volume bars are in the lower panel.","ov":[]},{"upto":"18:50","cap":"The 18:50 candle traded <b>1,771</b> lots. Over the previous 10 sessions this same 5-minute slot averaged <b>148</b> lots. Relative volume = 1,771 ÷ 148 = <b>12.0×</b>. The candle fell 76.0 points, about 2.3 × ATR.","ov":[{"t":"mark","at":"18:50","side":"above","label":"Volume 12.0× normal","color":"#fb923c"}]},{"upto":"19:20","cap":"30 minutes later crude was at <b>7,132</b>, 77.0 points further down. Heavy volume showed that big players were behind the move.","ov":[{"t":"exit","at":"19:20","price":7132,"label":"30 min later 7,132","color":"#f87171"}]},{"upto":"20:30","cap":"Honest count: every crude candle in this data with relative volume of 4× or more and a body of at least 1.5 ATR: <b>102</b>. The move continued 30 minutes later in <b>42</b> (41%). Volume spikes show where the action is; they are not a signal on their own.","ov":[{"t":"hud","text":"102 spikes · continued after 30 min: 42 (41%)","color":"#facc15"}]}]},"p24":{"title":"Watch it: gap and go vs gap fill","day":"N:2026-10-09","extra":["pc"],"ind":{"vwap":1,"pdhl":1},"panes":{},"after":0,"steps":[{"upto":"09:20","cap":"Nifty, 9 Oct 2026. Yesterday closed at <b>22,215.8</b> (pink \"Yest. close\" line). Today opened at <b>22,315.0</b>: a gap up of <b>0.45%</b>.","ov":[]},{"upto":"15:10","cap":"Price never came back to yesterday's close: the lowest point of the day was 22,294.8. It closed at <b>22,535.6</b>, 220.6 points above the open. This is <b>gap and go</b>: the gap was the start of the move.","ov":[{"t":"exit","at":"15:10","price":22535.6,"label":"Close 22,535.6","color":"#34d399"}]},{"day":"N:2026-09-15","upto":"09:20","cap":"Now 15 Sept 2026. Yesterday's close <b>23,435.3</b>, open <b>23,576.2</b>: gap up <b>0.60%</b>, similar size.","ov":[]},{"day":"N:2026-09-15","upto":"09:45","cap":"By 09:45 price had fallen back to 23,435.3: the <b>gap was filled</b> within 35 minutes.","ov":[{"t":"lvl","price":23435.3,"color":"#facc15","dash":[6,4],"label":"Gap filled 23,435.3"},{"t":"mark","at":"09:45","side":"below","label":"Gap filled","color":"#facc15"}]},{"day":"N:2026-09-15","upto":"15:10","cap":"It kept falling and closed at <b>23,172.2</b>, 404.0 points below the open. Across all 26 gaps of 0.35% or more in this data, <b>9</b> were filled the same day (35%). Neither \"gaps always fill\" nor \"gaps always go\" is true — wait for the first 15–30 minutes to show you which day it is.","ov":[{"t":"hud","text":"26 gaps ≥0.35% · filled same day 9 (35%)","color":"#facc15"}]}]},"p25":{"title":"Watch it: price at the R1 pivot","day":"N:2026-10-27","extra":["P","R1","S1"],"ind":{"vwap":0,"piv":1},"panes":{},"after":0,"steps":[{"upto":"09:20","cap":"Nifty, 27 Oct 2026. Green dashed lines are today's <b>pivot points</b>, worked out from yesterday's high 22,721.2, low 22,387.4 and close 22,717.0: P = <b>22,608.5</b>, R1 = <b>22,829.7</b>, S1 = <b>22,495.9</b>.","ov":[]},{"upto":"12:40","cap":"At 12:40 price reached R1 (22,829.7); the high of that candle was 22,829.8.","ov":[{"t":"ring","at":"12:40","price":22829.8,"color":"#facc15"}]},{"upto":"13:10","cap":"30 minutes later Nifty was at <b>22,714.4</b>, 115.3 points below R1. A textbook \"pivot rejection\".","ov":[{"t":"exit","at":"13:10","price":22714.4,"label":"30 min later 22,714.4","color":"#f87171"}]},{"upto":"15:10","cap":"Now the honest part. In 83 days of data, price touched R1 or S1 <b>79</b> times. It was back on the other side of the level 30 minutes later only <b>31</b> times (39%). Pivots are useful places to watch, but touching one is not a reason to trade against the move.","ov":[{"t":"hud","text":"79 touches of R1/S1 · reversed after 30 min: 31 (39%)","color":"#facc15"}]}]},"l8":{"title":"Watch it: the same rule in two regimes","day":"N:2026-09-15","ind":{"vwap":1},"panes":{"adx":1},"after":0,"steps":[{"upto":"10:30","cap":"Rule being tested: \"be on the side of VWAP\". 15 Sept 2026, Nifty. After a gap up, price fell under VWAP early and stayed there.","ov":[]},{"upto":"15:10","cap":"Trending regime: after 09:30 price did not cross VWAP even once, ADX reached <b>93.0</b> and the day closed at <b>23,172.2</b>, near its low. Following the rule (switch side on every close across VWAP, from 09:30) gave <b>1</b> trade and <b>+283.4</b> points.","ov":[{"t":"cross","from":"09:30","to":"15:10","color":"#facc15"}]},{"day":"N:2026-07-30","upto":"15:25","cap":"Ranging regime: 30 Jul 2026. Price crossed VWAP <b>20</b> times; ADX peaked at only 28.0. Every cross flipped the signal: <b>21</b> trades and <b>-149.8</b> points, before costs. The same rule that was excellent on one day lost money on the other.","ov":[{"t":"cross","from":"09:30","to":"15:25","color":"#facc15"}]},{"day":"N:2026-07-30","upto":"15:25","cap":"A rule does not stop working; the market changes character. Professionals measure the regime first (ADX, ATR, number of VWAP crosses in the first hour) and only then decide which rules are switched on.","ov":[{"t":"hud","text":"Trend day: 0 crosses · Range day: 20 crosses","color":"#facc15"}]}]},"l16":{"title":"Watch it: a stop hunt below yesterday's low","day":"N:2026-09-16","extra":["pl"],"ind":{"vwap":1,"pdhl":1},"panes":{},"after":0,"view":["09:15","12:30"],"steps":[{"upto":"09:30","cap":"Nifty, 16 Sept 2026. Yesterday's low was <b>23,152.0</b>. Many traders who bought yesterday keep their stop-loss orders just under it. That cluster of sell orders is liquidity big players can use.","ov":[]},{"upto":"09:35","cap":"At 09:35 price dipped to <b>23,149.8</b>, only 2.2 points under yesterday's low. The stops below the level were triggered.","ov":[{"t":"mark","at":"09:35","side":"below","label":"Dip to 23,149.8","color":"#f87171"}]},{"upto":"09:45","cap":"By 09:45 price closed back above the level at <b>23,152.2</b>. The break failed. Whoever bought from the stopped-out sellers got a good price.","ov":[{"t":"mark","at":"09:45","side":"below","label":"Reclaimed 23,152.2","color":"#34d399"}]},{"upto":"10:45","cap":"One hour after the reclaim, Nifty was at <b>23,260.1</b> (+107.9). Honest note: in this data, small dips (under 0.15%) below yesterday's low that were reclaimed within 10 minutes happened 9 times, and price was higher an hour later only 4 times. The lesson is about where <i>not</i> to put your own stop — not a buy signal.","ov":[{"t":"exit","at":"10:45","price":23260.1,"label":"+1 hour 23,260.1","color":"#34d399"}]}]},"l21":{"title":"Watch it: a Donchian breakout system on one day","day":"N:2026-07-08","ind":{"don":1,"vwap":0},"panes":{},"after":0,"steps":[{"upto":"12:05","cap":"Nifty, 8 Jul 2026. Green lines = <b>Donchian channel</b>: the highest high and lowest low of the previous 20 candles. System rule after 10:30: go with the first close outside the channel; exit on a close outside the opposite side.","ov":[]},{"upto":"12:10","cap":"At 12:10 a candle closed at <b>24,222.4</b>, below the channel's lower line (24,225.6). The system goes short.","ov":[{"t":"mark","at":"12:10","side":"above","label":"Short 24,222.4","color":"#f87171"}]},{"upto":"15:25","cap":"The exit line is the channel's upper side, and it follows price down. The trade stayed open until the close at <b>23,895.7</b>: <b>+326.7</b> points.","ov":[{"t":"exit","at":"15:25","price":23895.7,"label":"Exit +326.7","color":"#34d399"}]},{"upto":"15:25","cap":"This is how trend following feels over many days. The same rule, first signal per day, on all 84 days in this data: only <b>37</b> winners (44%), total <b>+388.5</b> points, biggest single win <b>+326.7</b>. Lots of small losses, a few big wins — whether the total is positive depends on catching those few days.","ov":[{"t":"hud","text":"84 trades · 37 winners · total +388.5 pts","color":"#facc15"}]}]},"l22":{"title":"Watch it: mean reversion to VWAP on a quiet day","day":"N:2026-09-08","ind":{"vwap":1,"vwb":1},"panes":{"adx":1},"after":0,"steps":[{"upto":"11:55","cap":"Nifty, 8 Sept 2026. Dotted lines = <b>VWAP ± 1 and ± 2 standard deviations</b>. Rule: on a low-ADX (non-trending) day, a close outside the 2 SD band is \"stretched\", and price often snaps back to VWAP.","ov":[]},{"upto":"12:00","cap":"At 12:00 Nifty closed at <b>23,649.1</b>, below VWAP − 2 SD (23,653.3). ADX was <b>18.2</b>, under 20: no strong trend. Entry for a long. VWAP itself (23,678.7) is the target.","ov":[{"t":"mark","at":"12:00","side":"below","label":"Stretched: 23,649.1","color":"#34d399"},{"t":"lvl","price":23678.692156862744,"color":"#facc15","dash":[6,4],"label":"Target: VWAP 23,678.7"}]},{"upto":"12:35","cap":"At 12:35 price touched VWAP (23,674.8): about <b>+25.7</b> points from the entry, in 35 minutes.","ov":[{"t":"exit","at":"12:35","price":23674.802439024377,"label":"Back at VWAP","color":"#34d399"}]},{"upto":"15:10","cap":"Across all days in this data, the first such setup each day (after 10:30, ADX under 20) happened <b>18</b> times and price returned to VWAP the same day <b>13</b> times (72%). The failures are the danger: when a quiet day turns into a trend, a stretched price can stay stretched. Always use a stop.","ov":[{"t":"hud","text":"18 setups · back to VWAP same day: 13 (72%)","color":"#facc15"}]}]},"l25":{"title":"Watch it: the same rupee risk on a calm and a wild day","day":"N:2026-08-21","ind":{"vwap":1},"panes":{"atr":1},"after":0,"steps":[{"upto":"13:00","cap":"Calm day: Nifty, 21 Aug 2026. At 13:00 ATR was <b>10.7</b> points. A 1.5 × ATR stop = <b>16.1</b> points. With a Nifty futures lot of 65 units, one lot risks 16.1 × 65 = <b>₹1,047</b>.","ov":[]},{"upto":"13:00","cap":"If you allow ₹5,000 of risk per trade: ₹5,000 ÷ ₹1,047 = <b>4 lots</b>. The day's full range was 77.2 points.","ov":[{"t":"hud","text":"Calm: stop 16.1 pts · 4 lots for ₹5,000 risk","color":"#34d399"}]},{"day":"N:2026-10-01","upto":"13:00","cap":"Wild day: 1 Oct 2026. ATR at 13:00 was <b>34.1</b> points, so the stop is <b>51.2</b> points and one lot risks <b>₹3,328</b>. ₹5,000 ÷ ₹3,328 = <b>1 lot</b>.","ov":[{"t":"hud","text":"Wild: stop 51.2 pts · 1 lot for ₹5,000 risk","color":"#f87171"}]},{"day":"N:2026-10-01","upto":"15:10","cap":"This day's range was <b>393.3</b> points. Volatility sizing means the rupee risk stays the same and the <i>size</i> changes. Smaller size on wild days keeps one bad day from doing outsized damage.","ov":[]}]}};
+const WK={live:[]};
+function wkStopAll(){WK.live.forEach(p=>{p.playing=false;clearTimeout(p.timer);cancelAnimationFrame(p.raf)});WK.live=[]}
+function mountWalk(host,id){const W=WALKS[id];if(!W)return;
+  host.innerHTML=`<div class="walk-head"><span class="walk-tag">▶ Chart walkthrough · real past data</span><h2>${W.title}</h2></div>
+  <div class="walk-screen"><div class="walk-day"></div><canvas class="walk-cv" aria-label="${W.title.replace(/"/g,'')}"></canvas></div>
+  <div class="walk-cap"><div class="walk-of"></div><p class="walk-text"></p></div>
+  <div class="walk-ctl"><button class="btn" data-a="back">◀ Back</button><button class="btn primary" data-a="play">▶ Play</button><button class="btn" data-a="next">Next ▶</button><div class="walk-dots"></div></div>`;
+  const cv=host.querySelector('canvas');const P=W.panes||{};const extra=['rsi','macd','stoch','adx','atr','obv'].filter(k=>P[k]).length+(P.vol?0.6:0);
+  const base=window.innerWidth<640?290:380;cv.style.height=Math.round(base+extra*(window.innerWidth<640?70:95))+'px';
+  const ch=new Chart(cv,'lesson');const p={W,ch,s:0,playing:false,timer:0,raf:0,host};WK.live.push(p);
+  host.querySelector('[data-a=back]').addEventListener('click',()=>{wkPause(p);wkGo(p,p.s-1)});
+  host.querySelector('[data-a=next]').addEventListener('click',()=>{wkPause(p);wkGo(p,p.s+1)});
+  host.querySelector('[data-a=play]').addEventListener('click',()=>{if(p.playing){wkPause(p)}else{p.playing=true;host.querySelector('[data-a=play]').textContent='❚❚ Pause';if(p.s>=W.steps.length-1)wkGo(p,0,true);else wkAfter(p)}});
+  wkGo(p,0,true)}
+function wkPause(p){p.playing=false;clearTimeout(p.timer);p.host.querySelector('[data-a=play]').textContent='▶ Play'}
+function wkGo(p,s,fresh){const W=p.W,ch=p.ch;s=clamp(s,0,W.steps.length-1);const prev=p.s;p.s=s;const st=W.steps[s];const key=st.day||W.day;const d=DAYS[key];if(!d)return;
+  d.key=key;indPrep(d);const same=ch.key===key&&!fresh;ch.setDay(key);ch.custom=null;
+  ch.ind=Object.assign({vwap:0,ma9:0},W.ind||{});const P=W.panes||{};ch.panes={vol:!!P.vol,rsi:!!P.rsi,macd:!!P.macd,stoch:!!P.stoch,adx:!!P.adx,atr:!!P.atr,obv:!!P.obv};ch.rsiLines=null;ch.rsiKey=null;
+  const PV=d.piv?Object.fromEntries(d.piv):{};const EX={pc:d.prev&&d.prev.C,pl:d.prev&&d.prev.L,ph:d.prev&&d.prev.H,P:PV.P,R1:PV.R1,S1:PV.S1};ch.extraPrices=(W.extra||[]).map(k=>EX[k]).filter(v=>v!=null&&isFinite(v));
+  const view=st.view||(st.day?null:W.view);ch.i0=view?idx(d,view[0]):0;ch.i1=view?Math.min(d.n-1,idx(d,view[1])):d.n-1;
+  const h=p.host;h.querySelector('.walk-day').textContent=dayLabel(key);
+  h.querySelector('.walk-of').textContent=`Step ${s+1} of ${W.steps.length}`;const tx=h.querySelector('.walk-text');tx.innerHTML=st.cap;try{glossify(tx)}catch(e){}
+  const dots=h.querySelector('.walk-dots');dots.innerHTML='';W.steps.forEach((_,k)=>{const b=document.createElement('button');b.className=k===s?'on':'';b.setAttribute('aria-label','Step '+(k+1));b.addEventListener('click',()=>{wkPause(p);wkGo(p,k)});dots.appendChild(b)});
+  h.querySelector('[data-a=back]').disabled=s===0;h.querySelector('[data-a=next]').disabled=s===W.steps.length-1;
+  cancelAnimationFrame(p.raf);clearTimeout(p.timer);
+  const target=idx(d,st.upto);ch.ov=(st.ov||[]).map(o=>resolve(o,d));ch.ovA=0;
+  let from=same&&s>prev?Math.min(ch.reveal,target):(same?target:Math.min(target,ch.i0+Math.min(8,target-ch.i0)));ch.reveal=from;ch.draw();
+  const dur=reduceMotion?0:Math.max(0,(target-from)/(30*speed())*1000);const t0=performance.now();
+  const fr=now=>{const t=dur?clamp((now-t0)/dur,0,1):1;ch.reveal=from+(target-from)*t;ch.draw();if(t<1)p.raf=requestAnimationFrame(fr);else{const t1=performance.now();const f2=n2=>{ch.ovA=reduceMotion?1:clamp((n2-t1)/450,0,1);ch.draw();if(ch.ovA<1)p.raf=requestAnimationFrame(f2);else wkAfter(p)};p.raf=requestAnimationFrame(f2)}};
+  p.raf=requestAnimationFrame(fr)}
+function wkAfter(p){clearTimeout(p.timer);if(!p.playing)return;if(p.s>=p.W.steps.length-1){wkPause(p);return}const words=p.W.steps[p.s].cap.replace(/<[^>]+>/g,'').split(/\s+/).length;p.timer=setTimeout(()=>{if(p.playing)wkGo(p,p.s+1)},Math.max(4500,words*330)/speed())}
+{const _ha=hideAll;hideAll=function(){wkStopAll();_ha()}}
+{const _rc2=renderChapter;renderChapter=function(lv,i){_rc2(lv,i);const c=(lv==='pro'?PRO:LEGEND)[i];const W=WALKS[c.id];if(!W)return;
+  const secs=document.querySelectorAll('#chapBody .chap-sec');const el=document.createElement('section');el.className='walk';const ref=secs[Math.min(W.after||0,secs.length-1)];
+  if(ref)ref.after(el);else document.querySelector('#chapBody .chap-head').after(el);mountWalk(el,c.id)}}
+
 /* ---------- views + wiring ---------- */
 function showView(v){document.querySelectorAll('.view').forEach(s=>{s.hidden=s.id!=='view-'+v;if(s.id==='view-lessons')s.style.display=s.hidden?'none':'flex'});
   document.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-selected',b.dataset.view===v?'true':'false'));
@@ -3308,5 +3606,4 @@ init();
 </script>
 
 
-</body>
-</html>
+</body></html>
