@@ -38,6 +38,14 @@
   .lcard { border:1px solid var(--line); border-radius:12px; padding:14px 16px; background:var(--card); }
   .lcard b { display:block; margin-bottom:4px; }
   .lcard span { font-size:0.9rem; color:var(--muted); }
+  .tbl-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 14px 0; }
+  .tbl-scroll > table { margin: 0; }
+  @media (max-width: 620px) {
+    .doc table { font-size: 0.86rem; }
+    .doc th, .doc td { padding: 7px 8px; }
+    .doc td.num { white-space: nowrap; }
+    .doc th.num { white-space: normal; }
+  }
 </style>
 
 <style>
@@ -95,8 +103,8 @@
 
       <h2>How many deductions you need for the old regime to win</h2>
       <p>This is the question that actually decides it. Below is the total deduction — 80C, 80D, HRA, home loan interest, everything added together — at which the two regimes cost you exactly the same. Above that number the old regime is cheaper; below it, the new regime is.</p>
-      <table>
-        <thead><tr><th>Gross salary</th><th class="num">Deductions needed to break even</th><th class="num">New regime tax</th></tr></thead>
+      <div class="tbl-scroll"><table>
+        <thead><tr><th>Gross salary</th><th class="num">Deductions to<br>break even</th><th class="num">New regime<br>tax</th></tr></thead>
         <tbody>
           <tr><td>₹8,00,000</td><td class="num">₹2,50,000</td><td class="num">₹0</td></tr>
           <tr><td>₹10,00,000</td><td class="num">₹4,50,000</td><td class="num">₹0</td></tr>
@@ -106,7 +114,7 @@
           <tr><td>₹25,00,000</td><td class="num">₹8,00,000</td><td class="num">₹3,19,800</td></tr>
           <tr><td>₹30,00,000</td><td class="num">₹8,00,000</td><td class="num">₹4,75,800</td></tr>
         </tbody>
-      </table>
+      </table></div>
       <p>Note what happens at ₹12 lakh: you would need ₹6.5 lakh of deductions in the old regime just to match a tax bill of zero. Almost nobody manages that. This is why the rebate makes the new regime close to unbeatable at and below ₹12 lakh.</p>
 
       <h2>Can you actually reach those numbers?</h2>

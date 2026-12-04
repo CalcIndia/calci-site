@@ -40,6 +40,13 @@
   .ch-nav { display:flex; flex-wrap:wrap; gap:10px; justify-content:space-between; margin:26px 0 0; padding-top:16px; border-top:1px solid var(--line); font-size:0.92rem; }
   .ch-nav a { font-weight:700; }
   .player-link { display:inline-block; margin:6px 0 0; font-weight:700; }
+  .tbl-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 14px 0; }
+  .tbl-scroll > table { margin: 0; }
+  @media (max-width: 620px) {
+    .doc table { font-size: 0.86rem; }
+    .doc th, .doc td { padding: 7px 8px; }
+    .doc td.num, .doc th.num { white-space: nowrap; }
+  }
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -73,7 +80,7 @@
     <div class="doc">
     <p class="lead">A gap is a jump between yesterday's close and today's open. Indian indices gap almost every day because of overnight global news. Knowing the type of gap and how it behaves in the first hour changes how you trade the day.</p>
     <h2>Four types of gap</h2>
-    <table>
+    <div class="tbl-scroll"><table>
       <thead><tr><th>Type</th><th>Where it appears</th><th>What usually happens</th></tr></thead>
       <tbody>
         <tr><td>Common gap</td><td>Inside a range, no news</td><td>Often fills (price returns to yesterday's close)</td></tr>
@@ -81,7 +88,7 @@
         <tr><td>Runaway gap</td><td>In the middle of a strong trend</td><td>Trend continues; gap acts as support</td></tr>
         <tr><td>Exhaustion gap</td><td>After a long move, often with huge volume</td><td>Reverses soon; the gap later fills</td></tr>
       </tbody>
-    </table>
+    </table></div>
     <h2>Gap fill vs gap and go</h2>
     <p>After a gap up, price either drifts back to fill the gap (gap fill) or keeps going (gap and go). Clues for "gap and go": opening above yesterday's high, strong first 15 minutes holding above the open, rising volume, broad market support. Clues for "gap fill": opening inside yesterday's range, weak first candles, the move fades below the open.</p>
     <h2>A practical first-hour routine</h2>

@@ -40,6 +40,13 @@
   .ch-nav { display:flex; flex-wrap:wrap; gap:10px; justify-content:space-between; margin:26px 0 0; padding-top:16px; border-top:1px solid var(--line); font-size:0.92rem; }
   .ch-nav a { font-weight:700; }
   .player-link { display:inline-block; margin:6px 0 0; font-weight:700; }
+  .tbl-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 14px 0; }
+  .tbl-scroll > table { margin: 0; }
+  @media (max-width: 620px) {
+    .doc table { font-size: 0.86rem; }
+    .doc th, .doc td { padding: 7px 8px; }
+    .doc td.num, .doc th.num { white-space: nowrap; }
+  }
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -73,7 +80,7 @@
     <div class="doc">
     <p class="lead">You have covered more than most traders ever study. This last chapter turns it into a long-term plan: what to practise, how to measure progress, and how to keep trading a positive part of your life rather than a source of stress.</p>
     <h2>A one-year development plan</h2>
-    <table>
+    <div class="tbl-scroll"><table>
       <thead><tr><th>Months</th><th>Focus</th></tr></thead>
       <tbody>
         <tr><td>1–2</td><td>Write the plan; choose one or two setups; manual backtest; paper trade 20+ trades</td></tr>
@@ -82,7 +89,7 @@
         <tr><td>7–9</td><td>Add a second, uncorrelated strategy on paper, then small live</td></tr>
         <tr><td>10–12</td><td>Full-year review: expectancy, drawdown, Sharpe/Calmar, time spent, stress; decide size for next year</td></tr>
       </tbody>
-    </table>
+    </table></div>
     <h2>Measuring your own progress</h2>
     <ul>
       <li>Rule-break count per month (should fall).</li>

@@ -38,6 +38,13 @@
   .lcard { border:1px solid var(--line); border-radius:12px; padding:14px 16px; background:var(--card); }
   .lcard b { display:block; margin-bottom:4px; }
   .lcard span { font-size:0.9rem; color:var(--muted); }
+  .tbl-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 14px 0; }
+  .tbl-scroll > table { margin: 0; }
+  @media (max-width: 620px) {
+    .doc table { font-size: 0.86rem; }
+    .doc th, .doc td { padding: 7px 8px; }
+    .doc td.num, .doc th.num { white-space: nowrap; }
+  }
 </style>
 
 <style>
@@ -89,7 +96,7 @@
 
     <div class="doc">
       <h2>All rates, October to December 2026</h2>
-      <table>
+      <div class="tbl-scroll"><table>
         <thead><tr><th>Scheme</th><th class="num">Rate</th><th>Interest added</th><th>Term</th></tr></thead>
         <tbody>
           <tr><td>Post Office Savings Account</td><td class="num">4.0%</td><td>Yearly</td><td>No fixed term</td></tr>
@@ -105,7 +112,7 @@
           <tr><td>Kisan Vikas Patra (KVP)</td><td class="num">7.5%</td><td>Yearly</td><td>Doubles in 115 months</td></tr>
           <tr><td>Sukanya Samriddhi (SSY)</td><td class="num">8.2%</td><td>Yearly</td><td>21 years from opening</td></tr>
         </tbody>
-      </table>
+      </table></div>
       <p>The Mahila Samman Savings Certificate is no longer open for new deposits; its subscription window has closed.</p>
 
       <h2>What these numbers actually mean for you</h2>

@@ -40,6 +40,13 @@
   .ch-nav { display:flex; flex-wrap:wrap; gap:10px; justify-content:space-between; margin:26px 0 0; padding-top:16px; border-top:1px solid var(--line); font-size:0.92rem; }
   .ch-nav a { font-weight:700; }
   .player-link { display:inline-block; margin:6px 0 0; font-weight:700; }
+  .tbl-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 14px 0; }
+  .tbl-scroll > table { margin: 0; }
+  @media (max-width: 620px) {
+    .doc table { font-size: 0.86rem; }
+    .doc th, .doc td { padding: 7px 8px; }
+    .doc td.num, .doc th.num { white-space: nowrap; }
+  }
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -73,14 +80,14 @@
     <div class="doc">
     <p class="lead">Entries get the attention, but exits decide the money. A Pro knows in advance whether a trade will be closed at a target, trailed to capture a trend, or held to a fixed time, and the choice depends on what the strategy is trying to catch.</p>
     <h2>Three exit styles</h2>
-    <table>
+    <div class="tbl-scroll"><table>
       <thead><tr><th>Style</th><th>How it exits</th><th>Win rate</th><th>Size of wins</th></tr></thead>
       <tbody>
         <tr><td>Fixed target</td><td>At a level (measured move, next level, 2R)</td><td>Higher</td><td>Capped</td></tr>
         <tr><td>Trailing stop</td><td>Stop follows price; exit when the trend breaks</td><td>Lower</td><td>Some very large</td></tr>
         <tr><td>Time exit</td><td>At a set time (e.g. 15:15) or after N days</td><td>Medium</td><td>Depends on the day</td></tr>
       </tbody>
-    </table>
+    </table></div>
     <h2>Fixed targets</h2>
     <p>Good when you trade ranges, levels and mean reversion: price has a natural "magnet" (the other side of the box, VWAP, yesterday's close). Common choices: the measured move (box height), the next support or resistance, or a multiple of risk such as 2R.</p>
     <h2>Trailing stops</h2>

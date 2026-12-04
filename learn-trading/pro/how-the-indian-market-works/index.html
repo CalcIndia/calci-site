@@ -40,6 +40,13 @@
   .ch-nav { display:flex; flex-wrap:wrap; gap:10px; justify-content:space-between; margin:26px 0 0; padding-top:16px; border-top:1px solid var(--line); font-size:0.92rem; }
   .ch-nav a { font-weight:700; }
   .player-link { display:inline-block; margin:6px 0 0; font-weight:700; }
+  .tbl-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 14px 0; }
+  .tbl-scroll > table { margin: 0; }
+  @media (max-width: 620px) {
+    .doc table { font-size: 0.86rem; }
+    .doc th, .doc td { padding: 7px 8px; }
+    .doc td.num, .doc th.num { white-space: nowrap; }
+  }
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -81,7 +88,7 @@
       <li><b>Depositories</b> (NSDL, CDSL): hold your shares electronically.</li>
     </ul>
     <h2>The trading day (equity and F&O)</h2>
-    <table>
+    <div class="tbl-scroll"><table>
       <thead><tr><th>Time</th><th>What happens</th></tr></thead>
       <tbody>
         <tr><td>9:00–9:08</td><td>Pre-open order entry for cash stocks</td></tr>
@@ -90,7 +97,7 @@
         <tr><td>15:30</td><td>Close; the official closing price of a stock is the volume-weighted average of the last 30 minutes</td></tr>
         <tr><td>15:40–16:00</td><td>Post-close session for cash stocks at the closing price</td></tr>
       </tbody>
-    </table>
+    </table></div>
     <h2>Settlement</h2>
     <p>Cash-market equity trades settle on <b>T+1</b>: shares and money move the next working day. F&O profits and losses are settled daily (mark-to-market) and option premiums are paid upfront.</p>
     <h2>Circuit breakers and price bands</h2>

@@ -38,6 +38,13 @@
   .lcard { border:1px solid var(--line); border-radius:12px; padding:14px 16px; background:var(--card); }
   .lcard b { display:block; margin-bottom:4px; }
   .lcard span { font-size:0.9rem; color:var(--muted); }
+  .tbl-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 14px 0; }
+  .tbl-scroll > table { margin: 0; }
+  @media (max-width: 620px) {
+    .doc table { font-size: 0.86rem; }
+    .doc th, .doc td { padding: 7px 8px; }
+    .doc td.num, .doc th.num { white-space: nowrap; }
+  }
 </style>
 
 <style>
@@ -102,7 +109,7 @@
       <p>This makes prepaying meaningfully more attractive than it was a few years ago. If you are still in the old regime and claiming the full interest deduction, your effective rate in the 30% bracket is nearer 6%, and investing looks better again. Check which regime suits you first — see <a href="/guides/old-vs-new-tax-regime/">old vs new tax regime</a>.</p>
 
       <h2>The comparison that actually matters</h2>
-      <table>
+      <div class="tbl-scroll"><table>
         <thead><tr><th>Option</th><th class="num">Return</th><th>Certainty</th></tr></thead>
         <tbody>
           <tr><td>Prepay a loan at 8.5% (new regime)</td><td class="num">8.5%</td><td>Guaranteed</td></tr>
@@ -110,7 +117,7 @@
           <tr><td>Equity mutual fund, long term</td><td class="num">about 10.5% after tax, if 12% is achieved</td><td>Not guaranteed</td></tr>
           <tr><td>Debt fund or FD</td><td class="num">roughly 5% to 5.5% after tax in the 30% bracket</td><td>Fairly certain</td></tr>
         </tbody>
-      </table>
+      </table></div>
       <p>Read that table carefully. Prepaying beats any fixed-income option outright — paying off an 8.5% loan with money sitting in a 7% FD is simply free money. The only thing that beats prepaying is equity, and only if equity delivers, and only over a long period.</p>
 
       <h2>Four things the maths does not capture</h2>

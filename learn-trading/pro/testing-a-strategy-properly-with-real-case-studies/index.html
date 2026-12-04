@@ -40,6 +40,13 @@
   .ch-nav { display:flex; flex-wrap:wrap; gap:10px; justify-content:space-between; margin:26px 0 0; padding-top:16px; border-top:1px solid var(--line); font-size:0.92rem; }
   .ch-nav a { font-weight:700; }
   .player-link { display:inline-block; margin:6px 0 0; font-weight:700; }
+  .tbl-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 14px 0; }
+  .tbl-scroll > table { margin: 0; }
+  @media (max-width: 620px) {
+    .doc table { font-size: 0.86rem; }
+    .doc th, .doc td { padding: 7px 8px; }
+    .doc td.num, .doc th.num { white-space: nowrap; }
+  }
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -84,7 +91,7 @@
     <h2>Costs decide more than you think</h2>
     <p>Brokerage, STT, exchange fees, GST, stamp duty and slippage are paid on every trade. From 1 April 2026, STT on selling options rose to 0.15% of the premium and on futures to 0.05%. A strategy with many small trades can turn from profit to loss on costs alone. In one test of a popular VWAP + EMA + RSI pullback method, Nifty showed about +₹1.6 lakh before costs over 11 years and about −₹4.9 lakh after them.</p>
     <h2>Case studies (Nifty, 1 lot, after costs)</h2>
-    <table>
+    <div class="tbl-scroll"><table>
       <thead><tr><th>Strategy</th><th>Tested on</th><th>Result</th><th>Verdict</th></tr></thead>
       <tbody>
         <tr><td>Trend follow (Nifty and Bank Nifty breaking to new day highs together; afternoon trend)</td><td>2015–2026</td><td>Profit in 12 of 12 years; about 42 wins in 100</td><td>Held up, but has long losing runs</td></tr>
@@ -96,7 +103,7 @@
         <tr><td>Crude Oil Mini box breakouts (240 versions)</td><td>2016–2026</td><td>0 of 240 versions profitable</td><td>Failed</td></tr>
         <tr><td>Crude Oil Mini scalping</td><td>2016–2026</td><td>₹0–3 a trade before ~₹120 costs</td><td>Failed: costs</td></tr>
       </tbody>
-    </table>
+    </table></div>
     <h2>Lessons from the case studies</h2>
     <ul>
       <li>Simple rules with a clear reason (trend days keep going) held up better than complex scoring systems.</li>

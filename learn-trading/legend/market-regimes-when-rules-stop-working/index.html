@@ -40,6 +40,13 @@
   .ch-nav { display:flex; flex-wrap:wrap; gap:10px; justify-content:space-between; margin:26px 0 0; padding-top:16px; border-top:1px solid var(--line); font-size:0.92rem; }
   .ch-nav a { font-weight:700; }
   .player-link { display:inline-block; margin:6px 0 0; font-weight:700; }
+  .tbl-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 14px 0; }
+  .tbl-scroll > table { margin: 0; }
+  @media (max-width: 620px) {
+    .doc table { font-size: 0.86rem; }
+    .doc th, .doc td { padding: 7px 8px; }
+    .doc td.num, .doc th.num { white-space: nowrap; }
+  }
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -73,7 +80,7 @@
     <div class="doc">
     <p class="lead">Markets move between regimes: trending or ranging, calm or volatile. A strategy that thrives in one can bleed in another. Legends know which regime their rules need, watch for the change, and decide in advance what to do.</p>
     <h2>The main regimes</h2>
-    <table>
+    <div class="tbl-scroll"><table>
       <thead><tr><th>Regime</th><th>Looks like</th><th>What tends to work</th></tr></thead>
       <tbody>
         <tr><td>Calm trend</td><td>Steady higher highs, low VIX</td><td>Trend following, buying dips</td></tr>
@@ -81,7 +88,7 @@
         <tr><td>Calm range</td><td>Price stuck between levels, low VIX</td><td>Mean reversion, selling premium with defined risk</td></tr>
         <tr><td>Volatile range / chop</td><td>Big swings both ways, no progress</td><td>Very little; size down or stay out</td></tr>
       </tbody>
-    </table>
+    </table></div>
     <h2>Simple regime filters</h2>
     <ul>
       <li><b>Trend:</b> is the index above or below its 50-day average, and is the average rising?</li>

@@ -40,6 +40,13 @@
   .ch-nav { display:flex; flex-wrap:wrap; gap:10px; justify-content:space-between; margin:26px 0 0; padding-top:16px; border-top:1px solid var(--line); font-size:0.92rem; }
   .ch-nav a { font-weight:700; }
   .player-link { display:inline-block; margin:6px 0 0; font-weight:700; }
+  .tbl-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 14px 0; }
+  .tbl-scroll > table { margin: 0; }
+  @media (max-width: 620px) {
+    .doc table { font-size: 0.86rem; }
+    .doc th, .doc td { padding: 7px 8px; }
+    .doc td.num, .doc th.num { white-space: nowrap; }
+  }
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -73,7 +80,7 @@
     <div class="doc">
     <p class="lead">Backtests show average behaviour. Stress tests ask what happens on the worst days the market has ever had, and on days worse than that. Legends make sure no single day can end their trading.</p>
     <h2>Historical shock days (India)</h2>
-    <table>
+    <div class="tbl-scroll"><table>
       <thead><tr><th>Event</th><th>What happened</th></tr></thead>
       <tbody>
         <tr><td>Global financial crisis (2008)</td><td>Nifty fell more than 50% from its peak during the year</td></tr>
@@ -83,7 +90,7 @@
         <tr><td>Negative crude price (April 2020)</td><td>US crude futures settled below zero; MCX crude too</td></tr>
         <tr><td>Election results, June 2024</td><td>Nifty fell about 6% in a day on the results</td></tr>
       </tbody>
-    </table>
+    </table></div>
     <h2>How to stress test</h2>
     <ul>
       <li><b>Historical replay:</b> run your current positions or strategy through the worst past days.</li>

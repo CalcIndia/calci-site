@@ -38,6 +38,13 @@
   .lcard { border:1px solid var(--line); border-radius:12px; padding:14px 16px; background:var(--card); }
   .lcard b { display:block; margin-bottom:4px; }
   .lcard span { font-size:0.9rem; color:var(--muted); }
+  .tbl-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 14px 0; }
+  .tbl-scroll > table { margin: 0; }
+  @media (max-width: 620px) {
+    .doc table { font-size: 0.86rem; }
+    .doc th, .doc td { padding: 7px 8px; }
+    .doc td.num, .doc th.num { white-space: nowrap; }
+  }
 </style>
 
 <style>
@@ -89,7 +96,7 @@
 
     <div class="doc">
       <h2>Side by side</h2>
-      <table>
+      <div class="tbl-scroll"><table>
         <thead><tr><th>&nbsp;</th><th>PPF</th><th>NPS</th></tr></thead>
         <tbody>
           <tr><td><b>Return</b></td><td>7.1% a year, set by the government each quarter</td><td>Market-linked, depends on your equity and debt mix</td></tr>
@@ -99,7 +106,7 @@
           <tr><td><b>Equity exposure</b></td><td>None</td><td>Up to 75%, your choice</td></tr>
           <tr><td><b>Tax on maturity</b></td><td>Entirely tax-free</td><td>60% tax-free; 40% must buy an annuity, and the pension is taxed as income</td></tr>
         </tbody>
-      </table>
+      </table></div>
 
       <h2>The annuity rule is the real difference</h2>
       <p>This is the part people discover too late. At 60 you cannot simply take your NPS corpus and walk away. Around 60% can be taken as a lump sum, tax-free; the remaining 40% must be used to buy an annuity, and the pension it pays is taxed as ordinary income every year for the rest of your life.</p>

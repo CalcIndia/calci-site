@@ -40,6 +40,13 @@
   .ch-nav { display:flex; flex-wrap:wrap; gap:10px; justify-content:space-between; margin:26px 0 0; padding-top:16px; border-top:1px solid var(--line); font-size:0.92rem; }
   .ch-nav a { font-weight:700; }
   .player-link { display:inline-block; margin:6px 0 0; font-weight:700; }
+  .tbl-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 14px 0; }
+  .tbl-scroll > table { margin: 0; }
+  @media (max-width: 620px) {
+    .doc table { font-size: 0.86rem; }
+    .doc th, .doc td { padding: 7px 8px; }
+    .doc td.num, .doc th.num { white-space: nowrap; }
+  }
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -73,7 +80,7 @@
     <div class="doc">
     <p class="lead">A stop-loss is not a number you pick because it "feels safe". It is the price that proves your trade idea wrong. Pros choose from a few tested methods and then size the position to fit the stop, never the other way round.</p>
     <h2>Four ways to place a stop</h2>
-    <table>
+    <div class="tbl-scroll"><table>
       <thead><tr><th>Method</th><th>Where the stop goes</th><th>Good for</th></tr></thead>
       <tbody>
         <tr><td>Structure stop</td><td>Beyond the last swing low (for longs) or swing high (for shorts)</td><td>Trend and pullback trades</td></tr>
@@ -81,7 +88,7 @@
         <tr><td>Volatility (ATR) stop</td><td>1–2 × ATR away from entry, so normal noise does not hit it</td><td>Any trade; adapts to calm and wild days</td></tr>
         <tr><td>Percentage stop</td><td>A fixed % of the index (for example 0.27% or 0.5%)</td><td>Mechanical, tested rules</td></tr>
       </tbody>
-    </table>
+    </table></div>
     <h2>ATR: measuring normal noise</h2>
     <p>The <b>Average True Range (ATR)</b> is the average size of a candle's full range over the last N candles (usually 14), including gaps. On a 5-minute Nifty chart, an ATR of 18 means a typical candle moves about 18 points. A stop closer than 1 ATR will be hit by ordinary wiggles. Many traders use 1.5–2 ATR for intraday stops, and the daily ATR for swing trades.</p>
     <p class="note">This section has an interactive calculator. <a href="/learn-trading/#pro-4">Open the chapter in the course player</a> to use it.</p>

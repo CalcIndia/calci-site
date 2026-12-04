@@ -40,6 +40,13 @@
   .ch-nav { display:flex; flex-wrap:wrap; gap:10px; justify-content:space-between; margin:26px 0 0; padding-top:16px; border-top:1px solid var(--line); font-size:0.92rem; }
   .ch-nav a { font-weight:700; }
   .player-link { display:inline-block; margin:6px 0 0; font-weight:700; }
+  .tbl-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 14px 0; }
+  .tbl-scroll > table { margin: 0; }
+  @media (max-width: 620px) {
+    .doc table { font-size: 0.86rem; }
+    .doc th, .doc td { padding: 7px 8px; }
+    .doc td.num, .doc th.num { white-space: nowrap; }
+  }
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -73,7 +80,7 @@
     <div class="doc">
     <p class="lead">The same view can be expressed with an option expiring in two days or in a month. The choice changes your cost, your time decay, your sensitivity to IV and how much time the idea has to work.</p>
     <h2>The trade-off</h2>
-    <table>
+    <div class="tbl-scroll"><table>
       <thead><tr><th></th><th>Near expiry (weekly)</th><th>Further expiry (monthly)</th></tr></thead>
       <tbody>
         <tr><td>Premium</td><td>Cheap</td><td>More expensive</td></tr>
@@ -82,7 +89,7 @@
         <tr><td>Vega (IV sensitivity)</td><td>Low</td><td>Higher</td></tr>
         <tr><td>Time for the idea</td><td>Hours to days</td><td>Weeks</td></tr>
       </tbody>
-    </table>
+    </table></div>
     <h2>Matching expiry to the idea</h2>
     <ul>
       <li>Intraday momentum trade, out the same day: the current weekly ATM option is common, because it reacts strongly. Accept that decay is high.</li>

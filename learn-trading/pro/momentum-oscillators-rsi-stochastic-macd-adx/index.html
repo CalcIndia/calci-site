@@ -40,6 +40,13 @@
   .ch-nav { display:flex; flex-wrap:wrap; gap:10px; justify-content:space-between; margin:26px 0 0; padding-top:16px; border-top:1px solid var(--line); font-size:0.92rem; }
   .ch-nav a { font-weight:700; }
   .player-link { display:inline-block; margin:6px 0 0; font-weight:700; }
+  .tbl-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 14px 0; }
+  .tbl-scroll > table { margin: 0; }
+  @media (max-width: 620px) {
+    .doc table { font-size: 0.86rem; }
+    .doc th, .doc td { padding: 7px 8px; }
+    .doc td.num, .doc th.num { white-space: nowrap; }
+  }
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -84,7 +91,7 @@
     <p>The MACD histogram shows the gap between the MACD line and its signal line. Bars growing taller = momentum strengthening; bars shrinking = momentum fading, often before the lines cross. Many traders watch the histogram turning as an early warning.</p>
     <h2>ADX: is there a trend at all?</h2>
     <p>ADX measures trend <b>strength</b>, not direction. Below about 20: weak or no trend (range tools work better). Above about 25 and rising: a trending market (trend tools work better). Pros often use ADX to decide <b>which</b> type of strategy to apply.</p>
-    <table>
+    <div class="tbl-scroll"><table>
       <thead><tr><th>Tool</th><th>Question it answers</th><th>Best in</th></tr></thead>
       <tbody>
         <tr><td>RSI</td><td>How one-sided have recent moves been?</td><td>Both; levels shift with trend</td></tr>
@@ -92,7 +99,7 @@
         <tr><td>MACD histogram</td><td>Is momentum growing or fading?</td><td>Trends</td></tr>
         <tr><td>ADX</td><td>Is there a trend at all?</td><td>Choosing the strategy type</td></tr>
       </tbody>
-    </table>
+    </table></div>
     <h2>Avoid indicator overload</h2>
     <p>RSI, stochastic and MACD are all built from the same closing prices, so using all three is like asking the same question three times. Pick one momentum tool and one trend-strength tool, learn them deeply, and test any rule you build from them.</p>
     <div class="keys"><span class="lab">Key points</span>

@@ -40,6 +40,13 @@
   .ch-nav { display:flex; flex-wrap:wrap; gap:10px; justify-content:space-between; margin:26px 0 0; padding-top:16px; border-top:1px solid var(--line); font-size:0.92rem; }
   .ch-nav a { font-weight:700; }
   .player-link { display:inline-block; margin:6px 0 0; font-weight:700; }
+  .tbl-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 14px 0; }
+  .tbl-scroll > table { margin: 0; }
+  @media (max-width: 620px) {
+    .doc table { font-size: 0.86rem; }
+    .doc th, .doc td { padding: 7px 8px; }
+    .doc td.num, .doc th.num { white-space: nowrap; }
+  }
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -75,7 +82,7 @@
     <h2>The first rule: adjustment is not denial</h2>
     <p>An adjustment should reduce risk or improve the position's odds, not just postpone admitting a loss. If the original idea is wrong, closing is usually the best adjustment. Every adjustment also costs charges and spread.</p>
     <h2>Common adjustments</h2>
-    <table>
+    <div class="tbl-scroll"><table>
       <thead><tr><th>Situation</th><th>Adjustment</th><th>Effect</th></tr></thead>
       <tbody>
         <tr><td>Bought call, market rose fast</td><td>Sell a higher call (turn it into a bull call spread)</td><td>Locks in part of the gain, reduces decay</td></tr>
@@ -83,7 +90,7 @@
         <tr><td>Credit spread nearing short strike near expiry</td><td>Close it, or roll to a later expiry/farther strike for a credit</td><td>Avoids gamma risk; continues the trade with new risk</td></tr>
         <tr><td>Position delta too large</td><td>Add a small futures or option hedge</td><td>Reduces directional risk</td></tr>
       </tbody>
-    </table>
+    </table></div>
     <h2>Rolling</h2>
     <p><b>Rolling</b> means closing an option and opening a similar one at a different strike or expiry. Roll only if the new position is one you would open fresh today, and only if the credit or debit makes sense. Rolling a losing short option again and again ("rolling for credit") can turn a small loss into a disaster if the trend continues.</p>
     <h2>Delta hedging</h2>

@@ -40,6 +40,13 @@
   .ch-nav { display:flex; flex-wrap:wrap; gap:10px; justify-content:space-between; margin:26px 0 0; padding-top:16px; border-top:1px solid var(--line); font-size:0.92rem; }
   .ch-nav a { font-weight:700; }
   .player-link { display:inline-block; margin:6px 0 0; font-weight:700; }
+  .tbl-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 14px 0; }
+  .tbl-scroll > table { margin: 0; }
+  @media (max-width: 620px) {
+    .doc table { font-size: 0.86rem; }
+    .doc th, .doc td { padding: 7px 8px; }
+    .doc td.num, .doc th.num { white-space: nowrap; }
+  }
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -82,7 +89,7 @@
       <li>Only after finishing, calculate win rate, average win/loss, expectancy, profit factor and max drawdown.</li>
     </ul>
     <h2>Spreadsheet columns</h2>
-    <table>
+    <div class="tbl-scroll"><table>
       <thead><tr><th>Column</th><th>Example</th></tr></thead>
       <tbody>
         <tr><td>Date</td><td>14 Aug</td></tr>
@@ -97,7 +104,7 @@
         <tr><td>Charges + slippage (R)</td><td>−0.1</td></tr>
         <tr><td>Net R</td><td>+2.0</td></tr>
       </tbody>
-    </table>
+    </table></div>
     <h2>Avoiding self-deception</h2>
     <ul>
       <li>Don't peek ahead: decide each signal before revealing the next candles.</li>

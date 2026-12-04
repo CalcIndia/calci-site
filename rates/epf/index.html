@@ -38,6 +38,13 @@
   .lcard { border:1px solid var(--line); border-radius:12px; padding:14px 16px; background:var(--card); }
   .lcard b { display:block; margin-bottom:4px; }
   .lcard span { font-size:0.9rem; color:var(--muted); }
+  .tbl-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 14px 0; }
+  .tbl-scroll > table { margin: 0; }
+  @media (max-width: 620px) {
+    .doc table { font-size: 0.86rem; }
+    .doc th, .doc td { padding: 7px 8px; }
+    .doc td.num, .doc th.num { white-space: nowrap; }
+  }
 </style>
 
 <style>
