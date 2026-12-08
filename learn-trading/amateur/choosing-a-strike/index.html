@@ -47,6 +47,8 @@
     .doc th, .doc td { padding: 7px 8px; }
     .doc td.num, .doc th.num { white-space: nowrap; }
   }
+  .walk-how{display:block;margin-top:5px;font-size:0.92em;color:var(--muted)}
+  .walk-how b{color:var(--green)}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -89,11 +91,11 @@
     <p>For a small account (around ₹11,000), check the cost before you buy. If 1 lot costs more than half your account, the position is too big, whatever the strike.</p>
     <h2>What the chart walkthrough shows</h2>
     <ol>
-      <li>Nifty is at 25,500 with 3 days to expiry. The strike closest to the market price is called "at the money". It moves about 50 for every 100 points Nifty moves. One lot (65 units) costs about ₹7,200.</li>
-      <li>Calls with a strike <b>below</b> the market are "in the money". They cost more and move more like Nifty itself: the 25300 call moves about 77 per 100 but costs ₹15,500 a lot.</li>
-      <li>Calls with a strike <b>above</b> the market are "out of the money". They look cheap, but they move much less, and if Nifty doesn't get there by expiry they end at zero. Cheap is usually a trap.</li>
-      <li>For puts it is the other way round: strikes <b>above</b> the market are in the money, and strikes below are out of the money.</li>
-      <li>For your trades: pick the strike nearest the market, or one step in the money. Then put the cost of 1 lot into the calculator before buying. If it costs more than half your account, it is too big.</li>
+      <li>Nifty is at 25,500 with 3 days to expiry. The strike closest to the market price is called "at the money". It moves about 50 for every 100 points Nifty moves. One lot (65 units) costs about ₹7,200.<span class="walk-how"><b>How to tell —</b> it is the listed strike nearest the current price — strikes come in fixed steps (50 on Nifty, 100 on crude), so there is rarely one exactly at the price. The “moves about 50 per 100” is delta again, and it drifts as price and time change.</span></li>
+      <li>Calls with a strike <b>below</b> the market are "in the money". They cost more and move more like Nifty itself: the 25300 call moves about 77 per 100 but costs ₹15,500 a lot.<span class="walk-how"><b>How to tell —</b> a call whose strike is below the current price already has real value in it. You pay for that value up front, which is why it costs more and tracks the market more closely.</span></li>
+      <li>Calls with a strike <b>above</b> the market are "out of the money". They look cheap, but they move much less, and if Nifty doesn't get there by expiry they end at zero. Cheap is usually a trap.<span class="walk-how"><b>How to tell —</b> a low premium is a small number, not a small risk — the chance of ending at zero is what makes it cheap. Check the delta in your app: a low delta tells you how little of the move you would actually capture.</span></li>
+      <li>For puts it is the other way round: strikes <b>above</b> the market are in the money, and strikes below are out of the money.<span class="walk-how"><b>How to tell —</b> “in the money” always means the strike is on the profitable side of the current price — below it for a call, above it for a put. If you are unsure, ask whether the option would be worth anything if expiry were right now.</span></li>
+      <li>For your trades: pick the strike nearest the market, or one step in the money. Then put the cost of 1 lot into the calculator before buying. If it costs more than half your account, it is too big.<span class="walk-how"><b>How to tell —</b> premium × lot size against your account. The “half your account” line is a rule of thumb, and a loose one — most position-sizing methods work from what you would lose if the stop is hit, not from the cost of entry.</span></li>
     </ol>
     <h2>Words used in this chapter</h2>
     <dl>

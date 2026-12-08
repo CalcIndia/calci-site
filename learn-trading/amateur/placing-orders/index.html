@@ -47,6 +47,8 @@
     .doc th, .doc td { padding: 7px 8px; }
     .doc td.num, .doc th.num { white-space: nowrap; }
   }
+  .walk-how{display:block;margin-top:5px;font-size:0.92em;color:var(--muted)}
+  .walk-how b{color:var(--green)}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -89,11 +91,11 @@
     <p>Every trade also pays charges: brokerage, exchange fees and taxes, roughly ₹50–80 for a round trip on 1 option lot. Add them to every plan; they decide whether small targets are worth it.</p>
     <h2>What the chart walkthrough shows</h2>
     <ol>
-      <li><b>Market order</b>: buy right now at whatever price sellers are asking. It is fast, but in a quick candle the price you see (420) may be gone by the time your order arrives, and you pay 423. That gap is called slippage.</li>
-      <li><b>Limit order</b>: you set the most you will pay, for example 421. You never pay more. If the price runs away to 430 without coming back, the order just sits unfilled. You missed one trade, but you lost nothing.</li>
-      <li><b>Stop-loss order</b>: you set a trigger price (416) and a limit price (413). When the price touches the trigger, a sell order goes in at your limit. Keep the limit a few points below the trigger so it still fills in a fast fall.</li>
-      <li>If the gap between trigger and limit is too small, a fast fall can jump past your limit. The order stays <b>Open</b> and you are still in the trade, losing. After a stop triggers, check the order shows "Executed". If it says "Open", exit straight away.</li>
-      <li>Every buy and sell has charges: brokerage, exchange fees and taxes. For 1 lot that's roughly ₹50–80 per round trip (check your broker's charges page for the exact amount). Include it in every plan. Small targets get eaten by charges.</li>
+      <li><b>Market order</b>: buy right now at whatever price sellers are asking. It is fast, but in a quick candle the price you see (420) may be gone by the time your order arrives, and you pay 423. That gap is called slippage.<span class="walk-how"><b>How to tell —</b> the difference between the price you clicked and the price you got. It grows when the market is fast and when the gap between the best buy and sell quotes — the spread — is wide. Both are worst in the first and last minutes of a session.</span></li>
+      <li><b>Limit order</b>: you set the most you will pay, for example 421. You never pay more. If the price runs away to 430 without coming back, the order just sits unfilled. You missed one trade, but you lost nothing.<span class="walk-how"><b>How to tell —</b> a limit order controls price but not whether you trade at all. A market order controls whether you trade but not the price. Neither is better; they fail in opposite directions.</span></li>
+      <li><b>Stop-loss order</b>: you set a trigger price (416) and a limit price (413). When the price touches the trigger, a sell order goes in at your limit. Keep the limit a few points below the trigger so it still fills in a fast fall.<span class="walk-how"><b>How to tell —</b> the trigger wakes the order up, the limit caps what you will accept. Leaving a few points between them is what lets it still fill when price is moving quickly.</span></li>
+      <li>If the gap between trigger and limit is too small, a fast fall can jump past your limit. The order stays <b>Open</b> and you are still in the trade, losing. After a stop triggers, check the order shows "Executed". If it says "Open", exit straight away.<span class="walk-how"><b>How to tell —</b> after any stop fires, look at the order book and confirm the status reads Executed. An order sitting at Open means you are still in the position. This is a habit worth building, because it is checked least when things are going worst.</span></li>
+      <li>Every buy and sell has charges: brokerage, exchange fees and taxes. For 1 lot that's roughly ₹50–80 per round trip (check your broker's charges page for the exact amount). Include it in every plan. Small targets get eaten by charges.<span class="walk-how"><b>How to tell —</b> brokers publish a charges page, and most apps show a contract note after each trade with the exact breakdown. Use your own figures, not an estimate from a lesson — they differ by broker and change over time.</span></li>
     </ol>
     <h2>Words used in this chapter</h2>
     <dl>

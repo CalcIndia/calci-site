@@ -47,6 +47,8 @@
     .doc th, .doc td { padding: 7px 8px; }
     .doc td.num, .doc th.num { white-space: nowrap; }
   }
+  .walk-how{display:block;margin-top:5px;font-size:0.92em;color:var(--muted)}
+  .walk-how b{color:var(--green)}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -89,10 +91,10 @@
     <p>The money is very different. One Nifty lot is 65 units, so every option point is ₹65 (versus ₹10 on Crude Mini). A 10-point stop on the option is about ₹650: 6% of an ₹11,000 account, double the usual safe limit of 3%. So on Nifty you need tighter stops, or you accept that each trade risks a large part of the account.</p>
     <h2>What the chart walkthrough shows</h2>
     <ol>
-      <li>This is the Nifty 50 index. Look at the volume panel: it is empty. The index is a number worked out from 50 shares. Nobody trades the index itself, so it has no volume.</li>
-      <li>So the green line here is a plain day-average price, not a real VWAP. For real volume and VWAP, open the Nifty futures chart, or the chart of the option you are trading. Most broker apps show both on option charts.</li>
-      <li>Everything else from Part 1 works the same. This was an up day above a rising average, and the dips to the blue line held.</li>
-      <li>The big difference is money. One Nifty lot is 65 units, so every option point is ₹65. A 10-point stop costs about ₹650, which is 6% of a ₹11,000 account. That is double the safe limit.</li>
+      <li>This is the Nifty 50 index. Look at the volume panel: it is empty. The index is a number worked out from 50 shares. Nobody trades the index itself, so it has no volume.<span class="walk-how"><b>How to tell —</b> an index is a calculation over 50 shares, not something that trades, so there is nothing to count. Anything volume-based — including real VWAP — cannot be computed on it.</span></li>
+      <li>So the green line here is a plain day-average price, not a real VWAP. For real volume and VWAP, open the Nifty futures chart, or the chart of the option you are trading. Most broker apps show both on option charts.<span class="walk-how"><b>How to tell —</b> the futures chart or the option's own chart, both of which are traded instruments with genuine volume. If your app shows a VWAP on a spot index chart, treat it as a plain average, because that is what it is.</span></li>
+      <li>Everything else from Part 1 works the same. This was an up day above a rising average, and the dips to the blue line held.<span class="walk-how"><b>How to tell —</b> everything based only on price — levels, boxes, day type, moving averages. What does not carry over is every volume confirmation from chapter 2 onwards.</span></li>
+      <li>The big difference is money. One Nifty lot is 65 units, so every option point is ₹65. A 10-point stop costs about ₹650, which is 6% of a ₹11,000 account. That is double the safe limit.<span class="walk-how"><b>How to tell —</b> points at risk × value per point, then divide by your account size. The arithmetic here is right: 10 × 65 = ₹650, which is about 6% of ₹11,000. Many position-sizing conventions suggest keeping risk per trade far below that.</span></li>
     </ol>
     <h2>Words used in this chapter</h2>
     <dl>

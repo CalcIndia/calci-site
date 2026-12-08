@@ -47,6 +47,8 @@
     .doc th, .doc td { padding: 7px 8px; }
     .doc td.num, .doc th.num { white-space: nowrap; }
   }
+  .walk-how{display:block;margin-top:5px;font-size:0.92em;color:var(--muted)}
+  .walk-how b{color:var(--green)}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -89,10 +91,10 @@
     <p>This is why the course's rules close intraday option trades the same day, and why the app's rules exit at 15:15.</p>
     <h2>What the chart walkthrough shows</h2>
     <ol>
-      <li>This is a Crude Mini 7800 call while crude stays exactly at 7,800 for a month. The market doesn't move at all, yet the option loses value every single day. This is called time decay.</li>
-      <li>The loss is slow when expiry is far away and very fast at the end. In the last week the option loses about as much value as in the three weeks before it.</li>
-      <li>Nifty weekly options are short-lived. An at-the-money Nifty option with 3 days left is worth about 111. With 1 day left it is worth about 64, if Nifty doesn't move. A weekend counts as days of decay, so Friday to Monday costs a lot.</li>
-      <li>Rules: exit intraday option trades the same day. Never carry an option that expires in the next few days over a weekend. On expiry day itself, only trade if you will be out within minutes.</li>
+      <li>This is a Crude Mini 7800 call while crude stays exactly at 7,800 for a month. The market doesn't move at all, yet the option loses value every single day. This is called time decay.<span class="walk-how"><b>How to tell —</b> part of a premium is paid for the time remaining in which the market could move your way. Each day there is less of that time left, so that part shrinks. The effect is called theta and your app will show it.</span></li>
+      <li>The loss is slow when expiry is far away and very fast at the end. In the last week the option loses about as much value as in the three weeks before it.<span class="walk-how"><b>How to tell —</b> it is not a straight line — it steepens as expiry approaches. That is why the last week costs roughly as much as the three before it. You can see the curve for your own option by looking at theta day by day.</span></li>
+      <li>Nifty weekly options are short-lived. An at-the-money Nifty option with 3 days left is worth about 111. With 1 day left it is worth about 64, if Nifty doesn't move. A weekend counts as days of decay, so Friday to Monday costs a lot.<span class="walk-how"><b>How to tell —</b> decay runs on calendar days, not trading days. Holding a short-dated option over a weekend means paying for two days in which the market cannot move at all.</span></li>
+      <li>Rules: exit intraday option trades the same day. Never carry an option that expires in the next few days over a weekend. On expiry day itself, only trade if you will be out within minutes.<span class="walk-how"><b>How to tell —</b> each rule here exists to keep decay from quietly eating a position. They constrain how long you hold; they say nothing about whether a trade is a good idea in the first place.</span></li>
     </ol>
     <h2>Words used in this chapter</h2>
     <dl>

@@ -47,6 +47,8 @@
     .doc th, .doc td { padding: 7px 8px; }
     .doc td.num, .doc th.num { white-space: nowrap; }
   }
+  .walk-how{display:block;margin-top:5px;font-size:0.92em;color:var(--muted)}
+  .walk-how b{color:var(--green)}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -90,13 +92,13 @@
     <p>Honest record: in the 2015–2026 test it made a profit in 12 of 12 years, but won only about 42 trades in 100. In the latest 16 months tested it made only about ₹3,000 from 324 trades. Expect runs of losses; the rule only works if you take every signal, including the one after three losers.</p>
     <h2>What the chart walkthrough shows</h2>
     <ol>
-      <li>This is the first of two tested intraday rules. The bottom panel is RSI, worked out from <b>today's Nifty candles only</b>, 14 at a time. The dashed lines are at 60 and 40. While RSI stays between them, nothing happens.</li>
-      <li>RSI fell below 40 at 9:50, but the rule was not counting yet. It waits for 16 of today's candles, so its first check is at 10:35. The time window for a new signal is 10:35 to 13:30.</li>
-      <li>At 10:30 RSI bounced to 41. The 10:35 candle closed at 22,965 and RSI dropped to 37: a fresh cross below 40. That is the signal. The signal: RSI 60/40 says buy a PUT.</li>
-      <li>The rule buys at the next candle: Nifty 22,967, an at-the-money put. The stop is 0.27% of Nifty away, at 23,029. That is 62 points, about ₹2,100 on 1 lot with charges. There is no target.</li>
-      <li>No target means you hold until the 15:15 exit, unless the stop is hit first. Nifty fell to 22,650 at 14:45, and the 15:10 candle closed at 22,739. Result: +227 points, about +₹7,300 on 1 lot. One day like this pays for three or four stops.</li>
-      <li>Most days are not like that. On 22 Oct, RSI crossed above 60 when the 10:55 candle closed (58 → 62). The rule said buy a CALL at Nifty 22,742, with the stop at 22,680.</li>
-      <li>Within 50 minutes Nifty fell back to the stop: −61 points, about −₹2,050. In the 11-year test this rule lost on 58 of every 100 trades. It still made money, because the winning days were much bigger than the losing ones.</li>
+      <li>This is the first of two tested intraday rules. The bottom panel is RSI, worked out from <b>today's Nifty candles only</b>, 14 at a time. The dashed lines are at 60 and 40. While RSI stays between them, nothing happens.<span class="walk-how"><b>How to tell —</b> RSI over 14 candles, computed from today's session only, so it restarts each morning. 60 and 40 are the thresholds this particular rule uses — not standard RSI levels, which are 70 and 30.</span></li>
+      <li>RSI fell below 40 at 9:50, but the rule was not counting yet. It waits for 16 of today's candles, so its first check is at 10:35. The time window for a new signal is 10:35 to 13:30.<span class="walk-how"><b>How to tell —</b> a 14-period indicator is unreliable until it has at least 14 candles behind it, hence the 16-candle wait. The time window exists to avoid the noisy open and the close; it is a design choice of this rule, not a market law.</span></li>
+      <li>At 10:30 RSI bounced to 41. The 10:35 candle closed at 22,965 and RSI dropped to 37: a fresh cross below 40. That is the signal. The signal: RSI 60/40 says buy a PUT.<span class="walk-how"><b>How to tell —</b> RSI must come back above the level and then close below it again. Without that reset, one wobble around the line would produce repeated signals.</span></li>
+      <li>The rule buys at the next candle: Nifty 22,967, an at-the-money put. The stop is 0.27% of Nifty away, at 23,029. That is 62 points, about ₹2,100 on 1 lot with charges. There is no target.<span class="walk-how"><b>How to tell —</b> it is a fixed fraction of the index level, so the stop in points scales with the market rather than being a flat number. It is a parameter chosen during testing — a different value would give different results.</span></li>
+      <li>No target means you hold until the 15:15 exit, unless the stop is hit first. Nifty fell to 22,650 at 14:45, and the 15:10 candle closed at 22,739. Result: +227 points, about +₹7,300 on 1 lot. One day like this pays for three or four stops.<span class="walk-how"><b>How to tell —</b> it is one outcome, chosen to show how the exit works. A single good day tells you nothing about the rule — only a large sample would, and even then only about the past.</span></li>
+      <li>Most days are not like that. On 22 Oct, RSI crossed above 60 when the 10:55 candle closed (58 → 62). The rule said buy a CALL at Nifty 22,742, with the stop at 22,680.<span class="walk-how"><b>How to tell —</b> the same rule, correctly followed, producing a loss. Any description of a method that only shows winning days is misleading by omission.</span></li>
+      <li>Within 50 minutes Nifty fell back to the stop: −61 points, about −₹2,050. In the 11-year test this rule lost on 58 of every 100 trades. It still made money, because the winning days were much bigger than the losing ones.<span class="walk-how"><b>How to tell —</b> losing more often than winning is normal for rules that cut losses quickly and let winners run. It also means long losing streaks are expected. Past test results, however carefully produced, are not a forecast of future results.</span></li>
     </ol>
     <h2>Words used in this chapter</h2>
     <dl>

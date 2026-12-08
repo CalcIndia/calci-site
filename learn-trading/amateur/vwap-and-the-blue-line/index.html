@@ -47,6 +47,8 @@
     .doc th, .doc td { padding: 7px 8px; }
     .doc td.num, .doc th.num { white-space: nowrap; }
   }
+  .walk-how{display:block;margin-top:5px;font-size:0.92em;color:var(--muted)}
+  .walk-how b{color:var(--green)}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -89,10 +91,10 @@
     <p>Put them together: on an up day, price is above a rising VWAP and dips stop at the blue line. That simple picture is enough to say "today I only look for calls".</p>
     <h2>What the chart walkthrough shows</h2>
     <ol>
-      <li>The green line is VWAP: the day's average price, giving more weight to prices where more was traded. Think of it as the day's "fair price".</li>
-      <li>When price stays <b>above</b> VWAP, buyers keep paying more than the day's average: buyers are in control. Look at VWAP itself too: it is sloping <b>up</b>.</li>
-      <li>The blue line is the average of the last 9 candles, so it hugs the price. On a strong day, dips stop at the blue line and bounce.</li>
-      <li>The whole day stayed above a rising VWAP: an <b>up day</b>. On a day like this you only look for calls.</li>
+      <li>The green line is VWAP: the day's average price, giving more weight to prices where more was traded. Think of it as the day's "fair price".<span class="walk-how"><b>How to tell —</b> VWAP is under indicators in most apps, usually by that exact name. It resets at the first candle of the session, so it means very little until 30–45 minutes of trading has built up. Being volume-weighted, it needs a market that has real volume — see chapter 18 on the index.</span></li>
+      <li>When price stays <b>above</b> VWAP, buyers keep paying more than the day's average: buyers are in control. Look at VWAP itself too: it is sloping <b>up</b>.<span class="walk-how"><b>How to tell —</b> compare where the line sits now against where it sat 30 minutes ago. Nearly the same height means flat. There is no standard angle that counts as sloping; your eye is the instrument, so be consistent.</span></li>
+      <li>The blue line is the average of the last 9 candles, so it hugs the price. On a strong day, dips stop at the blue line and bounce.<span class="walk-how"><b>How to tell —</b> a 9-period moving average — the average close of the last 9 candles, recalculated each candle. Nine is a convention, not a special number. A 10 or 20 setting behaves the same way, just more slowly.</span></li>
+      <li>The whole day stayed above a rising VWAP: an <b>up day</b>. On a day like this you only look for calls.<span class="walk-how"><b>How to tell —</b> when judging whether price stayed on one side of VWAP, look at where candles <i>closed</i>. A wick poking through is ordinary. This describes the day that happened; it is not a prediction that the next one looks the same.</span></li>
     </ol>
     <h2>Words used in this chapter</h2>
     <dl>
