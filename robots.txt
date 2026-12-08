@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://calci.co.in/sitemap.xml
+Sitemap: https://calci.co.in/sitemap-main.xml
