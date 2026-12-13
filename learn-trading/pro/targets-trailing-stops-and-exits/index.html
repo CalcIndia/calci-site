@@ -47,6 +47,10 @@
     .doc th, .doc td { padding: 7px 8px; }
     .doc td.num, .doc th.num { white-space: nowrap; }
   }
+
+  .sec-how{margin:12px 0 2px;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:0.95rem;line-height:1.6;color:var(--muted)}
+  .sec-how b{color:var(--ink)}
+  .sec-how .hl{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--brand,#0a8c74);margin-bottom:5px}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -88,9 +92,11 @@
         <tr><td>Time exit</td><td>At a set time (e.g. 15:15) or after N days</td><td>Medium</td><td>Depends on the day</td></tr>
       </tbody>
     </table></div>
-    <h2>Fixed targets</h2>
+    <div class="sec-how"><b>How to read this</b> — Read down the win-rate and win-size columns together: the three styles mostly trade one against the other rather than one being better. Which suits you depends on what you can sit through, because a style whose rules you abandon in the moment performs worse than a style you follow.</div>
+<h2>Fixed targets</h2>
     <p>Good when you trade ranges, levels and mean reversion: price has a natural "magnet" (the other side of the box, VWAP, yesterday's close). Common choices: the measured move (box height), the next support or resistance, or a multiple of risk such as 2R.</p>
-    <h2>Trailing stops</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>A fixed target only makes sense when there is something at the target: pick the level first, then check the trade still pays after costs at that distance, and skip it if it does not. Setting the target as “2R” because 2R sounds right, with nothing at that price, is how traders end up with targets that get missed by a few points again and again.</div>
+<h2>Trailing stops</h2>
     <ul>
       <li><b>Swing trail:</b> move the stop below each new higher low.</li>
       <li><b>Moving-average trail:</b> exit when a candle closes below the 20-period average.</li>
@@ -98,12 +104,17 @@
       <li><b>Breakeven step:</b> move to entry after +1R, then trail.</li>
       <li>Trailing works best on trend days; on choppy days it gives back profits.</li>
     </ul>
-    <h2>Partial exits</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>Each of these trails is a different answer to “what would mean the move is over?” — a broken higher low, a close below an average, a fall of so much ATR from the peak. Choose the one that matches the reason you entered. The numbers in them (20-period, 2.5 × ATR) are conventions, so test a neighbourhood: if the trail only works at 2.5 and fails at 2 and 3, it is fitted to the past rather than to the market.</div>
+<h2>Partial exits</h2>
     <p>Some traders sell half at 1R or 1.5R and trail the rest. It feels comfortable and reduces the pain of giving back profits, but it also cuts the biggest winners in half. Test it: in many trend strategies, partial exits lower total profit even though they raise the win rate.</p>
-    <h2>Time exits and why the tested rules used 15:15</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>Before adopting partial exits, work out what they cost you: take your test's trades, cap half of each winner at 1R, and recompute. Whether the comfort is worth it is then a number rather than a feeling. Note that partials raise the win rate, which is precisely why they feel better — and why win rate is a poor way to judge them.</div>
+<h2>Time exits and why the tested rules used 15:15</h2>
     <p>Intraday option buyers must be out before the close to avoid overnight risk and next-day decay. The tested Trend follow and RSI 60/40 rules used no target and a 15:15 exit, because on trend days the move often continues into the afternoon. That design wins only about 42% of the time, but the winners are large.</p>
-    <h2>Match the exit to the strategy</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>Why a time exit at all: an intraday option position carries overnight gap risk and a fresh day of decay, neither of which the entry reasoning accounted for. The specific time is chosen, not optimal — anything that reliably gets you out before the close does the same job, and leaving a wide margin before 15:30 matters more than the exact minute, since spreads widen into the close.</div>
+<h2>Match the exit to the strategy</h2>
     <p>Range or reversal idea → fixed target. Breakout or trend idea → trailing stop or time exit. Never mix them in the middle of a trade: switching from "target" to "let it run" because you feel greedy is how planned winners become losers.</p>
+        <div class="sec-how"><span class="hl">How to apply</span>The useful discipline here is to write the exit style on the order ticket with the entry. Switching style mid-trade almost always happens in one direction — towards holding — and the trades where it feels most justified are the ones where it costs the most.</div>
+
     <div class="keys"><span class="lab">Key points</span>
       <ul>
         <li>Fixed targets suit ranges; trailing stops and time exits suit trends.</li>

@@ -47,6 +47,10 @@
     .doc th, .doc td { padding: 7px 8px; }
     .doc td.num, .doc th.num { white-space: nowrap; }
   }
+
+  .sec-how{margin:12px 0 2px;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:0.95rem;line-height:1.6;color:var(--muted)}
+  .sec-how b{color:var(--ink)}
+  .sec-how .hl{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--brand,#0a8c74);margin-bottom:5px}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -81,17 +85,21 @@
     <p class="lead">Trading options and futures on individual stocks is different from index trading. Stocks gap on company news, some contracts are illiquid, positions can be banned, and anything held to expiry is settled by actual delivery of shares.</p>
     <h2>Physical settlement</h2>
     <p>Stock futures and in-the-money stock options held to expiry are settled by <b>delivery of shares</b>, not cash. A long in-the-money call held to expiry means you must pay for and receive the full lot of shares, which can be lakhs of rupees. Brokers usually ask for higher margin near expiry and may close positions themselves. Plan to exit stock F&O positions before the last few days.</p>
-    <h2>F&O ban period</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The practical rule is a date in your calendar, not a judgement: decide how many days before expiry you will be out of stock F&O, and keep to it regardless of the position. Note brokers may act before you do, and their margin requirements near expiry can force an exit at a price you did not choose.</div>
+<h2>F&O ban period</h2>
     <p>Each stock has a market-wide position limit (MWPL). When open interest across all traders goes above 95% of that limit, the stock enters a <b>ban period</b>: no new positions can be opened; you can only reduce existing ones. Increasing a position in a banned stock attracts penalties. Exchanges publish the ban list daily.</p>
-    <h2>Results and news risk</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The 95% threshold and the ban mechanics are exchange rules that have been revised before, so check the current position limits rather than relying on the figure here. The operational point is that a ban removes your ability to add, not your ability to exit — but it also removes other people's, which can widen spreads sharply.</div>
+<h2>Results and news risk</h2>
     <ul>
       <li>Stocks can move 5–15% on quarterly results. Option IV rises before results and crushes after.</li>
       <li>Holding short options into results is one of the commonest ways to take a large loss.</li>
       <li>Check the results calendar before trading any stock option.</li>
     </ul>
-    <h2>Liquidity and spreads</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The 5–15% range is an illustration of typical results-day moves, not a bound — individual stocks have moved well beyond it. The checkable action is the last line: look up the results date before entering any stock option, because it is the one risk here that is known in advance.</div>
+<h2>Liquidity and spreads</h2>
     <p>Only a small set of stocks have liquid options. Away from the money or in less active stocks, bid-ask spreads can be wide. Prefer stock futures or the most liquid strikes, and use limit orders.</p>
-    <h2>Index vs stock</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The test to apply is the same spread-as-a-percentage-of-premium check from the expiry chapter. In less active stock options that percentage can be large enough to dominate the trade's expected outcome, which is why the section points to futures or the most liquid strikes.</div>
+<h2>Index vs stock</h2>
     <div class="tbl-scroll"><table>
       <thead><tr><th></th><th>Index options</th><th>Stock options</th></tr></thead>
       <tbody>
@@ -101,6 +109,8 @@
         <tr><td>Ban periods</td><td>No</td><td>Yes</td></tr>
       </tbody>
     </table></div>
+        <div class="sec-how"><b>How to read this</b> — The settlement row is the one with practical consequences for a retail trader, since physical delivery can require money far beyond the premium paid. Read the table as a list of extra risks stock options carry, not as a ranking.</div>
+
     <div class="keys"><span class="lab">Key points</span>
       <ul>
         <li>Stock F&O held to expiry is settled by delivery of shares.</li>

@@ -47,6 +47,10 @@
     .doc th, .doc td { padding: 7px 8px; }
     .doc td.num, .doc th.num { white-space: nowrap; }
   }
+
+  .sec-how{margin:12px 0 2px;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:0.95rem;line-height:1.6;color:var(--muted)}
+  .sec-how b{color:var(--ink)}
+  .sec-how .hl{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--brand,#0a8c74);margin-bottom:5px}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -82,18 +86,23 @@
     <h2>Losing streaks are normal</h2>
     <p>If a strategy wins 40% of the time, the chance of any single trade losing is 60%. Over 100 trades, a run of 7 or more losses in a row is more likely than not. Over a few hundred trades, 9–10 in a row is quite possible. None of this means the strategy is broken.</p>
     <p>The tested rules in the Amateur course (about 42 wins in 100) went through months where they lost money, and still finished most years in profit.</p>
-    <h2>Drawdown: the fall from the peak</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>You can check the streak length yourself: with a 60% chance of losing, the chance of 7 straight losses in any given run of 7 is 0.6⁷, about 2.8% — small on its own, which is exactly why it becomes likely once there are a hundred overlapping chances for it to happen. That is the whole reason a long streak says nothing about whether the rules still work.</div>
+<h2>Drawdown: the fall from the peak</h2>
     <p><b>Drawdown</b> is how far the account has fallen from its highest point. <b>Maximum drawdown</b> is the worst such fall over a period. It is the number that decides whether you can emotionally and financially stay with a strategy.</p>
     <p>The recovery maths is cruel: after a 20% fall you need +25% to get back; after −50% you need +100%; after −80% you need +400%. That is why limiting drawdown matters more than squeezing out extra return.</p>
-    <h2>Plan for the drawdown before it happens</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The recovery figures are plain arithmetic, not opinion: to undo a fall of x you need x ÷ (1 − x), which is why the gap widens so fast. Measure drawdown from the highest point the account ever reached, not from where the month began — measuring from the month's start is how people convince themselves a long decline is a series of small ones.</div>
+<h2>Plan for the drawdown before it happens</h2>
     <ul>
       <li>From your test, note the maximum drawdown and the longest losing streak.</li>
       <li>Assume the live drawdown will be about <b>1.5–2 times</b> worse than the test.</li>
       <li>Choose a risk per trade so that this worst case is a loss you can accept (for example, under 20% of the account).</li>
       <li>Write a rule for when to stop and review: for example, if the live drawdown goes past 2× the tested maximum, pause and check whether the market or the execution has changed.</li>
     </ul>
-    <h2>What not to do in a drawdown</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>Where “1.5–2 times worse” comes from: it is a margin of safety people apply because a test's worst stretch is the worst of one particular history, and the future gets to try again. There is no law behind the multiplier — treat it as the minimum cushion, and if the resulting worst case is one you could not sit through, cut risk until it is.</div>
+<h2>What not to do in a drawdown</h2>
     <p>Do not increase size to "win it back". Do not switch strategies every week. Do not change the rules mid-streak. Check whether you followed the rules: if you did, the streak is probably normal variance; if you didn't, the problem is execution, not the strategy.</p>
+        <div class="sec-how"><span class="hl">How to apply</span>The practical test for “was it variance or me?” is in the journal, not the P&L: count the trades in the streak that followed the written rules exactly. If nearly all did, there is nothing to fix. If several did not, the streak is telling you about execution, and changing the strategy would hide the real problem.</div>
+
     <div class="keys"><span class="lab">Key points</span>
       <ul>
         <li>Long losing streaks are normal even for good strategies.</li>

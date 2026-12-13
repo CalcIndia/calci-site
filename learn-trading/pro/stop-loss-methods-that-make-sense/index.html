@@ -47,6 +47,10 @@
     .doc th, .doc td { padding: 7px 8px; }
     .doc td.num, .doc th.num { white-space: nowrap; }
   }
+
+  .sec-how{margin:12px 0 2px;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:0.95rem;line-height:1.6;color:var(--muted)}
+  .sec-how b{color:var(--ink)}
+  .sec-how .hl{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--brand,#0a8c74);margin-bottom:5px}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -89,20 +93,26 @@
         <tr><td>Percentage stop</td><td>A fixed % of the index (for example 0.27% or 0.5%)</td><td>Mechanical, tested rules</td></tr>
       </tbody>
     </table></div>
-    <h2>ATR: measuring normal noise</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The four are not alternatives to pick by taste — each needs a different thing to be true. A structure stop needs a visible swing point; a level stop needs a level the crowd watches; an ATR stop needs enough account to afford the distance; a percentage stop needs nothing, which is why it is the weakest. Decide which applies before you enter, and if none does, that is a reason not to take the trade.</div>
+<h2>ATR: measuring normal noise</h2>
     <p>The <b>Average True Range (ATR)</b> is the average size of a candle's full range over the last N candles (usually 14), including gaps. On a 5-minute Nifty chart, an ATR of 18 means a typical candle moves about 18 points. A stop closer than 1 ATR will be hit by ordinary wiggles. Many traders use 1.5–2 ATR for intraday stops, and the daily ATR for swing trades.</p>
     <p class="note">This section has an interactive calculator. <a href="/learn-trading/#pro-4">Open the chapter in the course player</a> to use it.</p>
-    <h2>Time stops</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The 14 in “14-period ATR” is a default inherited from the indicator's original publication, not a tested optimum — 20 or 10 behave much the same. What matters more is matching the timeframe: use the ATR of the chart you are trading, because a 5-minute ATR used on a daily trade gives a stop that noise clears in minutes. Likewise 1.5–2 ATR is a convention; the honest version is to look at how often your test's winners dipped below various multiples before working.</div>
+<h2>Time stops</h2>
     <p>Some trades fail by doing nothing. A <b>time stop</b> says: if the trade has not moved at least halfway to target within, say, 45 minutes (or 3 days for a swing trade), exit. This matters most with options, where time decay keeps eating the premium while you wait.</p>
-    <h2>Stops on options: index level or option price?</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>Pick the time limit from the trade's own logic, not the clock: if the reason for the trade was a breakout continuing, the trade has failed once price has sat still for longer than such breakouts usually take to run in your test. 45 minutes and 3 days are illustrations of that idea, not settings. On options the cost of waiting is visible — check theta before deciding how long you are willing to sit.</div>
+<h2>Stops on options: index level or option price?</h2>
     <p>Option prices jump around more than the index, especially near expiry, so a stop on the option price can be hit by a spike in the bid-ask spread. Many traders watch the <b>index level</b> for the stop decision and then exit the option. Whatever you choose, decide it before entry and write it down.</p>
-    <h2>Rules that never change</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>A way to decide: stop on whichever series the trade's reasoning lives in. If the idea is “Nifty holds above yesterday's high”, the index is what can invalidate it, and an option-price stop will sometimes exit a trade that is still right. The cost of the index-stop approach is that you cannot leave a resting order, so it requires you to be watching — which is itself a reason to prefer it only when you are.</div>
+<h2>Rules that never change</h2>
     <ul>
       <li>Decide the stop before you enter.</li>
       <li>Move a stop only in the direction of the trade (to lock profit), never further away.</li>
       <li>If the right stop is too far for your account, reduce size or skip; don't move the stop closer to a meaningless place.</li>
       <li>Expect slippage: in fast markets you may exit a little beyond your stop.</li>
     </ul>
+        <div class="sec-how"><span class="hl">How to apply</span>The second rule is the one that quietly breaks: moving a stop away is almost never a decision, it is a reaction to being wrong. The defence is mechanical — place the stop as an order with the entry, so moving it takes a deliberate action you will notice yourself taking.</div>
+
     <div class="keys"><span class="lab">Key points</span>
       <ul>
         <li>Stops go where the idea is proven wrong: structure, level, volatility or a tested %.</li>

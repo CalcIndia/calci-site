@@ -47,6 +47,10 @@
     .doc th, .doc td { padding: 7px 8px; }
     .doc td.num, .doc th.num { white-space: nowrap; }
   }
+
+  .sec-how{margin:12px 0 2px;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:0.95rem;line-height:1.6;color:var(--muted)}
+  .sec-how b{color:var(--ink)}
+  .sec-how .hl{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--brand,#0a8c74);margin-bottom:5px}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -81,22 +85,27 @@
     <p class="lead">With several positions open, you can't manage them one by one. Legends add up the Greeks of the whole book and ask: if the market moves 1%, or IV rises 2 points, or a day passes, what happens to the total?</p>
     <h2>Net delta: your real direction</h2>
     <p>Add the deltas of all positions (× lot size × lots). A book that is long 2 calls with delta 0.5 and short 1 future has net delta 2 × 0.5 × 65 − 65 = 0: it doesn't care about small moves. Net delta tells you how much you gain or lose for each point of the market.</p>
-    <h2>Net gamma, theta and vega</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The worked figure depends on the current lot size, so recompute it with today's number rather than the one quoted. Note what net delta near zero does and does not mean: it describes sensitivity to a small move at this instant, and it changes as soon as the market moves, which is what gamma measures.</div>
+<h2>Net gamma, theta and vega</h2>
     <ul>
       <li><b>Net gamma:</b> how fast your net delta changes. Short-gamma books (option sellers) see their delta swing against them as the market moves.</li>
       <li><b>Net theta:</b> what the book earns or loses per day if nothing moves.</li>
       <li><b>Net vega:</b> what the book gains or loses if IV moves 1 point.</li>
       <li>Trade-off: positive theta usually comes with negative gamma and vega. You get paid to carry the risk of big moves and volatility spikes.</li>
     </ul>
-    <h2>Scenario tables</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The trade-off in the last line is the structural fact of option selling: positive theta comes packaged with negative gamma and vega, so the daily income and the tail risk are the same position. Note these are all instantaneous figures that change with price, time and IV.</div>
+<h2>Scenario tables</h2>
     <p>Professionals keep a table of the book's profit/loss for moves of −3%, −2%, −1%, 0, +1%, +2%, +3%, and for IV up and down. If any cell shows a loss the account cannot take, the book is too big or needs a hedge, whatever the Greeks look like today.</p>
-    <h2>Adjusting and hedging</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The ±3% grid is a convention for “plausible range”, not a bound — larger single-day index moves have occurred, so extend the table beyond it. The last sentence is the rule that makes the exercise worth doing: a cell you could not survive overrides whatever the Greeks look like today.</div>
+<h2>Adjusting and hedging</h2>
     <ul>
       <li>Reduce net delta by closing part of the winning side or adding an opposite position.</li>
       <li>Reduce gamma risk by closing short options near expiry, or buying protective wings.</li>
       <li>Reduce vega risk before events by cutting positions that lose if IV jumps.</li>
       <li>Every adjustment costs money; adjust to defined limits (e.g. keep net delta within ±0.3 lots), not on every wiggle.</li>
     </ul>
+        <div class="sec-how"><span class="hl">How to apply</span>The last line is the one that saves money: adjust to pre-written limits rather than to discomfort, because every adjustment costs the spread and charges. The ±0.3 lots is an illustration of such a limit, not a recommended figure — set yours from the size you can afford to be wrong about.</div>
+
     <div class="keys"><span class="lab">Key points</span>
       <ul>
         <li>Add Greeks across the whole book.</li>

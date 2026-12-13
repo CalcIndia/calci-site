@@ -47,6 +47,10 @@
     .doc th, .doc td { padding: 7px 8px; }
     .doc td.num, .doc th.num { white-space: nowrap; }
   }
+
+  .sec-how{margin:12px 0 2px;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:0.95rem;line-height:1.6;color:var(--muted)}
+  .sec-how b{color:var(--ink)}
+  .sec-how .hl{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--brand,#0a8c74);margin-bottom:5px}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -82,15 +86,19 @@
     <h2>Classic pivot points</h2>
     <p>From yesterday's high (H), low (L) and close (C): Pivot P = (H + L + C) ÷ 3. R1 = 2P − L, S1 = 2P − H, R2 = P + (H − L), S2 = P − (H − L). Price above P = mildly bullish bias; R1/S1 are the first reaction zones.</p>
     <p class="note">This section has an interactive calculator. <a href="/learn-trading/#pro-16">Open the chapter in the course player</a> to use it.</p>
-    <h2>Fibonacci retracements</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>These formulas are arithmetic on yesterday's range — nothing more — so the levels work only to the extent that many traders are watching the same ones. Check which variant your platform uses (classic, Fibonacci, Camarilla all give different numbers) and keep to one, because switching means your levels change without the market changing.</div>
+<h2>Fibonacci retracements</h2>
     <p>After a move from A to B, traders mark 38.2%, 50% and 61.8% retracement levels of that move. A pullback in an uptrend that holds near 38.2–61.8% and turns up is a classic continuation entry. Fibonacci extensions (127%, 161.8%) are used as targets.</p>
-    <h2>How much to trust them</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>Where 38.2, 50 and 61.8 come from: they are ratios derived from the Fibonacci sequence (50% is not even one of them, it is just the midpoint), imported into charting on the argument that natural proportions appear in markets. There is no mechanism behind that argument, and the next section says so. Pick the swing to measure before the pullback starts, or the levels are chosen with hindsight.</div>
+<h2>How much to trust them</h2>
     <ul>
       <li>There is no mathematical reason markets respect these ratios; any effect comes from crowd attention and from overlap with real levels.</li>
       <li>They work best when they coincide with something real: a previous swing level, VWAP, a round number, yesterday's high/low.</li>
       <li>Pick one swing to measure; if you draw Fibonacci on every move you will always find a "level" that worked.</li>
       <li>Test any pivot or Fibonacci rule before trusting it. In our own tests, trading every break of yesterday's high/low and pivots as a rule was rejected.</li>
     </ul>
+        <div class="sec-how"><span class="hl">How to apply</span>This is the honest summary of the previous section, and the test it suggests is worth running: mark the levels, then check whether price reacted where a Fibonacci level stood alone, as against where it coincided with a previous high or a round number. If the reactions are all at the coincidences, the ratios are adding nothing.</div>
+
     <div class="keys"><span class="lab">Key points</span>
       <ul>
         <li>Pivot = (H + L + C) ÷ 3, with R1/S1/R2/S2 around it.</li>

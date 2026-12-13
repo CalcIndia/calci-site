@@ -47,6 +47,10 @@
     .doc th, .doc td { padding: 7px 8px; }
     .doc td.num, .doc th.num { white-space: nowrap; }
   }
+
+  .sec-how{margin:12px 0 2px;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:0.95rem;line-height:1.6;color:var(--muted)}
+  .sec-how b{color:var(--ink)}
+  .sec-how .hl{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--brand,#0a8c74);margin-bottom:5px}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -85,7 +89,8 @@
       <li><b>Return per trade / per day</b>: useful for intraday strategies.</li>
       <li>Always compare with a simple alternative: a Nifty index fund. If your trading barely beats it with far more risk and time, the index fund wins.</li>
     </ul>
-    <h2>Risk-adjusted measures</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The comparison in the last line is the one most traders avoid making, and it is the only one that answers whether the activity is worth it. Make it like for like: same period, after costs and taxes, and with the time spent counted.</div>
+<h2>Risk-adjusted measures</h2>
     <div class="tbl-scroll"><table>
       <thead><tr><th>Measure</th><th>Formula (simplified)</th><th>Reading</th></tr></thead>
       <tbody>
@@ -97,10 +102,14 @@
       </tbody>
     </table></div>
     <p class="note">This section has an interactive calculator. <a href="/learn-trading/#legend-4">Open the chapter in the course player</a> to use it.</p>
-    <h2>Reading them together</h2>
+    <div class="sec-how"><b>How to read this</b> — Every threshold in the reading column is a practitioner convention, not a measured boundary, and all of them assume a long record. Note the warning built into the Sharpe row: unusually high values more often indicate a short sample or hidden tail risk than exceptional skill.</div>
+<h2>Reading them together</h2>
     <p>A strategy with CAGR 30% and max drawdown 45% (Calmar 0.67) is harder to live with than one with CAGR 18% and drawdown 9% (Calmar 2). The second can be run at higher size to reach the same return with less pain. Legends compare strategies on risk-adjusted measures and then decide size.</p>
-    <h2>Be careful with short records</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The comparison here is the practical use of risk-adjusted measures: the lower-return, lower-drawdown strategy can be run at larger size, which is how the two become comparable. Note this reasoning assumes the drawdown figure is reliable, which requires a long record including bad periods.</div>
+<h2>Be careful with short records</h2>
     <p>A Sharpe ratio from 3 months of data is mostly noise. Long track records, including bad periods, are needed. Be especially wary of any track record that shows no losing months: it usually hides tail risk (option selling) or is not real.</p>
+        <div class="sec-how"><span class="hl">How to apply</span>The second sentence is the strongest filter in this chapter. A record with no losing months usually means either a short sample or a strategy whose losses are rare and large — and both look like consistency right up to the point they do not.</div>
+
     <div class="keys"><span class="lab">Key points</span>
       <ul>
         <li>CAGR, Sharpe, Sortino, Calmar and profit factor together.</li>

@@ -47,6 +47,10 @@
     .doc th, .doc td { padding: 7px 8px; }
     .doc td.num, .doc th.num { white-space: nowrap; }
   }
+
+  .sec-how{margin:12px 0 2px;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:0.95rem;line-height:1.6;color:var(--muted)}
+  .sec-how b{color:var(--ink)}
+  .sec-how .hl{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--brand,#0a8c74);margin-bottom:5px}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -81,21 +85,26 @@
     <p class="lead">Futures are the other main derivative. They move point-for-point with the index, have no time decay, and use margin. That makes them simple to understand and easy to over-use.</p>
     <h2>What a futures contract is</h2>
     <p>A futures contract is an agreement to buy or sell the index (or a stock) at today's agreed price on a future expiry date. In practice, almost everyone closes the position before expiry and takes the difference in cash. A Nifty future moves 1 point for every 1 point of Nifty, so 1 lot of 65 units gains or loses ₹65 per point.</p>
-    <h2>Margin: a deposit, not the cost</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The lot size and therefore the rupees per point have been revised more than once, so confirm the current figure on the exchange before sizing anything from it. The important property is that a future has no premium to decay and no cap on the loss — the exposure is the full contract value, not the margin.</div>
+<h2>Margin: a deposit, not the cost</h2>
     <p>You do not pay the full contract value. You deposit a <b>margin</b> (SPAN + exposure margin, set by the exchange) that is a fraction of the value. With Nifty at 25,000, one lot is worth about ₹16 lakh, but margin is typically around ₹1.5–2 lakh. That is leverage of roughly 8–10 times.</p>
     <p>Profits and losses are settled every day (<b>mark-to-market</b>). If losses eat into the margin, the broker asks for more money or closes the position.</p>
-    <h2>Premium, discount and rollover</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The margin percentages and the resulting leverage are set by the exchange and change with volatility, so the “8–10 times” here is an illustration rather than a constant. The line that matters operationally is mark-to-market: losses are collected daily, so a position can be closed by the broker before your view has had time to be right.</div>
+<h2>Premium, discount and rollover</h2>
     <ul>
       <li>Futures usually trade a little above the index (a <b>premium</b>) because of interest cost; the gap shrinks to zero at expiry.</li>
       <li>Holding past expiry means <b>rolling over</b>: closing this month and opening next month, paying the difference and charges.</li>
       <li>Futures have volume, so traders use the futures chart for VWAP and volume while reading the index.</li>
     </ul>
-    <h2>Futures vs buying options</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The premium shrinking to zero at expiry is arithmetic, not a forecast — which is why a long futures position held across expiry pays that premium away. Note the rollover costs charges and the spread on both legs, so a position held for months pays it repeatedly.</div>
+<h2>Futures vs buying options</h2>
     <ul>
       <li>Futures: no time decay, delta 1, but losses are not capped: a big gap against you can cost more than the margin.</li>
       <li>Bought options: loss capped at the premium, but time decay works against you and you need the move to happen soon.</li>
       <li>Pros often use options to <b>hedge</b> futures (for example, a long future plus a protective put).</li>
     </ul>
+        <div class="sec-how"><span class="hl">How to apply</span>The honest way to compare the two is on the worst case, not the normal case: a bought option's loss is capped at the premium while a future's is not. Which is better depends on whether you are being paid enough for the uncapped risk, and that question has no general answer.</div>
+
     <div class="keys"><span class="lab">Key points</span>
       <ul>
         <li>Futures move 1:1 with the index; Nifty lot = 65 units.</li>

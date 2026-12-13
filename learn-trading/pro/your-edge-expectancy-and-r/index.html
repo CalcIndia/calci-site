@@ -47,6 +47,10 @@
     .doc th, .doc td { padding: 7px 8px; }
     .doc td.num, .doc th.num { white-space: nowrap; }
   }
+
+  .sec-how{margin:12px 0 2px;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:0.95rem;line-height:1.6;color:var(--muted)}
+  .sec-how b{color:var(--ink)}
+  .sec-how .hl{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--brand,#0a8c74);margin-bottom:5px}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -82,19 +86,24 @@
     <h2>Measure every trade in R</h2>
     <p>Before you enter, you know your risk: entry minus stop. Call that amount <b>1R</b>. If you risk 40 points and make 80, that trade was <b>+2R</b>. If you are stopped out, it is <b>−1R</b>. If you panic and exit at −60 points, it is <b>−1.5R</b>.</p>
     <p>Measuring in R removes the size of the account and the price of the instrument from the picture. A ₹500 win on a ₹250 risk and a ₹5,000 win on a ₹2,500 risk are the same trade quality: +2R. It lets you compare crude with Nifty, and this month with last year.</p>
-    <h2>Expectancy: the average R per trade</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>To put this to work you need one column in your journal: <b>risk in rupees at entry</b>. Write it down before the trade, not after, because once price moves you will be tempted to call a late stop the original one. Then every result is just (profit or loss) ÷ that number. A trade where you widened the stop mid-way has no honest R — record it separately as a rule break.</div>
+<h2>Expectancy: the average R per trade</h2>
     <p>Expectancy = (win rate × average win in R) − (loss rate × average loss in R).</p>
     <p>Example: you win 40% of trades with an average of +2.5R and lose 60% at −1R. Expectancy = 0.40 × 2.5 − 0.60 × 1 = 1.0 − 0.6 = <b>+0.4R per trade</b>. Over 100 trades that is +40R. If your R is ₹1,000, that is about ₹40,000 before charges.</p>
     <p>Now compare a trader who wins 70% of the time but averages +0.5R per win and −1.5R per loss: 0.70 × 0.5 − 0.30 × 1.5 = 0.35 − 0.45 = <b>−0.1R</b>. A high win rate, and still losing money. This is the single most common trap: people chase win rate instead of expectancy.</p>
     <p class="note">This section has an interactive calculator. <a href="/learn-trading/#pro-1">Open the chapter in the course player</a> to use it.</p>
-    <h2>Why win rate alone lies</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>Two cautions when you compute this on your own trades. Charges belong inside it: subtract them from each trade's R before averaging, or the figure flatters you. And an average is meaningless without the spread around it — one +12R trade can carry a hundred losers and make a bad method look good, so look at the median trade and the biggest single winner alongside the average.</div>
+<h2>Why win rate alone lies</h2>
     <ul>
       <li>Strategies that hold winners to the close (like the tested Trend follow and RSI 60/40 rules) often win only about 40 trades in 100 and still make money, because winners are 2–3 times bigger than losers.</li>
       <li>Strategies with tiny targets and wide stops can win 80% of the time and lose money, because one loss wipes out several wins.</li>
       <li>Charges are a fixed cost per trade. Subtract them in R too: if a round trip costs ₹60 and your R is ₹600, every trade starts at −0.1R.</li>
     </ul>
-    <h2>How many trades before you know?</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>Where the “2–3 times bigger” comes from: it is simply what a hold-to-the-close exit produces when losses are cut at a fixed small stop — the exit style sets the ratio, not the market. If you measure your own trades and find winners and losers roughly the same size, your exit is cutting winners early, whatever the entry rule says.</div>
+<h2>How many trades before you know?</h2>
     <p>Ten trades tell you almost nothing. With a 40% win rate, getting only 2 wins out of 10 happens quite often by pure chance. A rough rule: judge a strategy only after 30 trades, and trust it only after 100 or more (live or in honest tests). Until then, keep risk small.</p>
+        <div class="sec-how"><span class="hl">How to apply</span>The reason 30 and 100 are the numbers people use: the uncertainty of an average shrinks with the square root of the count, so going from 10 trades to 100 roughly cuts the noise to a third — the Legend chapter on statistics does this arithmetic properly. They are rules of thumb, not thresholds: 100 trades of a rule you tuned forty times is weaker evidence than 50 trades of a rule you wrote down once.</div>
+
     <div class="keys"><span class="lab">Key points</span>
       <ul>
         <li>1R = the amount you risk on a trade (entry − stop).</li>

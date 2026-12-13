@@ -47,6 +47,10 @@
     .doc th, .doc td { padding: 7px 8px; }
     .doc td.num, .doc th.num { white-space: nowrap; }
   }
+
+  .sec-how{margin:12px 0 2px;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:0.95rem;line-height:1.6;color:var(--muted)}
+  .sec-how b{color:var(--ink)}
+  .sec-how .hl{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--brand,#0a8c74);margin-bottom:5px}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -81,7 +85,8 @@
     <p class="lead">Moving averages smooth price so you can see the trend. They are among the oldest tools, and also the most misused. Used correctly they describe trend, give dynamic support, and filter trades; used as magic crossover signals they mostly lose to costs.</p>
     <h2>SMA and EMA</h2>
     <p>A <b>simple moving average (SMA)</b> is the plain average of the last N closes. An <b>exponential moving average (EMA)</b> gives more weight to recent prices, so it reacts faster. Common lengths: 9 or 20 (short-term), 50 (medium), 200 (long-term trend on daily charts).</p>
-    <h2>What averages are good for</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The common lengths are inherited conventions — 9, 20, 50 and 200 are round numbers that long predate electronic trading, and nothing in the market distinguishes 50 from 45. That is also why they partly work: enough people watch them for orders to cluster. Test any average you rely on at nearby lengths, and if it only works at one, it is fitted.</div>
+<h2>What averages are good for</h2>
     <ul>
       <li><b>Trend direction:</b> price above a rising 50-day average = uptrend backdrop.</li>
       <li><b>Slope:</b> a flat average means no trend, whatever price is doing around it.</li>
@@ -89,10 +94,14 @@
       <li><b>Filters:</b> e.g. "take only calls when the index is above its 50-day average".</li>
       <li><b>Distance:</b> price far above its 20-period average is stretched; chasing there is risky.</li>
     </ul>
-    <h2>Crossovers</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The most useful line in this list is the one about slope: price above a flat average tells you almost nothing, and the filters people build from averages mostly fail in exactly those conditions. Decide what counts as “rising” (the average higher than it was N candles ago) so the judgement is not made by eye.</div>
+<h2>Crossovers</h2>
     <p>A fast average crossing a slow one (9/21, 20/50, the "golden cross" of 50/200) is a popular signal. It always lags: by the time averages cross, much of the move is gone. In ranges, crossovers flip back and forth and every flip costs charges. Tests on Indian indices generally show crossovers alone are weak intraday; on daily charts with long holding periods they work better as a trend filter.</p>
-    <h2>A sensible way to combine</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>Why crossovers lag is mechanical, not bad luck: an average is a backward-looking summary, so a cross reports a change in direction that already happened. If you want to see the cost for yourself, count the round trips a crossover rule generates in a sideways month and multiply by your cost per trade.</div>
+<h2>A sensible way to combine</h2>
     <p>Use a long average for direction (daily 50 or 200), a short average for timing (pullback to the 20), and price structure for stops. Don't add five averages: they all say the same thing in different ways.</p>
+        <div class="sec-how"><span class="hl">How to apply</span>The reason not to add five averages: they are all built from the same closes, so agreement between them is arithmetic rather than evidence. One for direction and one for timing gives you two genuinely different jobs; a third usually just repeats the first.</div>
+
     <div class="keys"><span class="lab">Key points</span>
       <ul>
         <li>EMA reacts faster than SMA.</li>

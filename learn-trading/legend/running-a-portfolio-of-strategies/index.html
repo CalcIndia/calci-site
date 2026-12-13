@@ -47,6 +47,10 @@
     .doc th, .doc td { padding: 7px 8px; }
     .doc td.num, .doc th.num { white-space: nowrap; }
   }
+
+  .sec-how{margin:12px 0 2px;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:0.95rem;line-height:1.6;color:var(--muted)}
+  .sec-how b{color:var(--ink)}
+  .sec-how .hl{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--brand,#0a8c74);margin-bottom:5px}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -81,22 +85,27 @@
     <p class="lead">One strategy gives one stream of results, with its own long bad periods. Several unrelated strategies, each small, give a smoother overall result. This is how professional trading desks are built.</p>
     <h2>Why combine strategies</h2>
     <p>If two strategies make money on average but lose at different times, the combined result has smaller drawdowns than either one alone. The key word is <b>correlation</b>: how much two return streams move together. Low or negative correlation is what makes combining worthwhile.</p>
-    <h2>Real example: two intraday rules</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The condition in the last sentence is the whole mechanism: the benefit comes from low correlation, not from the number of strategies. Two methods that lose in the same conditions give you one strategy at double size, however different their rules look on paper.</div>
+<h2>Real example: two intraday rules</h2>
     <p>In our research on 2,912 Nifty days, a trend-following rule and an RSI 60/40 rule were tested separately and together. Run separately, each with its own small stop, the two produced considerably more between them than taking trades only when both agreed on the same candle, which produced very little and was positive in fewer of the years tested. The point is that diversification across two independent signals beat "confirmation". These are results from one test over one period, not a guide to what either rule does next.</p>
-    <h2>Allocating risk</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The last sentence is the limit on what this shows, and it is worth taking literally — one test, one period, no indication of what either rule does next. The structural lesson is the one that transfers: requiring two signals to agree removes trades from both rules, and “confirmation” is therefore a form of concentration rather than of safety.</div>
+<h2>Allocating risk</h2>
     <ul>
       <li>Start with <b>equal risk</b> per strategy (for example, 0.5% each), not equal money.</li>
       <li>Cap total open risk (for example, 2% of the account across all positions).</li>
       <li>Strategies that trade the same instrument in the same direction at the same time are not really diversified; treat them as one position.</li>
       <li>Rebalance risk every quarter based on live results versus tests, in small steps.</li>
     </ul>
-    <h2>What to combine</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The first line is the key distinction, and it is easy to get wrong: equal risk, not equal money, because a volatile strategy given equal capital dominates the account's swings. The third line is the one that catches people out — two strategies in the same instrument and direction at the same time are one position for risk purposes.</div>
+<h2>What to combine</h2>
     <ul>
       <li>Different logic: trend following + mean reversion + volatility selling.</li>
       <li>Different timeframes: intraday + swing (days to weeks).</li>
       <li>Different instruments: index options + stocks + (carefully) commodities.</li>
       <li>Different holding times reduce the chance that one event hits everything at once.</li>
     </ul>
+        <div class="sec-how"><span class="hl">How to apply</span>The different-logic line in the first item is doing the real work, since strategies with the same logic correlate however they are dressed up. Note the last line gives the practical test: ask which single event would hit every strategy at once, and if the answer is easy, they are not diversified.</div>
+
     <div class="keys"><span class="lab">Key points</span>
       <ul>
         <li>Uncorrelated strategies smooth the combined result.</li>

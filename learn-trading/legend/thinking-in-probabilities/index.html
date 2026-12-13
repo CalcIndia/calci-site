@@ -47,6 +47,10 @@
     .doc th, .doc td { padding: 7px 8px; }
     .doc td.num, .doc th.num { white-space: nowrap; }
   }
+
+  .sec-how{margin:12px 0 2px;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:0.95rem;line-height:1.6;color:var(--muted)}
+  .sec-how b{color:var(--ink)}
+  .sec-how .hl{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--brand,#0a8c74);margin-bottom:5px}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -81,20 +85,26 @@
     <p class="lead">Legends don't predict. They think in distributions: many possible outcomes, each with a probability and a size. Every decision becomes a bet with an expected value, and single results stop mattering.</p>
     <h2>One trade is noise, a thousand trades are signal</h2>
     <p>A coin that lands heads 55% of the time is a gold mine, but you would not notice that from 10 flips. The same is true of trading edges: they are small and only show up over many trades. This is the <b>law of large numbers</b>. It is why professionals obsess over process and sample size, and ignore whether yesterday was green or red.</p>
-    <h2>Expected value of a decision</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The arithmetic behind “you would not notice from 10 flips”: with 10 flips of a 55% coin, getting 4 or fewer heads happens often enough to be unremarkable. That is the whole reason sample size is a professional obsession — a small edge and no edge look identical over any stretch short enough to be emotionally meaningful.</div>
+<h2>Expected value of a decision</h2>
     <p>Expected value (EV) = Σ (probability × outcome). A trade with a 30% chance of +₹6,000 and a 70% chance of −₹2,000 has EV = 1,800 − 1,400 = +₹400. It loses most of the time and is still a good decision. A trade with a 90% chance of +₹500 and a 10% chance of −₹6,000 has EV = 450 − 600 = −₹150: it wins most of the time and is a bad decision.</p>
     <p>Judge decisions by EV and process, not by outcome. A good decision can lose; a bad one can win. Over many repetitions, EV wins.</p>
-    <h2>Fat tails: the market is not a bell curve</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>Note what this requires before it can be used: a probability and a size for each outcome. On a real trade neither is known, only estimated, so EV is a way of structuring a decision rather than a number to trust to two decimal places. Where the estimates are soft, the conclusion should be correspondingly soft.</div>
+<h2>Fat tails: the market is not a bell curve</h2>
     <p>Textbook models assume returns follow a normal (bell-shaped) distribution, where very large moves are almost impossible. Real markets have <b>fat tails</b>: crashes and spikes happen far more often than the bell curve says. Days like the March 2020 crash, election-result days or sudden policy announcements are "5- or 10-sigma" events in theory, yet traders see several in a career.</p>
-    <h2>What fat tails mean for you</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>“5- or 10-sigma” is a statement about the bell-curve model, not about the market: it means the model assigns such days a probability near zero, and they happen anyway. The practical reading is that any figure derived from a normality assumption — including value-at-risk, option prices and the 68%/95% bands used elsewhere in this course — understates the extremes.</div>
+<h2>What fat tails mean for you</h2>
     <ul>
       <li>Never risk the account on "it can't move that much". It can.</li>
       <li>Strategies that win small amounts often and occasionally lose huge amounts (like naked option selling) look safe for long periods, then blow up.</li>
       <li>Keep stops, keep size small, and prefer defined-risk positions.</li>
       <li>Treat back-tested "worst case" as a minimum, not a maximum.</li>
     </ul>
-    <h2>Base rates</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The last line is the operational one: a tested worst case is the worst of one history, so treat it as a floor. The second line describes a shape — frequent small gains, rare large losses — which is worth recognising because it can look like consistency for a long time before it does not.</div>
+<h2>Base rates</h2>
     <p>Before believing that you will be the exception, look at the base rate. SEBI's studies found that about 91% of individual F&O traders lost money in FY25, and about 9 in 10 again in FY26, with losses tending to continue for those who kept trading. A Legend respects base rates: it takes a real, tested edge, low costs and strict risk control to be in the small group that profits.</p>
+        <div class="sec-how"><span class="hl">How to apply</span>These figures come from SEBI's own studies of individual F&O traders and are population base rates, not a forecast for any individual. Their use is as a standard of evidence: the more unusual the outcome you expect, the more unusual the proof you should demand of yourself before putting size behind it.</div>
+
     <div class="keys"><span class="lab">Key points</span>
       <ul>
         <li>Judge decisions by expected value, not by single outcomes.</li>

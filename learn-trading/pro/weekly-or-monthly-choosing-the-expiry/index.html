@@ -47,6 +47,10 @@
     .doc th, .doc td { padding: 7px 8px; }
     .doc td.num, .doc th.num { white-space: nowrap; }
   }
+
+  .sec-how{margin:12px 0 2px;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:0.95rem;line-height:1.6;color:var(--muted)}
+  .sec-how b{color:var(--ink)}
+  .sec-how .hl{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--brand,#0a8c74);margin-bottom:5px}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -90,17 +94,22 @@
         <tr><td>Time for the idea</td><td>Hours to days</td><td>Weeks</td></tr>
       </tbody>
     </table></div>
-    <h2>Matching expiry to the idea</h2>
+    <div class="sec-how"><b>How to read this</b> — The columns trade against each other: the cheap option is cheap because it decays fast and swings hard. There is no column that is better, only a match to how long your idea needs.</div>
+<h2>Matching expiry to the idea</h2>
     <ul>
       <li>Intraday momentum trade, out the same day: the current weekly ATM option is common, because it reacts strongly. Accept that decay is high.</li>
       <li>Swing idea over several days: use a later expiry (at least 2–3 weeks out), or a spread, so decay doesn't eat the trade while you wait.</li>
       <li>Event trade (Budget, results): remember IV crush; a further expiry has more vega, so it suffers more from the crush.</li>
       <li>Avoid holding the nearest expiry into its last day unless that is your exact plan; gamma and decay are extreme.</li>
     </ul>
-    <h2>Expiry days in India now</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The rule underneath the list is to buy more time than the idea needs, not less — because the cost of extra time is known in advance, while the cost of running out of it is the whole premium. Note the event line contains a genuine tension: more time means more vega, which helps before an event and hurts after it.</div>
+<h2>Expiry days in India now</h2>
     <p>Since late 2024, each exchange can offer weekly expiry on only one benchmark index. Nifty weekly options on NSE (Tuesday expiry at the time of writing) and Sensex weekly options on BSE are the main weekly contracts; other indices have monthly expiries. Expiry days and lot sizes are revised from time to time, so check the exchange before trading.</p>
-    <h2>Liquidity</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>Expiry days, lot sizes and which index carries the weekly contract have all changed more than once, so treat any specific day in this section as needing a check against the exchange before you trade. That is not a formality — a rule written around a particular expiry weekday stops meaning what it meant when the day moves.</div>
+<h2>Liquidity</h2>
     <p>Near expiries and strikes close to the money have the most volume and the tightest bid-ask spreads. Far expiries and far strikes can have wide spreads that cost more than the theoretical advantage. Always check the spread before choosing.</p>
+        <div class="sec-how"><span class="hl">How to apply</span>The practical version: look at the bid-ask spread on the exact strike and expiry you intend to trade, and express it as a percentage of the premium. A spread of two rupees on a premium of forty is a 5% cost before anything else happens, which can exceed whatever advantage the far strike seemed to offer.</div>
+
     <div class="keys"><span class="lab">Key points</span>
       <ul>
         <li>Near expiry = cheap, fast decay, high gamma.</li>

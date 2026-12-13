@@ -47,6 +47,10 @@
     .doc th, .doc td { padding: 7px 8px; }
     .doc td.num, .doc th.num { white-space: nowrap; }
   }
+
+  .sec-how{margin:12px 0 2px;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:0.95rem;line-height:1.6;color:var(--muted)}
+  .sec-how b{color:var(--ink)}
+  .sec-how .hl{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--brand,#0a8c74);margin-bottom:5px}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -81,7 +85,8 @@
     <p class="lead">Professional option traders rarely just "hold and hope". They decide in advance how they will respond if the market moves against a position: close it, roll it, or convert it into a different structure with known risk.</p>
     <h2>The first rule: adjustment is not denial</h2>
     <p>An adjustment should reduce risk or improve the position's odds, not just postpone admitting a loss. If the original idea is wrong, closing is usually the best adjustment. Every adjustment also costs charges and spread.</p>
-    <h2>Common adjustments</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The test in the first sentence is the usable one, and it is worth writing before the position is open: does this adjustment reduce risk or improve the odds, or does it only delay the admission? If you cannot answer without reference to the loss so far, it is the second.</div>
+<h2>Common adjustments</h2>
     <div class="tbl-scroll"><table>
       <thead><tr><th>Situation</th><th>Adjustment</th><th>Effect</th></tr></thead>
       <tbody>
@@ -91,17 +96,22 @@
         <tr><td>Position delta too large</td><td>Add a small futures or option hedge</td><td>Reduces directional risk</td></tr>
       </tbody>
     </table></div>
-    <h2>Rolling</h2>
+    <div class="sec-how"><b>How to read this</b> — Read the effect column first: each adjustment buys a reduction in one risk by accepting another, and none of them removes risk. Note that the first row locks in a gain and caps it at the same time.</div>
+<h2>Rolling</h2>
     <p><b>Rolling</b> means closing an option and opening a similar one at a different strike or expiry. Roll only if the new position is one you would open fresh today, and only if the credit or debit makes sense. Rolling a losing short option again and again ("rolling for credit") can turn a small loss into a disaster if the trend continues.</p>
-    <h2>Delta hedging</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The test in the second sentence is the whole discipline: would you open this new position fresh today, with no history? The failure mode named in the last sentence is specific and common — rolling for credit converts a small defined loss into an undefined one, and feels prudent each time.</div>
+<h2>Delta hedging</h2>
     <p>A trader who wants to profit from volatility, not direction, can keep delta near zero by trading futures as the market moves. This is how market makers work. For individuals, frequent delta hedging costs a lot in charges and slippage; it is usually done in large steps or not at all.</p>
-    <h2>Write the adjustment plan in advance</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The cost argument in the last sentence is decisive at retail scale: hedging frequently enough to stay near delta-neutral means paying the spread repeatedly, which for most individuals exceeds what the volatility position earns. That is why it is a market-maker technique rather than a retail one.</div>
+<h2>Write the adjustment plan in advance</h2>
     <ul>
       <li>At what price or loss will you act?</li>
       <li>What exactly will you do (close, roll, add a wing)?</li>
       <li>What is the maximum loss after which you close everything?</li>
       <li>Record each adjustment in the journal with the reason.</li>
     </ul>
+        <div class="sec-how"><span class="hl">How to apply</span>The point of writing these four answers in advance is that all of them are harder to answer honestly once money is at stake. The third question is the one that must have a number: the loss after which everything closes, decided before the position exists.</div>
+
     <div class="keys"><span class="lab">Key points</span>
       <ul>
         <li>Adjust to reduce risk, not to avoid admitting a loss.</li>

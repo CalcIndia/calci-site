@@ -47,6 +47,10 @@
     .doc th, .doc td { padding: 7px 8px; }
     .doc td.num, .doc th.num { white-space: nowrap; }
   }
+
+  .sec-how{margin:12px 0 2px;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:0.95rem;line-height:1.6;color:var(--muted)}
+  .sec-how b{color:var(--ink)}
+  .sec-how .hl{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--brand,#0a8c74);margin-bottom:5px}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -81,16 +85,23 @@
     <p class="lead">Markets alternate between quiet periods and explosive ones. Volatility tools measure where you are in that cycle, so you can size positions, set stops and spot the quiet periods that often come before big moves.</p>
     <h2>ATR for sizing and stops</h2>
     <p>ATR (chapter on stops) tells you how much the instrument normally moves. A Pro sizes smaller when ATR is high and larger when it is low, so that each trade risks the same rupees. Daily ATR of Nifty in % terms is also a quick way to compare calm and wild periods.</p>
-    <h2>Bollinger Bands</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The practical step is to express ATR as a percentage of price so calm and wild periods are comparable, then size from that figure rather than from a fixed point distance. Note that this cuts size exactly when moves are largest, which feels wrong and is the point.</div>
+<h2>Bollinger Bands</h2>
     <p>Bollinger Bands draw lines 2 standard deviations above and below a 20-period average. About 90% of closes tend to fall inside the bands in normal conditions. Price "walking" along the upper band shows a strong uptrend; repeated tags of the upper band in a range often mean reversal back to the middle.</p>
-    <h2>The squeeze</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>Where 2 standard deviations and “about 90%” come from: 2 SD is the author's chosen setting, and under a bell-curve assumption it would contain roughly 95% of observations — markets have fatter tails than that, which is why the observed figure is lower. Treat 90% as an approximation that falls further in turbulent periods, not a boundary, and remember a tag of the band is not by itself a signal.</div>
+<h2>The squeeze</h2>
     <p>When the bands get very narrow (low volatility), a big move often follows, though the direction is not known in advance. Traders combine a squeeze with a breakout of the range to enter. This is the same idea as the Amateur "quiet box then breakout", measured with numbers.</p>
-    <h2>NR4 / NR7 days</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>“Very narrow” needs a definition before it is usable: compare the current band width with its own range over the last few months, and decide the percentile that counts as a squeeze. The honest part of this section is that direction is unknown — which means the entry must come from the breakout, and the stop from the range, not from a view.</div>
+<h2>NR4 / NR7 days</h2>
     <p>An <b>NR7</b> day has the narrowest range of the last 7 days. Narrow-range days often come before range expansion. Some traders mark the NR7 day's high and low and trade the break the next day, with the stop at the other side.</p>
-    <h2>Keltner channels</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The 7 in NR7 is arbitrary; NR4 and NR7 are the two that caught on. If you trade it, check whether the effect survives at 5 and 10 days as well — a pattern that only works at one lookback is a property of your sample. Mark the levels the evening before, so the next day's decision is mechanical.</div>
+<h2>Keltner channels</h2>
     <p>Keltner channels use ATR instead of standard deviation around an EMA. When Bollinger Bands move inside the Keltner channels, volatility is unusually compressed: the classic "squeeze" setup.</p>
-    <h2>Caution</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>This works as a squeeze measure because the two channels are built from different things — standard deviation and ATR — so one contracting inside the other means the two measures of volatility disagree. That independence is what makes it informative, unlike two indicators built from the same input.</div>
+<h2>Caution</h2>
     <p>Volatility tells you <b>how much</b>, not <b>which way</b>. Combine it with trend, levels and the day type. And remember that after a long squeeze, the first breakout is sometimes a fake; keep the stop logical.</p>
+        <div class="sec-how"><span class="hl">How to apply</span>The first-breakout caution is the practical one: plan where you are wrong before entering, since the trade that follows a long squeeze is the one you will most want to give extra room. “Keep the stop logical” means at the far side of the range, chosen in advance.</div>
+
     <div class="keys"><span class="lab">Key points</span>
       <ul>
         <li>ATR for sizing: same rupee risk on calm and wild days.</li>

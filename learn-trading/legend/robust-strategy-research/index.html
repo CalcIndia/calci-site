@@ -47,6 +47,10 @@
     .doc th, .doc td { padding: 7px 8px; }
     .doc td.num, .doc th.num { white-space: nowrap; }
   }
+
+  .sec-how{margin:12px 0 2px;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:0.95rem;line-height:1.6;color:var(--muted)}
+  .sec-how b{color:var(--ink)}
+  .sec-how .hl{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--brand,#0a8c74);margin-bottom:5px}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -87,7 +91,8 @@
       <li><b>Survivorship bias:</b> testing stock strategies only on companies that exist today, ignoring those that went bust or were removed from the index.</li>
       <li><b>Ignoring costs and slippage:</b> the most common reason a "profitable" test loses money live.</li>
     </ul>
-    <h2>The tests that protect you</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>Overfitting and data snooping are the same error seen from two sides — too many settings tried, or too many ideas tried — and both are invisible in the final result, which is why the count of attempts has to be recorded separately. Look-ahead bias is the one that most often hides in code rather than in judgement: any figure that was not published until after your decision time is a leak.</div>
+<h2>The tests that protect you</h2>
     <ul>
       <li><b>Out-of-sample:</b> keep years aside and test once at the end (Amateur lesson 12).</li>
       <li><b>Walk-forward:</b> build on a window (say 3 years), test on the next year, slide forward, repeat. The combined test years show how the method behaves when it is regularly re-fitted, as it would be in real life.</li>
@@ -95,9 +100,11 @@
       <li><b>Monte Carlo of trades:</b> shuffle the order of the test trades thousands of times to see the range of drawdowns you might face.</li>
       <li><b>Different markets / periods:</b> a real effect often shows up (weaker) on related markets.</li>
     </ul>
-    <h2>Count your attempts</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The parameter-stability test in the third line is the cheapest of these to run and catches the most fragile rules: vary each setting a little and see whether the result survives. Note the out-of-sample test only works once — looking at the held-out years, adjusting, and looking again makes them in-sample.</div>
+<h2>Count your attempts</h2>
     <p>Keep a research log of every variant you tested, not just the winner. If you tried 35 versions of an intraday rule and kept the best, its result is inflated. Ask for a much stronger result (or confirm on unseen data) before believing it. In our own research, an invented "Day Score" rule lost 75–85% of its edge on unseen years, and none of 240 crude box-breakout versions survived.</p>
-    <h2>A simple research checklist</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The research log is what makes the rest of this chapter enforceable — without the count of attempts, the statistical bar in chapter 2 cannot be adjusted for it. The examples quoted are from particular tests on particular histories, and the transferable point is only that an edge measured on the data it was built from can largely disappear on data it was not.</div>
+<h2>A simple research checklist</h2>
     <ul>
       <li>A clear reason why the edge should exist (who is on the other side, and why).</li>
       <li>Few rules, few settings.</li>
@@ -107,6 +114,8 @@
       <li>Works across nearby settings.</li>
       <li>Paper trading confirms the test before money.</li>
     </ul>
+        <div class="sec-how"><span class="hl">How to apply</span>The first item is the one most often skipped and the one that matters most: if you cannot say who is on the other side and why they keep taking that side, the pattern has no reason to persist. Treat the list as a gate — all of it, not the ones that are convenient.</div>
+
     <div class="keys"><span class="lab">Key points</span>
       <ul>
         <li>Overfitting, data snooping, look-ahead and survivorship bias create fake edges.</li>

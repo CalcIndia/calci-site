@@ -47,6 +47,10 @@
     .doc th, .doc td { padding: 7px 8px; }
     .doc td.num, .doc th.num { white-space: nowrap; }
   }
+
+  .sec-how{margin:12px 0 2px;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:0.95rem;line-height:1.6;color:var(--muted)}
+  .sec-how b{color:var(--ink)}
+  .sec-how .hl{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--brand,#0a8c74);margin-bottom:5px}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -88,9 +92,11 @@
       <li><b>Consistency:</b> how many years (or months) were profitable?</li>
       <li><b>Unseen-years result</b> vs built-on years. A big drop means the rules were fitted to the past.</li>
     </ul>
-    <h2>Costs decide more than you think</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The thresholds here are conventions rather than measurements: 100 trades is a rule of thumb for “enough to say something”, and the profit-factor levels are the ranges practitioners use. The last line carries the most weight — a result that falls sharply on years you did not build on tells you the rules learned that history rather than the market.</div>
+<h2>Costs decide more than you think</h2>
     <p>Brokerage, STT, exchange fees, GST, stamp duty and slippage are paid on every trade. From 1 April 2026, STT on selling options rose to 0.15% of the premium and on futures to 0.05%. A strategy with many small trades can turn from profit to loss on costs alone. In one test of a popular VWAP + EMA + RSI pullback method, Nifty showed about +₹1.6 lakh before costs over 11 years and about −₹4.9 lakh after them.</p>
-    <h2>Case studies (Nifty, 1 lot, after costs)</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>Tax and charge rates change — the STT figures here are from a specific budget and need confirming against current rates before you use them. Compute your own cost per round trip from a real contract note rather than an estimate; the figures quoted are from one test of one method, and the transferable lesson is only that cost can exceed the edge, not how much it did there.</div>
+<h2>Case studies (Nifty, 1 lot, after costs)</h2>
     <div class="tbl-scroll"><table>
       <thead><tr><th>Strategy</th><th>Tested on</th><th>Result</th><th>Verdict</th></tr></thead>
       <tbody>
@@ -104,7 +110,8 @@
         <tr><td>Crude Oil Mini scalping</td><td>2016–2026</td><td>₹0–3 a trade before ~₹120 costs</td><td>Failed: costs</td></tr>
       </tbody>
     </table></div>
-    <h2>Lessons from the case studies</h2>
+    <div class="sec-how"><b>How to read this</b> — Read the verdict column, not the result column: these are outcomes of particular rules over particular years, and nothing here indicates what any of them would do next. The pattern worth taking away is which kinds of rule survived costs, which is a statement about trade frequency rather than about these specific strategies.</div>
+<h2>Lessons from the case studies</h2>
     <ul>
       <li>Simple rules with a clear reason (trend days keep going) held up better than complex scoring systems.</li>
       <li>Rules with many small trades were destroyed by costs.</li>
@@ -112,8 +119,11 @@
       <li>Even the rules that held up had long flat or losing periods. A good strategy does not feel good every month.</li>
       <li>Something that works on one market (Nifty trend) may fail on another (crude trend follow).</li>
     </ul>
-    <h2>Paper first, then small</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>These lessons are about method rather than markets, which is why they transfer when the specific results do not. The last one is the most easily forgotten: a rule tested on one instrument has told you nothing about another, however similar the two look.</div>
+<h2>Paper first, then small</h2>
     <p>Run the rules on paper (no money) for about 20 trades, recording the exact signal times and prices. If the paper results look like the test, start with 1 lot. Compare live results with the test every month.</p>
+        <div class="sec-how"><span class="hl">How to apply</span>The number 20 is a practical minimum, not a statistically sufficient sample — its purpose is to check that you can execute the rules, not to confirm the edge. Record the price available at the signal time, because the gap between the price you could have had and the price you noted is the most common way paper results flatter a method.</div>
+
     <div class="keys"><span class="lab">Key points</span>
       <ul>
         <li>Judge with 100+ trades, after realistic costs.</li>

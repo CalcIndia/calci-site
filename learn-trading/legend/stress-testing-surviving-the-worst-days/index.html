@@ -47,6 +47,10 @@
     .doc th, .doc td { padding: 7px 8px; }
     .doc td.num, .doc th.num { white-space: nowrap; }
   }
+
+  .sec-how{margin:12px 0 2px;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:0.95rem;line-height:1.6;color:var(--muted)}
+  .sec-how b{color:var(--ink)}
+  .sec-how .hl{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--brand,#0a8c74);margin-bottom:5px}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -91,22 +95,27 @@
         <tr><td>Election results, June 2024</td><td>Nifty fell about 6% in a day on the results</td></tr>
       </tbody>
     </table></div>
-    <h2>How to stress test</h2>
+    <div class="sec-how"><b>How to read this</b> — Read it as a list of things that have already happened, which is the minimum your plan must survive rather than the maximum it might face. The dates are what make it useful: these are the days to run your current positions through.</div>
+<h2>How to stress test</h2>
     <ul>
       <li><b>Historical replay:</b> run your current positions or strategy through the worst past days.</li>
       <li><b>Hypothetical shocks:</b> what if Nifty gaps 5% against you at the open? What if IV doubles? What if your broker's system is down for an hour?</li>
       <li><b>Correlation shock:</b> assume everything you hold falls together.</li>
       <li><b>Liquidity shock:</b> assume exits cost 3–5 times the normal spread.</li>
     </ul>
-    <h2>Rules from stress tests</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The 3–5 times normal spread in the last line is a judgement for “much worse than usual”, not a measured figure — on the worst days spreads have widened further. The operational shock is the one people skip: assume you cannot reach your broker for an hour and see whether the position is still acceptable.</div>
+<h2>Rules from stress tests</h2>
     <ul>
       <li>The account must survive the worst historical day plus a margin of safety.</li>
       <li>Short-option positions need protection (wings) so the worst case is capped.</li>
       <li>Never hold positions through a known extreme event (election results) at normal size.</li>
       <li>Keep cash outside the trading account; never fund margin from borrowings.</li>
     </ul>
-    <h2>Operational stress</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>Each of these converts a stress-test result into a rule you can apply before the event rather than during it. The last line is the one with no exceptions — borrowed margin turns a survivable drawdown into a solvency problem.</div>
+<h2>Operational stress</h2>
     <p>Real disasters are often operational: internet down, broker app outage, a stop order that wasn't placed, a phone left on silent. Have a backup (second internet connection, broker's phone dealing number, a written list of open positions and their stops).</p>
+        <div class="sec-how"><span class="hl">How to apply</span>This is the least glamorous part of the chapter and the most likely to be needed. Write the backup list down somewhere you can reach without the computer that failed: the broker's dealing number, your open positions and their stops.</div>
+
     <div class="keys"><span class="lab">Key points</span>
       <ul>
         <li>Test against the worst historical days and worse hypotheticals.</li>

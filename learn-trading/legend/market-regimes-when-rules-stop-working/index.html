@@ -47,6 +47,10 @@
     .doc th, .doc td { padding: 7px 8px; }
     .doc td.num, .doc th.num { white-space: nowrap; }
   }
+
+  .sec-how{margin:12px 0 2px;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:0.95rem;line-height:1.6;color:var(--muted)}
+  .sec-how b{color:var(--ink)}
+  .sec-how .hl{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--brand,#0a8c74);margin-bottom:5px}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -89,17 +93,22 @@
         <tr><td>Volatile range / chop</td><td>Big swings both ways, no progress</td><td>Very little; size down or stay out</td></tr>
       </tbody>
     </table></div>
-    <h2>Simple regime filters</h2>
+    <div class="sec-how"><b>How to read this</b> — The last row is the most useful one, because “very little works” is a legitimate conclusion that the other rows make easy to avoid. Note the regime can only be labelled with confidence afterwards, which is the limitation the final section of this chapter addresses.</div>
+<h2>Simple regime filters</h2>
     <ul>
       <li><b>Trend:</b> is the index above or below its 50-day average, and is the average rising?</li>
       <li><b>Volatility:</b> is India VIX above or below its 20-day average? Is the normal daily range expanding?</li>
       <li><b>Breadth:</b> are most stocks participating?</li>
       <li>A filter should be decided before testing and tested itself; adding filters after seeing losses is overfitting.</li>
     </ul>
-    <h2>Detecting that an edge is fading</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The last line is the one that makes the rest valid: a filter chosen after seeing which trades lost is overfitting, however sensible it looks. Each filter here needs a definition before use — what counts as “rising”, over what window — so the reading is mechanical rather than impressionistic.</div>
+<h2>Detecting that an edge is fading</h2>
     <p>Track a rolling expectancy: the average R of your last 30–50 trades. Compare it with the tested expectancy. A normal drawdown dips and recovers; a dead edge stays below zero for much longer than any tested period. Decide your rule in advance, for example: "If the rolling 50-trade expectancy is below zero and the drawdown exceeds 2× the tested maximum, stop live trading and return to paper."</p>
-    <h2>Should you switch strategies automatically?</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The 30–50 trade window is a compromise between responsiveness and noise, not a derived figure — shorter reacts to variance, longer notices a dead edge late. The structure of the quoted rule is the transferable part: a condition on rolling expectancy and a condition on drawdown relative to the tested maximum, both written before the drawdown arrives.</div>
+<h2>Should you switch strategies automatically?</h2>
     <p>Automatic regime switching sounds clever but is often worse in practice: regimes are only obvious afterwards, and switching late means taking the losses of both strategies. In our own tests, an automatic puts-versus-calls switch performed worse than letting each day's price action decide. Many professionals instead run a few different strategies all the time, each sized small, so the book always has something that suits the current regime (next chapter).</p>
+        <div class="sec-how"><span class="hl">How to apply</span>The reasoning in the first sentence is the general case: regimes are identified with hindsight, so automatic switching tends to arrive after the change. The test result quoted is from one comparison on one history and is not a general finding; the robust conclusion is the alternative in the last sentence — several small strategies running continuously rather than one being switched.</div>
+
     <div class="keys"><span class="lab">Key points</span>
       <ul>
         <li>Regimes: trend/range × calm/volatile.</li>

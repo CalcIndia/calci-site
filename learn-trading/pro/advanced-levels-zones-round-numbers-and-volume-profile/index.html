@@ -47,6 +47,10 @@
     .doc th, .doc td { padding: 7px 8px; }
     .doc td.num, .doc th.num { white-space: nowrap; }
   }
+
+  .sec-how{margin:12px 0 2px;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:0.95rem;line-height:1.6;color:var(--muted)}
+  .sec-how b{color:var(--ink)}
+  .sec-how .hl{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--brand,#0a8c74);margin-bottom:5px}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -81,7 +85,8 @@
     <p class="lead">Amateur levels are lines where price turned before. Pros think in zones, know which levels the crowd watches, and use volume profile to see where most trading actually happened.</p>
     <h2>Zones, not lines</h2>
     <p>Price rarely turns at the exact same rupee. Draw levels as zones about 0.1–0.2% wide on Nifty (25–50 points). A level is stronger when it has several touches, when price left it fast (showing strong orders there), and when it lines up with other levels.</p>
-    <h2>Levels the crowd watches</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>Where 0.1–0.2% comes from: it is roughly the distance ordinary noise covers on an index in a few minutes, so a zone of that width survives the wiggle that a line would not. Derive your own instead of borrowing it — take the typical 5-minute range and use something near it, and widen the zone on high-volatility days rather than keeping it fixed. “Several touches” means two or three on the chart you trade, counted before the trade, not found afterwards.</div>
+<h2>Levels the crowd watches</h2>
     <ul>
       <li>Yesterday's high, low and close.</li>
       <li>The weekly high and low, and the monthly open.</li>
@@ -89,11 +94,15 @@
       <li>Gaps: the area between yesterday's close and today's open often gets tested.</li>
       <li>Previous swing highs and lows from the daily chart.</li>
     </ul>
-    <h2>Volume profile</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>These are on the list because large numbers of resting orders sit at them, not because of any property of the prices themselves — which is why a level stops working once nobody is watching it. Mark them before the open, in advance of any trade idea, and keep the list short: five levels you watch are more use than twenty that turn every price into a level.</div>
+<h2>Volume profile</h2>
     <p>Instead of volume per time (bars at the bottom), volume profile shows volume per <b>price</b> (bars on the side). The price with the most trading is the <b>point of control (POC)</b>. The range around it holding about 70% of the volume is the <b>value area</b>.</p>
     <p>Price tends to rotate inside the value area and move fast through thin, low-volume areas. A move that leaves the value area and holds outside often starts a trend.</p>
-    <h2>Confluence</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The 70% that defines the value area is a convention taken from statistics (roughly one standard deviation), not a measured property of markets — some platforms use 68% or 70%, and the boundary moves accordingly. Note the profile is built from the session you choose, so a day profile and a week profile give different POCs; decide which you are using before reading anything into it.</div>
+<h2>Confluence</h2>
     <p>The best levels are where several reasons meet: yesterday's high + a round number + the top of the value area. Trades at confluence get tighter stops and more reliable reactions. Use the futures chart or the option chart for volume-based tools, since the index has no volume.</p>
+        <div class="sec-how"><span class="hl">How to apply</span>Confluence is worth something only if the reasons are independent. A round number, a Fibonacci level and a pivot that all land within ten points are three ways of describing one place, not three reasons — and stacking them is how traders talk themselves into a trade. Count a level once per source of orders.</div>
+
     <div class="keys"><span class="lab">Key points</span>
       <ul>
         <li>Draw zones, not exact lines.</li>

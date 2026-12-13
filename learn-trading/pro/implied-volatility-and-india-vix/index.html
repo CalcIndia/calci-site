@@ -47,6 +47,10 @@
     .doc th, .doc td { padding: 7px 8px; }
     .doc td.num, .doc th.num { white-space: nowrap; }
   }
+
+  .sec-how{margin:12px 0 2px;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:0.95rem;line-height:1.6;color:var(--muted)}
+  .sec-how b{color:var(--ink)}
+  .sec-how .hl{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--brand,#0a8c74);margin-bottom:5px}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -82,19 +86,24 @@
     <h2>Historical vs implied volatility</h2>
     <p><b>Historical (realised) volatility</b> measures how much the market actually moved in the past, for example over the last 20 days. <b>Implied volatility</b> is worked backwards from option prices: it is the volatility that makes the option price "fair". If traders are nervous, they pay more for options, and IV rises.</p>
     <p>Over long periods, IV is usually a little higher than the volatility that actually follows. That gap is the reward option sellers earn for taking the risk (Legend chapter on volatility trading).</p>
-    <h2>India VIX</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The two measures are not comparable without care: realised volatility is computed over a chosen window, so a 20-day figure and a 10-day figure can disagree sharply. The gap between implied and realised is an observed tendency over long periods, not a reliable monthly income — it is compensation for taking the risk of the rare large move.</div>
+<h2>India VIX</h2>
     <p>India VIX is NSE's volatility index, calculated from Nifty option prices. It shows the market's expected annual volatility over the next 30 days. A VIX of 12 means the market expects Nifty to move about 12% a year, roughly ±0.75% a day. A VIX of 20+ signals fear and bigger daily swings.</p>
     <p>VIX tends to rise when the market falls sharply and drift lower in calm up-trends.</p>
-    <h2>The expected move</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>Where the daily figure comes from: an annual percentage is converted to a daily one by dividing by the square root of about 252 trading days, which is why 12% a year becomes roughly 0.75% a day. The “20+ signals fear” threshold is a rule of thumb, and what counts as high is relative to the index's own recent range rather than to a fixed number.</div>
+<h2>The expected move</h2>
     <p>You can turn IV into an expected range: expected move ≈ price × IV × √(days ÷ 365). With Nifty at 25,000, IV 13% and 5 days to expiry: 25,000 × 0.13 × √(5/365) ≈ 380 points. About two-thirds of the time, Nifty should finish within ±380 points over those 5 days.</p>
     <p class="note">This section has an interactive calculator. <a href="/learn-trading/#pro-19">Open the chapter in the course player</a> to use it.</p>
-    <h2>How traders use IV</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>Two things to be clear about in this formula. It uses calendar days, so a weekend costs you time value without any trading. And “about two-thirds of the time” is the one-standard-deviation figure under a bell curve — real distributions have fatter tails, so the band is breached somewhat more often than that.</div>
+<h2>How traders use IV</h2>
     <ul>
       <li><b>IV high vs its own history</b> (IV rank high): options are expensive; buyers need a bigger move to profit; sellers are paid more for risk.</li>
       <li><b>IV low:</b> options are cheap; buyers get more for their money, but low IV can stay low for a long time.</li>
       <li><b>Before events</b> (Budget, RBI, election results), IV climbs; after the event it drops. Buying just before is a common amateur mistake.</li>
       <li><b>Expected move vs your target:</b> if your target is far beyond the expected move for the time you plan to hold, the trade needs luck.</li>
     </ul>
+        <div class="sec-how"><span class="hl">How to apply</span>“High vs its own history” is the operative phrase — an IV of 14 means nothing without knowing where 14 sits in the instrument's own range, which is what IV rank measures. The last line is the practical check: compare your target with the expected move before deciding the trade is reasonable.</div>
+
     <div class="keys"><span class="lab">Key points</span>
       <ul>
         <li>IV = the volatility hidden in option prices.</li>

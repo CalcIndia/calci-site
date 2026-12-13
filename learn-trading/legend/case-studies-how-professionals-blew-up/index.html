@@ -47,6 +47,10 @@
     .doc th, .doc td { padding: 7px 8px; }
     .doc td.num, .doc th.num { white-space: nowrap; }
   }
+
+  .sec-how{margin:12px 0 2px;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:0.95rem;line-height:1.6;color:var(--muted)}
+  .sec-how b{color:var(--ink)}
+  .sec-how .hl{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--brand,#0a8c74);margin-bottom:5px}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -81,21 +85,27 @@
     <p class="lead">The history of trading is full of brilliant people and institutions who lost everything. Almost every disaster shares the same few causes: leverage, hidden tail risk, concentration, and rules ignored under pressure. Learning from them is cheaper than repeating them.</p>
     <h2>Barings Bank (1995)</h2>
     <p>A single trader in Singapore, Nick Leeson, built huge unauthorised positions in Japanese index futures and options, hid losses in a secret account, and doubled down after losses. The Kobe earthquake moved the market against him. Losses of about £827 million destroyed a 233-year-old bank. <b>Lessons:</b> averaging down, hidden losses, no independent risk control.</p>
-    <h2>Long-Term Capital Management (1998)</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The three failures named at the end are structural rather than personal: averaging down, concealed losses and no independent risk control. The one that applies directly to an individual trader is the first, since you are your own risk control and nobody else will see the position.</div>
+<h2>Long-Term Capital Management (1998)</h2>
     <p>A hedge fund run by star traders and Nobel-prize-winning economists used very high leverage on "convergence" trades that relied on normal relationships between bonds. When Russia defaulted, correlations broke and liquidity vanished; the fund lost about $4.6 billion in months and needed a rescue organised by the US Federal Reserve. <b>Lessons:</b> models assume normal markets; leverage turns small errors into ruin; in a crisis, everything is correlated.</p>
-    <h2>Short-volatility products (February 2018)</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The lesson in the last sentence is the one that recurs through this level: relationships estimated in normal conditions break in crises, and leverage converts that break into ruin. Note that expertise was not the missing ingredient here, which is the uncomfortable part of the example.</div>
+<h2>Short-volatility products (February 2018)</h2>
     <p>Exchange-traded products that profited from calm markets by being short volatility had grown popular. When US volatility spiked on 5 February 2018, one such product (XIV) lost over 90% of its value in a day and was closed. <b>Lessons:</b> steady small gains from selling volatility can hide a catastrophic tail.</p>
-    <h2>Negative oil prices (April 2020)</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>This is the clearest documented case of the shape described in the volatility chapter — steady small gains concealing a catastrophic tail. The structural point is that the product behaved exactly as designed; it was the risk profile, not a malfunction, that produced the outcome.</div>
+<h2>Negative oil prices (April 2020)</h2>
     <p>US crude futures settled around −$37 per barrel on 20 April 2020 as storage filled up during COVID lockdowns. Traders who bought "cheap" crude, including some retail traders in India on MCX, faced losses beyond their capital. <b>Lessons:</b> prices can go where models and intuition say they can't; know the contract's settlement mechanics.</p>
-    <h2>Archegos Capital (2021)</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The transferable lesson is in the last sentence: read the contract's settlement mechanics before trading it, because that is where this kind of risk is written down. Note the losses exceeded the capital committed, which is the specific danger of a position whose worst case is not bounded by what you paid.</div>
+<h2>Archegos Capital (2021)</h2>
     <p>A family office built enormous concentrated positions in a few stocks using swaps from several banks, each bank unaware of the full size. When prices fell, margin calls forced fire sales; banks lost more than $10 billion. <b>Lessons:</b> concentration plus hidden leverage; counterparties discovered the risk too late.</p>
-    <h2>Indian lessons</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The mechanism worth understanding is that no single counterparty could see the full position, so the risk was invisible to everyone who could have limited it. The individual equivalent is positions spread across several brokers or accounts, where no single statement shows the total.</div>
+<h2>Indian lessons</h2>
     <ul>
       <li>The Karvy broking case (2019): client shares were misused by a broker, leading SEBI to tighten rules on pledging and client funds. Lesson: check holdings and statements regularly.</li>
       <li>SEBI's F&O studies: about 9 in 10 individual traders lost money, with losses concentrated in options. Lesson: the base rate is the most important statistic.</li>
       <li>SEBI's 2025 interim order on expiry-day trading by a large global firm: retail option traders may be up against very powerful flows.</li>
     </ul>
-    <h2>The common thread</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The first item is the one with a direct action attached: check holdings and statements regularly, since a broker's misuse of client securities is not visible from the trading screen. The SEBI figures are population base rates, and the 2025 order was an interim one — check its current status before drawing conclusions about the firm.</div>
+<h2>The common thread</h2>
     <div class="tbl-scroll"><table>
       <thead><tr><th>Cause</th><th>Seen in</th></tr></thead>
       <tbody>
@@ -106,6 +116,8 @@
         <tr><td>Weak independent controls</td><td>Barings, Archegos, Karvy</td></tr>
       </tbody>
     </table></div>
+        <div class="sec-how"><b>How to read this</b> — Read down the cause column and check each against your own account rather than reading across the examples. All five causes are available at retail scale, which is the reason the table is here.</div>
+
     <div class="keys"><span class="lab">Key points</span>
       <ul>
         <li>Leverage, tail risk, concentration and hidden losses cause most blow-ups.</li>

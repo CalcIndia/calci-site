@@ -47,6 +47,10 @@
     .doc th, .doc td { padding: 7px 8px; }
     .doc td.num, .doc th.num { white-space: nowrap; }
   }
+
+  .sec-how{margin:12px 0 2px;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:0.95rem;line-height:1.6;color:var(--muted)}
+  .sec-how b{color:var(--ink)}
+  .sec-how .hl{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--brand,#0a8c74);margin-bottom:5px}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -81,18 +85,24 @@
     <p class="lead">Arbitrage means profiting from price differences between related instruments with little directional risk. Most pure arbitrage is done by institutions with tiny costs, but understanding it explains how futures, options and cash prices stay linked.</p>
     <h2>Cash-futures arbitrage</h2>
     <p>If Nifty futures trade well above the fair premium (spot plus interest cost), arbitrageurs buy the stocks and sell the futures, locking in the difference until expiry. This keeps futures close to fair value. Arbitrage mutual funds do this at scale; returns are similar to short-term interest rates. For individuals, costs, capital and execution across 50 stocks make it impractical.</p>
-    <h2>Basis</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The reason this keeps futures near fair value is that someone is paid for correcting deviations — which is also why the opportunity is not available to you at retail cost levels. Note the last sentence: the barrier is capital and execution across many stocks at once, not knowledge.</div>
+<h2>Basis</h2>
     <p><b>Basis</b> = futures price − spot price. It normally shrinks to zero by expiry. A futures premium larger than usual often reflects strong demand to be long (or high interest rates); a discount can show heavy short positions or dividends due. Traders watch changes in basis together with open interest.</p>
-    <h2>Calendar spreads in futures</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>Basis shrinking to zero by expiry is arithmetic, not a tendency. The interpretations of an unusual premium or discount are inferences, though, and several explanations fit the same number — dividends, interest rates and positioning all move it, so basis alone does not identify which.</div>
+<h2>Calendar spreads in futures</h2>
     <p>Buying one month's futures and selling another month's profits from changes in the gap between them, not from the market's direction. Margins are lower because the risk partly offsets (except on expiry day for the expiring leg, under current rules). Moves in calendar spreads are small; they suit traders with low costs.</p>
-    <h2>Option arbitrage</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The attraction is lower margin; the catch is that the margin benefit is withdrawn on expiry day for the expiring leg under current rules, which can change the position's requirements abruptly. Confirm the current margin treatment before assuming the capital advantage holds.</div>
+<h2>Option arbitrage</h2>
     <ul>
       <li>Put-call parity violations are corrected within seconds by professional systems.</li>
       <li>"Box spreads" and "conversions" lock in interest-like returns; retail costs usually exceed the edge.</li>
       <li>If you see a "risk-free" opportunity on your screen, it is almost always a stale quote, a wide spread or a cost you haven't counted.</li>
     </ul>
-    <h2>Why this matters to you</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The third line is the practically useful one and worth treating as a rule: a visible risk-free opportunity on a retail screen is a stale quote, a spread, or a cost not yet counted. Check the quote's timestamp and the bid-ask before anything else.</div>
+<h2>Why this matters to you</h2>
     <p>You won't beat institutions at arbitrage, but knowing it exists tells you why prices across futures, options and stocks stay consistent, and why you should be very sceptical of any strategy promising "risk-free" returns.</p>
+        <div class="sec-how"><span class="hl">How to apply</span>The transferable value of this chapter is scepticism rather than technique: knowing why prices stay consistent tells you that a claimed risk-free return has to be explained, and the explanation is usually a risk that has not been named.</div>
+
     <div class="keys"><span class="lab">Key points</span>
       <ul>
         <li>Arbitrage keeps futures, options and cash prices linked.</li>

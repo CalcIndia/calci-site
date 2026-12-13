@@ -47,6 +47,10 @@
     .doc th, .doc td { padding: 7px 8px; }
     .doc td.num, .doc th.num { white-space: nowrap; }
   }
+
+  .sec-how{margin:12px 0 2px;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:0.95rem;line-height:1.6;color:var(--muted)}
+  .sec-how b{color:var(--ink)}
+  .sec-how .hl{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--brand,#0a8c74);margin-bottom:5px}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -81,23 +85,29 @@
     <p class="lead">Under every candle is an order book: the queue of buy and sell orders at each price. Microstructure explains why spreads widen, why stops get "hunted", why round numbers matter and why retail traders rarely win speed games.</p>
     <h2>The order book (market depth)</h2>
     <p>Your broker shows the best five buy prices (bids) and sell prices (asks) with their quantities. Buying at market takes the ask; selling at market hits the bid. Large visible quantities can attract price or block it, but some are placed to mislead and are cancelled before being hit. Large players also split orders into small pieces to hide them.</p>
-    <h2>Who provides liquidity</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The important caution is in the third sentence: visible size can be placed in order to be seen and cancelled before it trades, so depth is information about intentions at best. Note you see only the top few levels, and the large orders are generally the ones not shown.</div>
+<h2>Who provides liquidity</h2>
     <ul>
       <li><b>Market makers and high-frequency firms</b> post bids and asks all day and earn the spread, adjusting prices in microseconds.</li>
       <li><b>Institutions</b> (funds, insurers) move large orders over hours or days, often using VWAP-style algorithms.</li>
       <li><b>Retail traders</b> mostly take liquidity with market orders, paying the spread.</li>
     </ul>
-    <h2>Why stops get "hunted"</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The practical consequence of this list is where your order sits in the queue: taking liquidity with a market order means paying the spread every time, which is a fixed cost no analysis can recover. It is also why a strategy's viability depends on how often it trades.</div>
+<h2>Why stops get "hunted"</h2>
     <p>Stop orders cluster at obvious places: just below yesterday's low, below round numbers, below the morning low. When price reaches them, many stops trigger at once, creating a quick spike and often a reversal. This is less a conspiracy than mechanics: a pool of orders is sitting there. Place stops at logical but slightly less obvious places, and size so that a wider stop is affordable.</p>
-    <h2>Speed and HFT</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The mechanical explanation in the third sentence is the one to act on, because it tells you what to do: place the stop beyond the obvious cluster, at the point that genuinely invalidates the trade, and accept the wider distance by taking smaller size. A stop placed where everyone else's sits is not protection, it is a target.</div>
+<h2>Speed and HFT</h2>
     <p>Professional firms trade from servers next to the exchange, reacting in microseconds. A retail trader reacting to a news headline or a 1-minute candle is always last. Retail edges must come from longer holding periods, careful rules and discipline, not from being faster.</p>
-    <h2>Practical lessons</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The conclusion in the last sentence is the useful one, and it is a constraint rather than advice: any edge that depends on reacting quickly to public information is unavailable to you. That rules out a large class of strategies before you test them.</div>
+<h2>Practical lessons</h2>
     <ul>
       <li>Use limit orders; avoid market orders in thin markets.</li>
       <li>Avoid trading during the first and last minutes and around news, when spreads widen.</li>
       <li>Don't place stops exactly at the obvious level; go slightly beyond the real invalidation point.</li>
       <li>Prefer the most liquid contracts and strikes.</li>
     </ul>
+        <div class="sec-how"><span class="hl">How to apply</span>The second and third lines are the two that most directly reduce costs. Note the timing advice has an exception you should decide in advance — if your rule's signals occur at the open, avoiding the open means not trading the rule, so the choice belongs in the plan rather than in the moment.</div>
+
     <div class="keys"><span class="lab">Key points</span>
       <ul>
         <li>The order book shows bids and asks; market orders pay the spread.</li>

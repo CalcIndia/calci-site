@@ -47,6 +47,10 @@
     .doc th, .doc td { padding: 7px 8px; }
     .doc td.num, .doc th.num { white-space: nowrap; }
   }
+
+  .sec-how{margin:12px 0 2px;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:0.95rem;line-height:1.6;color:var(--muted)}
+  .sec-how b{color:var(--ink)}
+  .sec-how .hl{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--brand,#0a8c74);margin-bottom:5px}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -82,18 +86,23 @@
     <h2>Intrinsic value and time value</h2>
     <p><b>Intrinsic value</b> is what the option would be worth if it expired now: for a call, max(0, price − strike); for a put, max(0, strike − price). <b>Time value</b> = premium − intrinsic value. It pays for the chance of further movement, and it melts to zero by expiry.</p>
     <p>Example: Nifty 25,100. The 25,000 call trades at 160. Intrinsic = 100, time value = 60. The 25,200 call at 70 has intrinsic 0 and time value 70.</p>
-    <h2>What makes an option expensive</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The split is worth computing by hand before every option trade: intrinsic value is arithmetic you can check, and time value is the part that disappears. When you buy an at-the-money option you are buying almost entirely time value, so the market must move enough to replace all of it before you profit.</div>
+<h2>What makes an option expensive</h2>
     <ul>
       <li>More time to expiry → more time value.</li>
       <li>Higher implied volatility → more time value for every strike.</li>
       <li>Closer to the money → the largest time value.</li>
       <li>Interest rates and dividends have small effects on index options.</li>
     </ul>
-    <h2>Put-call parity</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>Note that three of these four move together in practice — before an event, time is short and implied volatility is high at once — so attributing a premium change to any single cause is harder than the list suggests. The Greeks chapter is where this gets separated properly.</div>
+<h2>Put-call parity</h2>
     <p>For the same strike and expiry, a call and a put are linked: Call − Put ≈ Futures price − Strike (roughly, ignoring small interest effects). If Nifty futures are at 25,100, the 25,000 call should be about 100 more expensive than the 25,000 put. If this relationship breaks by more than costs, arbitrageurs quickly correct it. For you, parity is a useful check that quoted prices make sense, and it explains why synthetic positions (call + short put ≈ long future) behave like futures.</p>
     <p class="note">This section has an interactive calculator. <a href="/learn-trading/#pro-17">Open the chapter in the course player</a> to use it.</p>
-    <h2>Why use a model (Black–Scholes)?</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The relationship is an arbitrage identity, not a tendency: it holds because professionals would otherwise be paid for correcting it. That makes it a useful sanity check on a quoted price, and it is the reason a visible “free” gap on your screen is almost always a stale quote or a spread you have not counted.</div>
+<h2>Why use a model (Black–Scholes)?</h2>
     <p>Models like Black–Scholes turn price, strike, time, volatility and interest into a fair option price. Traders rarely use them to find "mispriced" options; they use them in reverse, to calculate implied volatility from market prices, and to compute the Greeks. The model assumes normal returns, which real markets are not (Legend: fat tails), so real prices include extra for crash risk, especially in puts.</p>
+        <div class="sec-how"><span class="hl">How to apply</span>The important part is the direction of use: the model is run backwards, from the market price to implied volatility, so IV is a restatement of the premium rather than an independent opinion about it. Since the model assumes a bell curve and markets do not follow one, the extra that real puts cost is a known gap, not a mispricing you can collect.</div>
+
     <div class="keys"><span class="lab">Key points</span>
       <ul>
         <li>Premium = intrinsic value + time value.</li>

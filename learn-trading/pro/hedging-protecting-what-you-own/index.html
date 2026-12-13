@@ -47,6 +47,10 @@
     .doc th, .doc td { padding: 7px 8px; }
     .doc td.num, .doc th.num { white-space: nowrap; }
   }
+
+  .sec-how{margin:12px 0 2px;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:0.95rem;line-height:1.6;color:var(--muted)}
+  .sec-how b{color:var(--ink)}
+  .sec-how .hl{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--brand,#0a8c74);margin-bottom:5px}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -81,18 +85,24 @@
     <p class="lead">Hedging means taking a second position that gains when your main position loses. It costs something, like insurance, but it turns unknown losses into known ones.</p>
     <h2>Protective put</h2>
     <p>If you hold shares or Nifty futures and fear a fall, buy a put. If the market drops below the strike, the put gains and offsets the loss. The cost is the premium, which you lose if the market doesn't fall.</p>
-    <h2>Covered call</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The cost is the part people underestimate: a put bought repeatedly and not needed is a recurring expense, so decide in advance how long the protection is for and what it is protecting against. A hedge with no end date tends to be renewed out of habit.</div>
+<h2>Covered call</h2>
     <p>If you hold shares and expect them to move little, sell a call above the current price. You collect the premium as extra income, but if the price rises past the strike, your gains are capped there. It suits calm, sideways markets.</p>
-    <h2>Collar</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The risk here is not visible in the premium received: you have capped the upside on shares you own, so the cost shows up only if the price runs past the strike. Choose the strike at a price you would genuinely be content to sell at, since that is what you have agreed to do.</div>
+<h2>Collar</h2>
     <p>Combine both: buy a put below the price and sell a call above it. The call premium pays for much of the put. You are protected below the put strike and give up gains above the call strike. Long-term investors use collars around events.</p>
-    <h2>Hedging a stock portfolio with Nifty</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The attraction is that one premium largely pays for the other; the consequence is that you have fixed both ends of your outcome. Price both legs before committing — skew means the put you buy is usually dearer in implied-volatility terms than the call you sell at the same distance.</div>
+<h2>Hedging a stock portfolio with Nifty</h2>
     <p>A diversified portfolio of large Indian stocks tends to move with Nifty. You can hedge it with Nifty puts or by selling Nifty futures. Size the hedge by value: a ₹10 lakh portfolio that moves like Nifty can be roughly hedged by Nifty contracts worth ₹10 lakh. If the portfolio is more volatile than Nifty (beta above 1), you need a bigger hedge.</p>
-    <h2>When to hedge, and when not</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The value-matching in this section is approximate because a portfolio only moves with the index to the extent its holdings resemble it. Beta is itself estimated from past data and changes, so a hedge sized this way is a rough offset rather than a cancellation — and the mismatch is usually largest exactly when markets are most disorderly.</div>
+<h2>When to hedge, and when not</h2>
     <ul>
       <li>Hedge known risks: big events, a large position you cannot exit quickly, or a period you will be away.</li>
       <li>Don't hedge every day: the cost of constant insurance eats returns.</li>
       <li>A hedge that costs more than the risk it removes is a bad hedge.</li>
     </ul>
+        <div class="sec-how"><span class="hl">How to apply</span>The last line is the test to apply before every hedge: compare the premium with the loss you are protecting against. The “don't hedge every day” point follows from arithmetic rather than opinion — continuous protection costs a continuous premium, which over a year can exceed the fall it was bought against.</div>
+
     <div class="keys"><span class="lab">Key points</span>
       <ul>
         <li>Protective put = insurance on what you hold.</li>

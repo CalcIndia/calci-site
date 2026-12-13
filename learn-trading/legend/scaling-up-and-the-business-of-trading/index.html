@@ -47,6 +47,10 @@
     .doc th, .doc td { padding: 7px 8px; }
     .doc td.num, .doc th.num { white-space: nowrap; }
   }
+
+  .sec-how{margin:12px 0 2px;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:0.95rem;line-height:1.6;color:var(--muted)}
+  .sec-how b{color:var(--ink)}
+  .sec-how .hl{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--brand,#0a8c74);margin-bottom:5px}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -86,9 +90,11 @@
       <li>Watch slippage as size grows: more lots move further from the best price, especially in options away from the money.</li>
       <li>Every strategy has a capacity: beyond some size, costs and market impact eat the edge.</li>
     </ul>
-    <h2>Income expectations</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The third line is the one that scales badly and is easiest to miss: slippage grows with size, so a strategy's measured edge shrinks as the position grows, especially away from the money. The capacity point in the last line follows — every method has a size beyond which it stops working, and nothing in a backtest reveals it.</div>
+<h2>Income expectations</h2>
     <p>Even very good traders have losing months and years. Depending on trading profits for monthly household expenses creates pressure that leads to bigger risks at the worst times. Many professionals keep a salary or other income, or hold a cash buffer of 1–2 years of expenses outside the trading account.</p>
-    <h2>Records and tax</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The 1–2 years of expenses is a judgement about buffer size, not a derived figure. The mechanism in the first two sentences is the part to take seriously: needing a monthly income from trading changes decisions at exactly the wrong moments, which is a risk to the strategy rather than to the lifestyle.</div>
+<h2>Records and tax</h2>
     <ul>
       <li>Keep a separate bank and trading account for trading.</li>
       <li>Download contract notes and P&L statements every month.</li>
@@ -96,7 +102,8 @@
       <li>F&O income is business income: file ITR-3, consider tax audit rules and advance tax; work with a chartered accountant.</li>
       <li>Keep records for at least as long as the tax rules require.</li>
     </ul>
-    <h2>Your costs as a business</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>Each of these is a concrete action rather than a principle, and the first — separate accounts — makes all the others easier. Tax treatment, forms and audit rules change, so confirm the current position with a chartered accountant rather than acting on the specifics here.</div>
+<h2>Your costs as a business</h2>
     <div class="tbl-scroll"><table>
       <thead><tr><th>Cost</th><th>Notes</th></tr></thead>
       <tbody>
@@ -107,8 +114,11 @@
         <tr><td>Mistakes</td><td>Budget for errors and outages</td></tr>
       </tbody>
     </table></div>
-    <h2>Knowing when not to scale</h2>
+    <div class="sec-how"><b>How to read this</b> — The row most often left out of this calculation is time, valued against whatever else you would do with it. STT and other rates change with each budget, so confirm the current figures before using them in any cost estimate.</div>
+<h2>Knowing when not to scale</h2>
     <p>If live results are below tests, if drawdowns are deeper than planned, or if you are breaking rules more often, the answer is to reduce size, not increase it. The ability to stay small and patient is a professional skill.</p>
+        <div class="sec-how"><span class="hl">How to apply</span>The three conditions in the first sentence are checkable monthly, which is what makes this enforceable rather than aspirational. The last sentence is the uncomfortable half: the correct response to each of them is smaller size, at the point when reducing feels least justified.</div>
+
     <div class="keys"><span class="lab">Key points</span>
       <ul>
         <li>Scale slowly, in steps, after a long matching live record.</li>

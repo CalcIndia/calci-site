@@ -47,6 +47,10 @@
     .doc th, .doc td { padding: 7px 8px; }
     .doc td.num, .doc th.num { white-space: nowrap; }
   }
+
+  .sec-how{margin:12px 0 2px;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:0.95rem;line-height:1.6;color:var(--muted)}
+  .sec-how b{color:var(--ink)}
+  .sec-how .hl{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--brand,#0a8c74);margin-bottom:5px}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -81,17 +85,23 @@
     <p class="lead">Volume confirms whether a move has real participation. Beyond the basic volume bar, Pros use a few volume-based tools to judge the quality of moves and to find levels the market respects.</p>
     <h2>Relative volume (RVOL)</h2>
     <p>Relative volume compares current volume with the normal volume <b>for that time of day</b>. An RVOL of 3 at 11:00 means three times the usual 11:00 volume. It removes the bias of the busy open and close, and is one of the best quick filters for breakouts and news-driven moves.</p>
-    <h2>VWAP bands and anchored VWAP</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The comparison has to be time-of-day matched to mean anything — against the same clock time on previous days, not against the day's average, because volume at the open is several times volume at midday. Check how many days your platform averages over; a short window makes RVOL jumpy, a long one makes it slow to notice a change.</div>
+<h2>VWAP bands and anchored VWAP</h2>
     <ul>
       <li><b>VWAP bands</b> (1 and 2 standard deviations around VWAP) show how stretched price is from the day's fair value.</li>
       <li><b>Anchored VWAP</b> starts the VWAP calculation from a chosen moment: a big gap, an important high or low, results day. It shows the average price of everyone who traded since that event. Price often reacts there because those traders are now at breakeven.</li>
     </ul>
-    <h2>On-balance volume (OBV)</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The 1 and 2 standard deviation bands are the same statistical convention as elsewhere, not a measured property. Anchored VWAP is the more useful half of this section, and its value depends entirely on choosing an anchor that many traders would also choose — a results gap, a clear high — rather than a point you picked because the line then looked good.</div>
+<h2>On-balance volume (OBV)</h2>
     <p>OBV adds volume on up days and subtracts it on down days. If price is flat but OBV is rising, buying may be building quietly. It is most useful on daily charts of stocks and as a divergence check.</p>
-    <h2>Delivery percentage (stocks)</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>Note what this measure throws away: it counts a day's whole volume as buying or selling based only on the close, so a day that rose a paisa counts the same as one that rose 2%. That crudeness is why it is used for slow divergences on daily charts and not for intraday decisions.</div>
+<h2>Delivery percentage (stocks)</h2>
     <p>For cash-market stocks, NSE publishes how much of each day's volume was taken for delivery (not squared off intraday). A price rise with high delivery % suggests investors are buying to hold, not just day traders. It is a swing-trading clue, not an intraday tool.</p>
-    <h2>Remember for Nifty</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>Only useful on cash-market stocks — there is no equivalent for an index, and none for F&O. Compare the day's delivery percentage with the stock's own recent average rather than with other stocks, since the normal level differs a lot between them.</div>
+<h2>Remember for Nifty</h2>
     <p>The index has no volume. Use Nifty futures (or the most active options) for volume-based tools, and the index for price levels.</p>
+        <div class="sec-how"><span class="hl">How to apply</span>This is the constraint that quietly invalidates volume analysis on Nifty: any volume figure you see on an index chart comes from somewhere else. Decide which proxy you are using — futures or the most active option — and stay with it, because the two give different pictures.</div>
+
     <div class="keys"><span class="lab">Key points</span>
       <ul>
         <li>Relative volume compares with the same time of day.</li>

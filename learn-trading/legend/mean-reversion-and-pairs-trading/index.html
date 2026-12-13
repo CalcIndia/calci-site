@@ -47,6 +47,10 @@
     .doc th, .doc td { padding: 7px 8px; }
     .doc td.num, .doc th.num { white-space: nowrap; }
   }
+
+  .sec-how{margin:12px 0 2px;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:0.95rem;line-height:1.6;color:var(--muted)}
+  .sec-how b{color:var(--ink)}
+  .sec-how .hl{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--brand,#0a8c74);margin-bottom:5px}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -86,18 +90,24 @@
       <li><b>VWAP reversion:</b> intraday, fade extreme distance from VWAP on a quiet, range-bound day.</li>
       <li>Always define the stop: the occasional move that does not revert is where the big losses come from.</li>
     </ul>
-    <h2>Why it works and when it fails</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The settings here (200-day average, 2-day RSI below 10) are illustrations of the shape of such a rule, not tested values — and the trend filter is what distinguishes a mean-reversion rule from catching a falling knife. The last line is the one that matters: these strategies lose their money on the occasional move that does not revert, so the stop is not optional.</div>
+<h2>Why it works and when it fails</h2>
     <p>Short-term overreactions (forced selling, panic, liquidity gaps) often reverse. But in trending or news-driven markets, "cheap" gets cheaper. Mean-reversion strategies tend to have high win rates (60–75%) with smaller average wins, so a few large losses can wipe out many wins. A trend filter and strict stops are essential.</p>
-    <h2>Pairs trading</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The 60–75% win rate quoted is typical of what this structure produces rather than a figure to expect, and the warning attached to it is the point: a high win rate with small wins means a few large losses can erase many of them. That makes win rate an actively misleading measure for this style.</div>
+<h2>Pairs trading</h2>
     <p>Pairs trading looks for two closely related stocks (e.g. two large private banks) whose price ratio has a stable long-term relationship. When the ratio moves unusually far from normal, buy the cheaper one and sell the more expensive one, expecting the gap to close. The position is roughly market-neutral. Professionals test for <b>cointegration</b> (a statistical test that the relationship is stable), not just correlation.</p>
-    <h2>Pairs risks</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The distinction in the last sentence is the technical heart of pairs trading: correlation says two series moved together, cointegration tests whether the relationship is stable enough to revert. Testing only correlation is how pairs traders end up holding a gap that never closes.</div>
+<h2>Pairs risks</h2>
     <ul>
       <li>Relationships break: mergers, regulation, one company's bad news.</li>
       <li>Short selling stocks overnight in India is generally done through stock futures, which have lot sizes, margins and expiry.</li>
       <li>Costs on two legs add up; the edge per trade is small.</li>
     </ul>
-    <h2>Mixing with trend following</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The first line is the risk that cannot be managed by sizing: a relationship can end for reasons that have nothing to do with price. Note the Indian practicality in the second line — the short leg generally means stock futures, which brings lot sizes, margin and expiry into a strategy that was supposed to be market-neutral.</div>
+<h2>Mixing with trend following</h2>
     <p>Because mean reversion and trend following tend to do well in different conditions, running both (each with small risk) can smooth results, as the Legend portfolio chapter shows.</p>
+        <div class="sec-how"><span class="hl">How to apply</span>The reasoning is the correlation argument from the statistics chapter applied to strategies rather than instruments: two methods that lose at different times smooth each other. The condition is that each is sized small enough that neither dominates, which the portfolio chapter sets out.</div>
+
     <div class="keys"><span class="lab">Key points</span>
       <ul>
         <li>Mean reversion: fade overreactions, mostly in calm or uptrending markets.</li>

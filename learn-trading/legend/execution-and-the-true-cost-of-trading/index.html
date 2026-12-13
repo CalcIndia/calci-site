@@ -47,6 +47,10 @@
     .doc th, .doc td { padding: 7px 8px; }
     .doc td.num, .doc th.num { white-space: nowrap; }
   }
+
+  .sec-how{margin:12px 0 2px;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:0.95rem;line-height:1.6;color:var(--muted)}
+  .sec-how b{color:var(--ink)}
+  .sec-how .hl{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--brand,#0a8c74);margin-bottom:5px}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -89,10 +93,12 @@
       <li><b>Bid-ask spread and slippage:</b> often the largest hidden cost.</li>
     </ul>
     <p class="note">This section has an interactive calculator. <a href="/learn-trading/#legend-9">Open the chapter in the course player</a> to use it.</p>
-    <h2>Spread and slippage</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>Tax and charge rates change with each budget, so confirm the current STT, GST and exchange rates before building any cost figure from this list. The last item is the one that cannot be looked up and is usually the largest — which means a cost estimate taken from a rate card alone will be too low.</div>
+<h2>Spread and slippage</h2>
     <p>The <b>bid-ask spread</b> is the gap between the best buyer and best seller. Buying at the ask and selling at the bid costs you the spread every round trip. Liquid at-the-money Nifty options often have spreads of a few paise to a rupee; far strikes, illiquid stocks and crude options can have much wider spreads.</p>
     <p><b>Slippage</b> is the difference between the price you expected and the price you got, mostly in fast markets and with market orders. Since April 2026, retail market orders through APIs are converted into orders with market price protection, but slippage still happens.</p>
-    <h2>How Legends reduce execution costs</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The spread is paid twice on every round trip, which is why it dominates for frequently traded strategies. Measure your own rather than assuming: record the price at the signal and the price you were filled at, and the average difference is your slippage. Note that price protection on API market orders limits how far a fill can stray, but does not remove slippage.</div>
+<h2>How Legends reduce execution costs</h2>
     <ul>
       <li>Trade liquid instruments and strikes only.</li>
       <li>Use limit orders for entries; place stop orders with a sensible gap between trigger and limit.</li>
@@ -101,8 +107,11 @@
       <li>Measure it: in the journal, record expected vs actual fill price, and calculate average slippage per trade.</li>
       <li>Include realistic slippage in every backtest (for example, 1–2 points per Nifty option side).</li>
     </ul>
-    <h2>Costs and edge</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The fifth line is the one that turns this from advice into measurement — expected versus actual fill, recorded every trade. The 1–2 points of slippage suggested for backtests is a working assumption for liquid Nifty options, so check it against your own measured figure and use yours.</div>
+<h2>Costs and edge</h2>
     <p>If your average gain per trade is ₹300 and costs plus slippage are ₹150, half your edge is gone. A strategy needs an average profit per trade several times larger than its cost to survive real conditions. That is why the tested rules that held up were those that hold winners for hours, not those that scalp a few points.</p>
+        <div class="sec-how"><span class="hl">How to apply</span>The ratio in the first sentence is the test to apply to any strategy: average gain per trade against total cost per trade. It is also why trade frequency, rather than accuracy, is usually what decides whether a method survives contact with real charges.</div>
+
     <div class="keys"><span class="lab">Key points</span>
       <ul>
         <li>STT on option sales is 0.15% of premium and on futures 0.05% (from 1 April 2026).</li>

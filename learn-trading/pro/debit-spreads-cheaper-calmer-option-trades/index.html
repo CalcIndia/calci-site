@@ -47,6 +47,10 @@
     .doc th, .doc td { padding: 7px 8px; }
     .doc td.num, .doc th.num { white-space: nowrap; }
   }
+
+  .sec-how{margin:12px 0 2px;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:0.95rem;line-height:1.6;color:var(--muted)}
+  .sec-how b{color:var(--ink)}
+  .sec-how .hl{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--brand,#0a8c74);margin-bottom:5px}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -82,9 +86,11 @@
     <h2>Bull call spread</h2>
     <p>Buy a call at or near the money and sell a call at a higher strike, same expiry. Example with Nifty at 25,000 and 7 days to expiry: buy the 25,000 call at about 180, sell the 25,200 call at about 98. Net cost = 82 points (about ₹5,330 a lot).</p>
     <p>Maximum loss = the net cost (82). Maximum profit = the gap between strikes minus the cost = 200 − 82 = 118 points, reached if Nifty is at or above 25,200 at expiry. Breakeven = 25,000 + 82 = 25,082. The chart below shows exactly this trade.</p>
-    <h2>Bear put spread</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>Check the arithmetic on your own chain before trusting any spread's numbers — the four figures that matter (cost, maximum loss, maximum profit, breakeven) all follow from the two premiums, so an unfavourable fill changes all four. Note the maximum profit arrives only at expiry; before then the spread is worth less than its cap even when price is beyond the higher strike.</div>
+<h2>Bear put spread</h2>
     <p>The mirror image for a fall: buy a put near the money and sell a lower-strike put. Same logic: lower cost, capped profit.</p>
-    <h2>Why Pros use spreads</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The mirror symmetry is exact in structure but not in price — put skew means the puts you buy and sell usually carry higher implied volatility than the equivalent calls, so the net cost and the breakeven differ from the call version. Price it on the chain rather than assuming the mirror image.</div>
+<h2>Why Pros use spreads</h2>
     <ul>
       <li>The sold option pays for part of the bought one, so less money is at risk.</li>
       <li>Time decay is smaller, because the sold option decays too.</li>
@@ -93,13 +99,16 @@
       <li>Choose the sold strike near your target level (for example, the next resistance).</li>
     </ul>
     <p class="note">This section has an interactive calculator. <a href="/learn-trading/#pro-23">Open the chapter in the course player</a> to use it.</p>
-    <h2>Practical points</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The trade-off line is the one to weigh: a spread gives up the large outcome in exchange for all the other advantages. Choosing the sold strike at your target level is the discipline that makes that acceptable, because you are selling away only the part of the move you did not expect.</div>
+<h2>Practical points</h2>
     <ul>
       <li>Place both legs together (many brokers offer basket or spread orders) to avoid being left with one leg.</li>
       <li>Selling an option needs margin, but a spread usually needs far less than a naked sale because the risk is capped.</li>
       <li>Liquidity matters: use strikes with tight bid-ask spreads.</li>
       <li>Exit before expiry day if possible, to avoid settlement surprises.</li>
     </ul>
+        <div class="sec-how"><span class="hl">How to apply</span>The first point prevents the commonest practical failure: legging in and being left holding one side when the market moves between the two orders. The last point matters because expiry-day settlement on a spread can go wrong in ways the payoff diagram does not show.</div>
+
     <div class="keys"><span class="lab">Key points</span>
       <ul>
         <li>Bull call spread = buy lower call + sell higher call.</li>

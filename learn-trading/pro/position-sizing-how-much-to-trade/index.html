@@ -47,6 +47,10 @@
     .doc th, .doc td { padding: 7px 8px; }
     .doc td.num, .doc th.num { white-space: nowrap; }
   }
+
+  .sec-how{margin:12px 0 2px;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:0.95rem;line-height:1.6;color:var(--muted)}
+  .sec-how b{color:var(--ink)}
+  .sec-how .hl{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--brand,#0a8c74);margin-bottom:5px}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -82,11 +86,13 @@
     <h2>Fixed-fractional risk: 1–2% per trade</h2>
     <p>Professionals decide the money they will lose if the stop is hit before they decide anything else. A common rule is to risk <b>1% of the account per trade</b>, and never more than 2%.</p>
     <p>With 1% risk, ten losses in a row (which will happen to every trader at some point) cost about 10% of the account. With 10% risk per trade, the same streak costs about 65%, and the trader rarely recovers.</p>
-    <h2>From risk to number of lots</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>Where 1–2% comes from: it is the level at which a realistic bad streak stays survivable — work out your own number by taking the longest losing streak in your test, multiplying by 1.5, and asking what percentage loss that is at your chosen risk. If the answer is a figure that would make you stop trading, the risk is too high for you, whatever the convention says. Note that the percentage is of the account, so the rupee risk falls after losses and rises after gains, automatically.</div>
+<h2>From risk to number of lots</h2>
     <p>Lots = money you can risk ÷ (stop distance in option points × lot size). Example: account ₹2,00,000, risk 1% = ₹2,000. Nifty option stop 15 points, lot 65 units: 15 × 65 = ₹975 a lot. ₹2,000 ÷ ₹975 = 2.05, so <b>2 lots</b> (always round down).</p>
     <p>With a small account the maths often says "less than 1 lot". Then the honest answer is: this trade is too big for the account. Either find a closer stop at a real level, choose a cheaper instrument, or skip it.</p>
     <p class="note">This section has an interactive calculator. <a href="/learn-trading/#pro-2">Open the chapter in the course player</a> to use it.</p>
-    <h2>Other limits pros use</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>Two practical traps in this arithmetic. The stop distance must be in <i>option</i> points if you are stopping on the option price, and in index points converted by delta if you are stopping on the index — mixing the two silently doubles or halves your size. And always round down: rounding up “just this once” is the single commonest way a 1% rule becomes a 2% rule.</div>
+<h2>Other limits pros use</h2>
     <ul>
       <li><b>Daily loss limit:</b> stop trading for the day after losing 2–3R.</li>
       <li><b>Weekly loss limit:</b> step back after 5–6R in a week and review the journal.</li>
@@ -94,8 +100,11 @@
       <li><b>Never add to a loser.</b> Averaging down turns a planned 1R loss into an unplanned 3R loss.</li>
       <li><b>Increase size slowly:</b> only after a large sample of trades shows a positive expectancy, and in small steps (for example from 1 lot to 2 lots, not to 5).</li>
     </ul>
-    <h2>Leverage hides risk</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>These limits are chosen, not discovered — a 2–3R daily stop is roughly “two or three normal losses”, which is about as much as most people can take before their decisions change. Pick your own by looking at your journal: find the point in a day after which your trades got worse, and set the limit just below it. A limit you move is not a limit, so write the number into your plan and let the day end when it is hit.</div>
+<h2>Leverage hides risk</h2>
     <p>Futures and options let you control a large position with little money. That makes it easy to risk 20% of the account on one idea without noticing. Always convert to "rupees lost if the stop is hit" before entering. That one number protects you more than any indicator.</p>
+        <div class="sec-how"><span class="hl">How to apply</span>The habit that prevents this: before every entry, say the rupee loss out loud. Margin, lot size and premium all obscure it — a single Nifty option lot can carry more directional exposure than a large cash holding, and nothing on the order screen tells you so. If the rupee number surprises you after you compute it, the position is already too big.</div>
+
     <div class="keys"><span class="lab">Key points</span>
       <ul>
         <li>Decide the rupee risk first, then the size.</li>

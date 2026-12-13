@@ -47,6 +47,10 @@
     .doc th, .doc td { padding: 7px 8px; }
     .doc td.num, .doc th.num { white-space: nowrap; }
   }
+
+  .sec-how{margin:12px 0 2px;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:0.95rem;line-height:1.6;color:var(--muted)}
+  .sec-how b{color:var(--ink)}
+  .sec-how .hl{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--brand,#0a8c74);margin-bottom:5px}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -81,22 +85,27 @@
     <p class="lead">The option chain shows every strike with its price, volume and open interest. Read correctly, it tells you where large positions sit and how traders are positioned. Read carelessly, it produces confident-sounding nonsense.</p>
     <h2>What open interest is</h2>
     <p><b>Open interest (OI)</b> is the number of contracts that are still open (not yet closed). Volume counts trades; OI counts positions. If a new buyer and a new seller trade, OI rises by one. If both are closing old positions, OI falls.</p>
-    <h2>Price and OI together</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The distinction matters because the two can move in opposite directions: a busy day with falling OI is positions being closed, which is the opposite story to the same volume with rising OI. Note you cannot see which side is which from the OI figure alone.</div>
+<h2>Price and OI together</h2>
     <p>Combining the change in price with the change in OI (mostly used on futures) gives four classic readings:</p>
-    <h2>The option chain</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The four readings are interpretations, not measurements — each is a guess about who did the trading, and the same numbers are consistent with more than one story. Use them to form a question rather than a conclusion, and note they are conventionally applied to futures, where there is a single series, rather than to options spread over many strikes.</div>
+<h2>The option chain</h2>
     <ul>
       <li>High call OI at a strike above the market often acts like a ceiling, because option writers there want price to stay below it.</li>
       <li>High put OI at a strike below the market often acts like a floor.</li>
       <li><b>PCR (put-call ratio)</b> = total put OI ÷ total call OI. Very high PCR can mean many puts were written (traders comfortable the market will not fall); very low PCR the opposite. It is a mood gauge, not a timing tool.</li>
       <li><b>Max pain</b> is the strike where option buyers in total would lose the most at expiry. Some traders believe price drifts towards it; the evidence is weak. Treat it as trivia, not a signal.</li>
     </ul>
-    <h2>Cautions</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The ceiling-and-floor readings in this list assume the large open interest belongs to writers who want price to stay away — which is an assumption, since the same OI could be buyers or a hedge against something you cannot see. Max pain and PCR have the same weakness, which is why the section calls them mood gauges.</div>
+<h2>Cautions</h2>
     <ul>
       <li>OI data updates with a delay during the day on many platforms.</li>
       <li>You don't know whether the large OI is buyers or sellers who are hedged elsewhere.</li>
       <li>Big institutions use options to hedge stock portfolios, so OI does not always show a directional bet.</li>
       <li>Use the option chain to find levels and gauge mood, then make decisions with price action and your own rules.</li>
     </ul>
+        <div class="sec-how"><span class="hl">How to apply</span>This list is the correction to the one above it, and the first two lines are the important ones: delayed data and unknown positioning mean OI cannot be the trigger for a trade. Use it to decide which levels to watch, then let price decide.</div>
+
     <div class="keys"><span class="lab">Key points</span>
       <ul>
         <li>OI = open positions; volume = trades.</li>

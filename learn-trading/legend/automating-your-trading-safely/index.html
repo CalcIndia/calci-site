@@ -47,6 +47,10 @@
     .doc th, .doc td { padding: 7px 8px; }
     .doc td.num, .doc th.num { white-space: nowrap; }
   }
+
+  .sec-how{margin:12px 0 2px;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:0.95rem;line-height:1.6;color:var(--muted)}
+  .sec-how b{color:var(--ink)}
+  .sec-how .hl{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--brand,#0a8c74);margin-bottom:5px}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -81,7 +85,8 @@
     <p class="lead">Many Legends turn tested rules into software: it watches the market, applies the rules exactly, and sends alerts or orders. Done well, automation removes emotion and saves hours. Done badly, it loses money very fast.</p>
     <h2>Alerts first, orders later</h2>
     <p>Start with a system that only sends <b>alerts</b> (for example, a message with the rule, entry, stop and exit). You still place orders by hand. This catches bugs and data problems without risking money, and it is outside the algo-order rules. Move to automatic orders only after months of correct alerts, and only within the broker's approved, compliant setup.</p>
-    <h2>The parts of a trading system</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The alerts-first sequence is the practical core of this chapter: it tests the data, the rules and the plumbing without money at risk, and it sits outside the algo-order framework. Note that moving to automatic orders is a compliance step as well as a technical one — it must happen inside the broker's approved setup.</div>
+<h2>The parts of a trading system</h2>
     <ul>
       <li><b>Data:</b> clean, timely candles. Watch for missing or broken candles (especially at the open and close).</li>
       <li><b>Signal engine:</b> the exact rules, identical to the tested version.</li>
@@ -90,7 +95,8 @@
       <li><b>Logging:</b> every signal, order and fill saved, so live results can be compared with tests.</li>
       <li><b>Monitoring:</b> a daily health message: did the system run, did it get data, did anything fail?</li>
     </ul>
-    <h2>Common ways automated systems fail</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The two components most often missing are the risk module and the logging. Without a kill switch and a daily loss limit there is no bound on a bug's cost, and without logs you cannot compare live behaviour against the test, which is the only way to notice the system drifting from its rules.</div>
+<h2>Common ways automated systems fail</h2>
     <ul>
       <li>Running a slightly different rule live than in the test.</li>
       <li>Duplicate orders after a network retry.</li>
@@ -99,7 +105,8 @@
       <li>No loss limit, so a bug repeats a losing trade many times.</li>
       <li>Credentials (API keys, passwords) leaked in code or shared files.</li>
     </ul>
-    <h2>Good practice</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The fourth line is the one that causes the largest losses because nothing announces it — a stopped system produces no errors, just no trades, and the absence is easy to miss. A daily health message is the specific defence against it, which is why it appears in the component list above.</div>
+<h2>Good practice</h2>
     <ul>
       <li>Keep live rules behind settings that default to off; change one thing at a time and record why.</li>
       <li>Test every change on history and on paper before it touches money.</li>
@@ -107,6 +114,8 @@
       <li>Keep secrets in a secure store, never in code.</li>
       <li>Review the logs every week against the tested numbers.</li>
     </ul>
+        <div class="sec-how"><span class="hl">How to apply</span>The first line is the discipline that keeps changes traceable: one change at a time, with the reason recorded. The third is the rule with no exceptions — logic that increases size after losses turns a normal drawdown into an unrecoverable one, and it is tempting precisely because it improves a backtest.</div>
+
     <div class="keys"><span class="lab">Key points</span>
       <ul>
         <li>Start with alerts; automate orders only after long, correct running.</li>

@@ -47,6 +47,10 @@
     .doc th, .doc td { padding: 7px 8px; }
     .doc td.num, .doc th.num { white-space: nowrap; }
   }
+
+  .sec-how{margin:12px 0 2px;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:0.95rem;line-height:1.6;color:var(--muted)}
+  .sec-how b{color:var(--ink)}
+  .sec-how .hl{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--brand,#0a8c74);margin-bottom:5px}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -83,17 +87,21 @@
     <p>Even with a positive edge, a large enough bet size makes ruin likely, because a bad streak can arrive before the edge shows. Ruin doesn't have to mean zero: a 50% drawdown is "ruin" for most people, because they stop or change strategy.</p>
     <p>Risk of ruin falls dramatically as risk per trade falls. With a decent edge, risking 1% per trade makes a 50% drawdown very unlikely; risking 5% makes it quite likely over a few hundred trades.</p>
     <p class="note">This section has an interactive calculator. <a href="/learn-trading/#legend-3">Open the chapter in the course player</a> to use it.</p>
-    <h2>The Kelly criterion</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The redefinition of ruin in the second sentence is the useful part — the level that ends your participation is the one that matters, and for most people it is well above zero. Decide that number now, in writing, because deciding it during a drawdown is not really deciding.</div>
+<h2>The Kelly criterion</h2>
     <p>Kelly gives the fraction of capital to risk that maximises long-term growth: <b>f = W − (1 − W) ÷ B</b>, where W is the win rate and B is the ratio of average win to average loss.</p>
     <p>Example: W = 0.42, B = 2.4 → f = 0.42 − 0.58 ÷ 2.4 = 0.42 − 0.24 = 0.18, so 18% per trade. That sounds huge, and it is: full Kelly produces gut-wrenching drawdowns (50%+ is normal), and your estimates of W and B are never exact.</p>
     <p>Professionals use <b>half Kelly or less</b>, and in practice cap risk at 1–2% per trade. Betting more than Kelly is worse than betting less: above 2× Kelly, growth turns negative even with an edge.</p>
-    <h2>Practical rules</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>Kelly's output is only as good as W and B, which are estimated from a limited sample — and because the formula is sensitive to them, a slightly optimistic estimate produces a dangerously large size. That is the real reason professionals use a fraction of it, beyond the drawdowns. The last sentence is the asymmetry to remember: underbetting costs growth, overbetting can cost everything.</div>
+<h2>Practical rules</h2>
     <ul>
       <li>Use Kelly to check that your edge is real and to set an upper limit, never as a target.</li>
       <li>If Kelly from your data is close to zero or negative, you don't have an edge: don't trade it.</li>
       <li>Cut size when live results drift below the test.</li>
       <li>Never "bet the account" on a single high-conviction idea.</li>
     </ul>
+        <div class="sec-how"><span class="hl">How to apply</span>The first line is the correct use of the whole chapter — Kelly as a ceiling and a sanity check, never as a target. The second gives you a clean falsification test: if the formula returns something near zero on your own numbers, the data is telling you there is no edge to size.</div>
+
     <div class="keys"><span class="lab">Key points</span>
       <ul>
         <li>Survival first: size so that a bad streak can't end your trading.</li>

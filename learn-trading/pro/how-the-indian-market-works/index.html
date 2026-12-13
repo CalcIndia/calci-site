@@ -47,6 +47,10 @@
     .doc th, .doc td { padding: 7px 8px; }
     .doc td.num, .doc th.num { white-space: nowrap; }
   }
+
+  .sec-how{margin:12px 0 2px;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:0.95rem;line-height:1.6;color:var(--muted)}
+  .sec-how b{color:var(--ink)}
+  .sec-how .hl{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--brand,#0a8c74);margin-bottom:5px}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -87,7 +91,8 @@
       <li><b>Brokers:</b> your access to the exchange; they must collect margins and report positions.</li>
       <li><b>Depositories</b> (NSDL, CDSL): hold your shares electronically.</li>
     </ul>
-    <h2>The trading day (equity and F&O)</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The useful consequence of knowing the chain is knowing who to approach when something goes wrong — broker first, then the exchange or SEBI, as the last section sets out. Note the clearing corporation is why a counterparty failing does not become your problem.</div>
+<h2>The trading day (equity and F&O)</h2>
     <div class="tbl-scroll"><table>
       <thead><tr><th>Time</th><th>What happens</th></tr></thead>
       <tbody>
@@ -98,21 +103,26 @@
         <tr><td>15:40–16:00</td><td>Post-close session for cash stocks at the closing price</td></tr>
       </tbody>
     </table></div>
-    <h2>Settlement</h2>
+    <div class="sec-how"><b>How to read this</b> — The two timings with practical consequences are the pre-open auction, which is where the opening price is discovered rather than traded, and the closing price being an average of the last half hour rather than the last trade. Both change what “the price” means at those moments. Session timings have been revised before, so confirm them with the exchange.</div>
+<h2>Settlement</h2>
     <p>Cash-market equity trades settle on <b>T+1</b>: shares and money move the next working day. F&O profits and losses are settled daily (mark-to-market) and option premiums are paid upfront.</p>
-    <h2>Circuit breakers and price bands</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The asymmetry is the thing to plan around: equity settles the next working day while F&O is settled daily, so an F&O loss needs money in the account today. Option premium being paid upfront means a buyer's maximum loss is already committed at entry.</div>
+<h2>Circuit breakers and price bands</h2>
     <ul>
       <li><b>Index-wide circuit breakers:</b> if Nifty or Sensex moves 10%, 15% or 20% in a day, trading in the whole market halts for a set period (depending on the time of day); at 20% it stops for the rest of the day.</li>
       <li><b>Stock price bands</b> (2%, 5%, 10%, 20%) limit how far many stocks can move in a day; F&O stocks have dynamic bands instead.</li>
       <li>These rules mean extreme days can freeze positions; another reason for small size.</li>
     </ul>
-    <h2>Protecting yourself</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>These are rules, not tendencies, so they produce a hard constraint: at a halt you cannot exit, whatever your stop says. The practical response is size — a position that only survives if you can exit quickly is too large, because the market's rules permit periods when nobody can.</div>
+<h2>Protecting yourself</h2>
     <ul>
       <li>Trade only through SEBI-registered brokers; check the registration.</li>
       <li>Your money is in a client account; brokers must send regular statements. Check them.</li>
       <li>Keep your login, OTP and PIN private. Never let anyone trade "for you" in your account.</li>
       <li>For complaints, use the broker's grievance channel and then SEBI's SCORES portal.</li>
     </ul>
+        <div class="sec-how"><span class="hl">How to apply</span>Each of these is a check you can do this week rather than a principle: read a statement, confirm the registration number, look at the holdings. The line about never letting anyone trade for you is the one that has cost Indian traders the most, and it has no exceptions.</div>
+
     <div class="keys"><span class="lab">Key points</span>
       <ul>
         <li>SEBI regulates; exchanges trade; clearing corporations guarantee settlement.</li>

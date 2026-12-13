@@ -47,6 +47,10 @@
     .doc th, .doc td { padding: 7px 8px; }
     .doc td.num, .doc th.num { white-space: nowrap; }
   }
+
+  .sec-how{margin:12px 0 2px;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:0.95rem;line-height:1.6;color:var(--muted)}
+  .sec-how b{color:var(--ink)}
+  .sec-how .hl{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--brand,#0a8c74);margin-bottom:5px}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -82,24 +86,30 @@
     <h2>Credit spreads</h2>
     <p>Sell an option and buy a further one for protection. <b>Bear call spread:</b> sell a call above the market and buy a higher call. <b>Bull put spread:</b> sell a put below the market and buy a lower put. You receive a net credit. Maximum profit = the credit; maximum loss = strike gap − credit.</p>
     <p>Example: Nifty 25,000. Sell 25,300 call at 40, buy 25,500 call at 15. Credit 25. Max profit 25 points; max loss 200 − 25 = 175 points. You win if Nifty stays below 25,325 at expiry.</p>
-    <h2>Iron condor</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>All four numbers follow from the two premiums, so recompute them on your own chain rather than relying on an example — and note that the maximum loss is the strike gap minus the credit, which is usually several times the credit received. That ratio is the whole risk profile of the structure.</div>
+<h2>Iron condor</h2>
     <p>Combine a bull put spread and a bear call spread: you profit if the market stays inside a range. It suits calm, range-bound conditions with high IV.</p>
-    <h2>The maths of selling</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>Note what “suits high IV” means mechanically: you are paid more for the same strike distance when options are expensive, which is why IV rank matters more here than the absolute premium. The range it needs must be checked against the expected move, not chosen by eye.</div>
+<h2>The maths of selling</h2>
     <ul>
       <li>High win rate, small wins, larger losses: expectancy depends on keeping losses rare and controlled.</li>
       <li>Always know the maximum loss and ensure it is a small part of the account (for example, ≤ 2–3%).</li>
       <li>Take profits early (many sellers close at 50–70% of the maximum credit) to avoid gamma risk near expiry.</li>
       <li>Have an adjustment or exit rule: for example, exit if the market reaches the short strike.</li>
     </ul>
-    <h2>Indian rules that matter for sellers</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The 50–70% profit-taking convention and the ≤2–3% loss cap are practitioner choices, not derived figures — the reasoning behind closing early is that the remaining credit is small relative to the gamma risk of holding into expiry. The fourth line is what makes the plan enforceable, and it has to be written before the position is open.</div>
+<h2>Indian rules that matter for sellers</h2>
     <ul>
       <li>Selling needs margin; defined-risk spreads usually need much less than naked selling.</li>
       <li>On expiry day an additional extreme loss margin (2%) applies to short options, and calendar spreads lose their margin benefit on expiry day.</li>
       <li>Each exchange now offers weekly expiry on only one benchmark index; others are monthly.</li>
       <li>Index derivative contracts have a minimum value of ₹15 lakh at introduction, which is why lot sizes are set where they are.</li>
     </ul>
-    <h2>Calendar and ratio spreads (advanced)</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>Every item here is a current regulatory requirement rather than a market tendency, and all of them have been revised before — the expiry-day margin, the weekly-expiry restriction and the minimum contract value. Confirm them with the exchange before sizing a short position, because a margin change mid-position is a cash problem.</div>
+<h2>Calendar and ratio spreads (advanced)</h2>
     <p>A <b>calendar spread</b> sells a near-expiry option and buys a later one at the same strike, profiting from faster decay of the near option. A <b>ratio spread</b> buys one option and sells two further away; it can be cheap or even a credit, but has open-ended risk beyond the short strikes. Both need careful margin and risk checks, and are best paper-traded first.</p>
+        <div class="sec-how"><span class="hl">How to apply</span>The ratio spread is the one to be careful with: the phrase “open-ended risk beyond the short strikes” means it is not a defined-risk structure despite sitting in this chapter. Work out the worst case explicitly before treating a credit as an advantage.</div>
+
     <div class="keys"><span class="lab">Key points</span>
       <ul>
         <li>Sell premium only in defined-risk structures.</li>

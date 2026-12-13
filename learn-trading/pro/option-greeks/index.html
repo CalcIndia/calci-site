@@ -47,6 +47,10 @@
     .doc th, .doc td { padding: 7px 8px; }
     .doc td.num, .doc th.num { white-space: nowrap; }
   }
+
+  .sec-how{margin:12px 0 2px;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:0.95rem;line-height:1.6;color:var(--muted)}
+  .sec-how b{color:var(--ink)}
+  .sec-how .hl{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--brand,#0a8c74);margin-bottom:5px}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -82,20 +86,26 @@
     <h2>Delta: how much the option moves with the market</h2>
     <p>Delta tells you how many rupees the option gains for each 1-point move in the underlying. An at-the-money option has a delta of about 0.5: Nifty +100, option about +50. Deep in-the-money options approach 1.0; far out-of-the-money options approach 0. Puts have negative delta (they gain when the market falls).</p>
     <p>Delta is also a rough probability: a 0.25-delta option has roughly a 25% chance of finishing in the money at expiry.</p>
-    <h2>Gamma: how fast delta changes</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>Two cautions on the numbers here. The 0.5 for an at-the-money option is an approximation that holds only near the money and drifts as expiry approaches. And the “delta as probability” reading is a by-product of the pricing model, not a measured frequency — it inherits the model's bell-curve assumption, so it understates the chance of large moves.</div>
+<h2>Gamma: how fast delta changes</h2>
     <p>Gamma is the change in delta for a 1-point move. It is highest for at-the-money options close to expiry. High gamma means the option can go from "almost worthless" to "very valuable" in a few minutes, and back again. That is exciting for buyers on expiry day and very dangerous for sellers.</p>
-    <h2>Theta: the daily cost of holding</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The practical consequence for a buyer and a seller is opposite and asymmetric: the buyer's bad case is the premium, the seller's is open-ended over the same move. If you hold short options into the last hours of expiry, gamma is the reason the position can change character faster than you can act on it.</div>
+<h2>Theta: the daily cost of holding</h2>
     <p>Theta is how much value the option loses each day if nothing else changes. For buyers it is a cost; for sellers it is income. Theta is largest for at-the-money options and speeds up in the last days before expiry. A weekly Nifty ATM option can lose a large share of its value on the last day alone.</p>
-    <h2>Vega: sensitivity to expected volatility</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>Theta is quoted per day but does not arrive evenly — it is weighted towards the final days and towards the at-the-money strike, so a figure quoted today understates what the last day costs. Check the number on your own option chain rather than assuming, and compare it with the move you need: if a day's decay is a large share of your target, the trade needs to work quickly.</div>
+<h2>Vega: sensitivity to expected volatility</h2>
     <p>Vega is how much the option price changes when implied volatility (next chapter) moves by 1 percentage point. Options with more time left have more vega. Before big events, IV rises and options get more expensive; after the event, IV falls and options lose value even if the market moved your way (the "IV crush").</p>
     <p class="note">This section has an interactive calculator. <a href="/learn-trading/#pro-18">Open the chapter in the course player</a> to use it.</p>
-    <h2>Using the Greeks in practice</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>Note the unit: vega is per one percentage point of implied volatility, so you need to know how much IV typically moves on your instrument before the figure means anything. The event case is the one that catches buyers — a correct direction can still lose money when the IV that was paid for disappears.</div>
+<h2>Using the Greeks in practice</h2>
     <ul>
       <li>Buying an option for a quick intraday move? You want delta (direction) and can tolerate theta for a few hours.</li>
       <li>Holding for several days? Theta will cost you every day; consider in-the-money options or spreads (chapter 11).</li>
       <li>Buying before an event? Vega is against you after the event.</li>
       <li>Selling options? You collect theta but carry gamma risk, which is largest near expiry.</li>
     </ul>
+        <div class="sec-how"><span class="hl">How to apply</span>The use of this list is to name which Greek your trade is betting on before you place it, since every option position is a bet on at least two at once. If you cannot say which one you expect to pay you, the position is probably taking risk you have not priced.</div>
+
     <div class="keys"><span class="lab">Key points</span>
       <ul>
         <li>Delta = move per 1 point of the market (ATM ≈ 0.5).</li>

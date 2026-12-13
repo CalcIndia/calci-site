@@ -47,6 +47,10 @@
     .doc th, .doc td { padding: 7px 8px; }
     .doc td.num, .doc th.num { white-space: nowrap; }
   }
+
+  .sec-how{margin:12px 0 2px;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:0.95rem;line-height:1.6;color:var(--muted)}
+  .sec-how b{color:var(--ink)}
+  .sec-how .hl{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--brand,#0a8c74);margin-bottom:5px}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -88,7 +92,8 @@
       <li>No calendar-spread margin benefit on expiry day.</li>
       <li>Position limits on index options are monitored during the day, not only at the close.</li>
     </ul>
-    <h2>Retail algo trading framework (from 1 April 2026)</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>Every item here is a regulatory requirement rather than a market observation, and several have been revised since they were introduced — lot sizes in particular change periodically. Confirm the current rules with the exchange before sizing or structuring anything from this list, because a change in margin or contract value alters what a position requires in cash.</div>
+<h2>Retail algo trading framework (from 1 April 2026)</h2>
     <ul>
       <li>Orders through broker APIs must come from a registered app linked to a whitelisted static IP.</li>
       <li>Above a threshold order rate (10 orders per second), the algorithm must be registered with the exchange through the broker.</li>
@@ -96,7 +101,8 @@
       <li>Third-party algo platforms must be empanelled and run within the broker's systems.</li>
       <li>Market orders sent through APIs are converted to orders with price protection.</li>
     </ul>
-    <h2>How trading income is taxed</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>These requirements govern what you may automate and how, so they are a design constraint on any system you build rather than a formality. Note the threshold and the registration path have specific definitions — check the current framework with your broker before connecting anything that places orders.</div>
+<h2>How trading income is taxed</h2>
     <ul>
       <li>Income from F&O is treated as <b>non-speculative business income</b> (under the Income-tax Act, 2025, which replaced the 1961 Act), taxed at your slab rate, not at capital-gains rates.</li>
       <li>Intraday equity (shares bought and sold the same day) is <b>speculative business income</b>, treated separately.</li>
@@ -104,15 +110,19 @@
       <li>Turnover for F&O (for audit purposes) is based on the absolute sum of profits and losses of trades, plus premium on sold options, per ICAI guidance. Tax-audit thresholds depend on turnover and other conditions; check them with a chartered accountant.</li>
       <li>F&O losses can be set off against other income in the same year except salary, and carried forward for 8 years against business income, only if the return is filed on time.</li>
     </ul>
-    <h2>Legal and illegal advice</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>Tax law changes, and the treatment here is summarised rather than complete — confirm every figure and rule with a chartered accountant before filing. The structural points worth knowing in advance are that F&O income is business income taxed at slab rates, and that carrying losses forward depends on filing on time.</div>
+<h2>Legal and illegal advice</h2>
     <ul>
       <li>Only <b>SEBI-registered Research Analysts (RA)</b> and <b>Investment Advisers (RIA)</b> can give buy/sell recommendations or personal advice for a fee. Check registration numbers on SEBI's website.</li>
       <li>Educational content must not use market price data from the last <b>30 days</b> (SEBI rule effective 1 July 2026), and must not suggest future moves of specific securities.</li>
       <li>Be wary of "assured return" schemes, paid tip groups and anyone claiming guaranteed accuracy. They are among the commonest ways traders lose money.</li>
       <li>This course is education only. It does not recommend any trade.</li>
     </ul>
-    <h2>The data</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The first and second lines are the ones that bind this course itself: only SEBI-registered analysts and advisers may make recommendations, and educational material must not use recent price data or suggest where specific securities are going. The verification step is concrete — registration numbers are published, so check them rather than taking a claim on trust.</div>
+<h2>The data</h2>
     <p>SEBI's studies found that about 91% of individual F&O traders made net losses in FY25, with total losses over ₹1 lakh crore, and about 9 in 10 again in FY26. Most losses came from options. These numbers are the most important rule of all: trade small, test everything, and protect your capital.</p>
+        <div class="sec-how"><span class="hl">How to apply</span>These are SEBI's own published figures for individual F&O traders as a population, not a prediction about any person. Their function in this chapter is as the standard against which to judge your own results: an outcome better than the base rate requires evidence proportionate to how unusual it is.</div>
+
     <div class="keys"><span class="lab">Key points</span>
       <ul>
         <li>Know the F&O rules: lot sizes, single weekly expiry per exchange, upfront premium, expiry-day ELM.</li>

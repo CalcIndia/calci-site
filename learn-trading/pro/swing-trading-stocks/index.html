@@ -47,6 +47,10 @@
     .doc th, .doc td { padding: 7px 8px; }
     .doc td.num, .doc th.num { white-space: nowrap; }
   }
+
+  .sec-how{margin:12px 0 2px;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:0.95rem;line-height:1.6;color:var(--muted)}
+  .sec-how b{color:var(--ink)}
+  .sec-how .hl{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--brand,#0a8c74);margin-bottom:5px}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -85,19 +89,25 @@
       <li><b>Pullback in an uptrend:</b> a stock in a clear uptrend (above a rising 50-day average) pulls back for 2–5 days to the 20-day average or a previous breakout level, then turns up.</li>
       <li><b>Relative-strength leader:</b> stocks that rise when the market falls are often the leaders of the next rally.</li>
     </ul>
-    <h2>The tested swing pick (case study)</h2>
-    <p>One tested swing method from our research: a stock in the top 20% by 6-month return, within 1.5% of its 20-day high after a tight 10 days (range under 8%). Entry at the 20-day high; stop at the 10-day low or 2.5 × ATR (whichever is closer, and only if 2–7% away); target 3 × the risk; hold up to 15 trading days; only when Nifty is above its 50-day average. A 3:1 target tested better than 2:1 in every year of the 5-year test.</p>
-    <h2>Position sizing without leverage</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>Each of these needs its conditions written as prices before the trade: where the base's edge is, which average the pullback must hold, what counts as holding up. “Tight range for weeks” and “2–5 days” are descriptions, so convert them into a number you can check the same way every time, or the setup will be whatever the chart suggests that morning.</div>
+<h2>The tested swing pick (case study)</h2>
+    <p>One tested swing method from our research: a stock in the top 20% by 6-month return, within 1.5% of its 20-day high after a tight 10 days (range under 8%). Entry at the 20-day high; stop at the 10-day low or 2.5 × ATR (whichever is closer, and only if 2–7% away); target 3 × the risk; hold up to 15 trading days; only when Nifty is above its 50-day average. The research used a 3:1 target rather than 2:1; a target ratio is a design choice that has to match the exit style, and a comparison on one history does not establish that either ratio is better in general.</p>
+    <div class="sec-how"><span class="hl">How to apply</span>Every number in this method was chosen — the top 20%, 1.5%, 10 days, 8%, 2.5 × ATR, 3 × risk, 15 days, the 50-day average — and a rule with that many settings has many ways to fit the past it was built on. Treat it as an illustration of how a swing rule is specified, not as a rule to run. If you test anything like it, check that it survives at nearby values for each setting, and that the result holds on years you did not use while building it.</div>
+<h2>Position sizing without leverage</h2>
     <p>Risk per trade = shares × (entry − stop). With ₹1,00,000, risking 1% (₹1,000) on a trade with a ₹20 stop distance means 50 shares. Also cap any single stock at around 20–25% of the account so one bad news day can't do serious damage.</p>
-    <h2>Overnight risks</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The cash-market arithmetic is simpler than the option version because the share price moves one for one. The 20–25% single-stock cap is a judgement about concentration, not a derived figure — the logic is that one stock gapping on news should not be able to do serious damage, so set the cap from the worst overnight gap you are willing to absorb.</div>
+<h2>Overnight risks</h2>
     <ul>
       <li>Results, management news, regulatory action and global events can gap a stock past your stop.</li>
       <li>Check the results date before entering; many swing traders avoid holding through results.</li>
       <li>Stock price bands can lock a stock at its limit, preventing exit.</li>
       <li>Use stop-loss orders, but accept that a gap can fill them at worse prices.</li>
     </ul>
-    <h2>Market filter</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The first and third lines together are the real constraint: a stop-loss order does not guarantee a price, and a stock locked at its band cannot be exited at all. That is why swing position size has to assume the stop may be filled well beyond where it sat.</div>
+<h2>Market filter</h2>
     <p>Most stocks follow the market. Swing long setups work much better when Nifty is in an uptrend; in a falling market, even good setups fail more often. A simple filter (Nifty above its 50-day average) removes many bad trades.</p>
+        <div class="sec-how"><span class="hl">How to apply</span>The filter works on the general tendency of stocks to move with the index, which is why it removes trades rather than improving them one by one. Note that any such filter must be chosen before testing — adding a market filter after seeing which trades lost is how a rule gets fitted to its own history.</div>
+
     <div class="keys"><span class="lab">Key points</span>
       <ul>
         <li>Swing = days to weeks on daily charts, usually in the cash market.</li>

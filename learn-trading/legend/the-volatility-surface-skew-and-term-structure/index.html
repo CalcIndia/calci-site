@@ -47,6 +47,10 @@
     .doc th, .doc td { padding: 7px 8px; }
     .doc td.num, .doc th.num { white-space: nowrap; }
   }
+
+  .sec-how{margin:12px 0 2px;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:0.95rem;line-height:1.6;color:var(--muted)}
+  .sec-how b{color:var(--ink)}
+  .sec-how .hl{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--brand,#0a8c74);margin-bottom:5px}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -81,22 +85,27 @@
     <p class="lead">Implied volatility is not one number. Different strikes and different expiries have different IVs. The pattern across strikes (skew) and across time (term structure) reveals what the market fears and when.</p>
     <h2>Skew: puts usually cost more</h2>
     <p>On Nifty, out-of-the-money puts usually have higher IV than out-of-the-money calls at the same distance. This is <b>put skew</b>: the market pays extra for crash protection, because falls tend to be faster and more violent than rises. A chart of IV against strike shows a "smirk" sloping down from low strikes to high strikes.</p>
-    <h2>What skew tells you</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>Skew is an observation about option prices rather than a forecast: it reflects what protection costs, which is set by demand for it. Check the current shape on a live chain rather than assuming — the steepness varies a lot, and it is steepest when fear is already priced.</div>
+<h2>What skew tells you</h2>
     <ul>
       <li>Steepening skew (puts getting relatively more expensive) = rising fear of a fall.</li>
       <li>Flattening skew = complacency, or demand for upside calls (e.g. before expected good news).</li>
       <li>Selling cheap-looking far OTM puts means selling crash insurance; the skew is there because crashes happen.</li>
       <li>Spreads benefit from skew: a bear put spread sells a higher-IV put and buys a slightly lower-IV put.</li>
     </ul>
-    <h2>Term structure</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The third line is the one that costs money if ignored: a far out-of-the-money put looks cheap in rupees and is expensive in implied-volatility terms, and the skew exists because the event it covers happens. The first two readings are inferences about mood, and alternative explanations usually fit.</div>
+<h2>Term structure</h2>
     <p>IV across expiries is the <b>term structure</b>. Normally, longer expiries have slightly higher IV (upward slope). Before a known event, the expiry containing the event has a "bump" of higher IV. In a panic, near-term IV jumps above longer-term IV (inverted structure), which often marks extreme fear.</p>
-    <h2>Using the surface</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The normal upward slope and the event bump are both observable on a live chain, so this is checkable rather than theoretical. The inverted case is worth recognising precisely because it is unusual — near-term IV above longer-term means the market is pricing something imminent.</div>
+<h2>Using the surface</h2>
     <ul>
       <li>Compare a strike's IV with nearby strikes and expiries before buying: is it unusually expensive?</li>
       <li>Calendar spreads trade the term structure: selling a high-IV near expiry against a lower-IV later expiry.</li>
       <li>Watch the event bump: it disappears right after the event (the IV crush).</li>
       <li>These are advanced trades; paper-trade them and check margins first.</li>
     </ul>
+        <div class="sec-how"><span class="hl">How to apply</span>The last line is the operative one — these trades have more moving parts than a single option, and the margin requirement can be the binding constraint rather than the view. Check the margin and the spread on both legs before treating any surface observation as a trade.</div>
+
     <div class="keys"><span class="lab">Key points</span>
       <ul>
         <li>Skew: OTM puts usually have higher IV than OTM calls.</li>

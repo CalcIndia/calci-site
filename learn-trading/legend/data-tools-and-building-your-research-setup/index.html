@@ -47,6 +47,10 @@
     .doc th, .doc td { padding: 7px 8px; }
     .doc td.num, .doc th.num { white-space: nowrap; }
   }
+
+  .sec-how{margin:12px 0 2px;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:0.95rem;line-height:1.6;color:var(--muted)}
+  .sec-how b{color:var(--ink)}
+  .sec-how .hl{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--brand,#0a8c74);margin-bottom:5px}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -86,7 +90,8 @@
       <li>Charting platforms offer historical intraday data and replay modes.</li>
       <li>For research, always note where each data set came from and when it was downloaded.</li>
     </ul>
-    <h2>Data problems that create fake results</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The last line is the habit that makes research reproducible: note the source and the download date, because vendors revise history and your result changes with it. Note also that broker API access now sits inside the retail algo framework, so what you can automate is a compliance question as well as a technical one.</div>
+<h2>Data problems that create fake results</h2>
     <ul>
       <li>Missing candles or broken candles at the open and close (we found broken last candles in one data set and had to clean them).</li>
       <li>Adjustments: stock splits, bonuses and dividends must be adjusted, or charts show false crashes.</li>
@@ -94,7 +99,8 @@
       <li>Rolled futures: continuous futures charts join contracts; the joins can create false jumps.</li>
       <li>Time zones and holidays: misaligned timestamps between data sets (for example, index vs VIX).</li>
     </ul>
-    <h2>A simple research toolkit</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>Each of these produces a result that looks like an edge, which is why they matter more than ordinary bugs. The adjustment problem is the easiest to check — look up a known split date and see whether the chart shows a crash — and the continuous-futures joins are the easiest to forget.</div>
+<h2>A simple research toolkit</h2>
     <ul>
       <li>A spreadsheet for manual tests and journals.</li>
       <li>A programming language such as Python (with pandas) for larger tests.</li>
@@ -102,7 +108,8 @@
       <li>Version control (dated file names or a repository) so every test can be reproduced.</li>
       <li>A research log of every idea tested, including failures.</li>
     </ul>
-    <h2>Good research habits</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The item doing the most work is version control, in whatever form: dated files are enough, as long as a result can be traced to the exact rules and data that produced it. Without that, you cannot tell a genuine improvement from a changed input.</div>
+<h2>Good research habits</h2>
     <ul>
       <li>Write the rules before touching the data.</li>
       <li>Keep a hold-out period you never look at until the end.</li>
@@ -110,6 +117,8 @@
       <li>Plot the trades on charts and check a sample by eye: does the code do what the rules say?</li>
       <li>Store results with the date, data version and rule version.</li>
     </ul>
+        <div class="sec-how"><span class="hl">How to apply</span>The first and last lines together are what separate research from searching. Writing the rules before touching the data is the only protection against fitting them to it, and the eye-check on a sample of trades is the only reliable way to catch code that does something other than what the rules say.</div>
+
     <div class="keys"><span class="lab">Key points</span>
       <ul>
         <li>Know where your data comes from; clean it before testing.</li>

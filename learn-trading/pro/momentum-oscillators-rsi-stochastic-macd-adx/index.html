@@ -47,6 +47,10 @@
     .doc th, .doc td { padding: 7px 8px; }
     .doc td.num, .doc th.num { white-space: nowrap; }
   }
+
+  .sec-how{margin:12px 0 2px;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:0.95rem;line-height:1.6;color:var(--muted)}
+  .sec-how b{color:var(--ink)}
+  .sec-how .hl{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--brand,#0a8c74);margin-bottom:5px}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -85,11 +89,14 @@
       <li>Crossing 60 or 40 (as in the tested RSI 60/40 rule) catches a shift in momentum early.</li>
       <li><b>Divergence:</b> price makes a higher high but RSI makes a lower high. Momentum is fading. Divergence is a warning, not a timing signal; trends can continue for a long time.</li>
     </ul>
-    <h2>Stochastic</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The 70/30 levels came from the indicator's original publication, which is the only reason they are standard — and the 40–80 and 20–60 bands in this list are the honest correction, because in a trend the indicator simply does not reach the textbook levels. Establish the band from the last few weeks of the instrument you trade before using any level as a signal.</div>
+<h2>Stochastic</h2>
     <p>Stochastic shows where the close sits within the recent high-low range (0 = at the low, 100 = at the high). Readings above 80 or below 20 show price is at the edge of its range. It works best in ranges; in strong trends it stays "overbought" for a long time.</p>
-    <h2>MACD histogram</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>80 and 20 here are again conventions from the indicator's original form. The second sentence is the one that costs money if ignored: in a trend the reading can sit at the extreme for days, so “at the edge of its range” is a description, not a reason to trade against the move.</div>
+<h2>MACD histogram</h2>
     <p>The MACD histogram shows the gap between the MACD line and its signal line. Bars growing taller = momentum strengthening; bars shrinking = momentum fading, often before the lines cross. Many traders watch the histogram turning as an early warning.</p>
-    <h2>ADX: is there a trend at all?</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>Note what the histogram is: the gap between two averages of averages, so it is two steps removed from price and the “early warning” is early only relative to the crossover, not to price. Judge it on the direction of several bars, not one, since single-bar changes flip constantly.</div>
+<h2>ADX: is there a trend at all?</h2>
     <p>ADX measures trend <b>strength</b>, not direction. Below about 20: weak or no trend (range tools work better). Above about 25 and rising: a trending market (trend tools work better). Pros often use ADX to decide <b>which</b> type of strategy to apply.</p>
     <div class="tbl-scroll"><table>
       <thead><tr><th>Tool</th><th>Question it answers</th><th>Best in</th></tr></thead>
@@ -100,8 +107,11 @@
         <tr><td>ADX</td><td>Is there a trend at all?</td><td>Choosing the strategy type</td></tr>
       </tbody>
     </table></div>
-    <h2>Avoid indicator overload</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>Where 20 and 25 come from: they are the levels suggested when the indicator was published in 1978, not values measured on Indian indices — note the word “about”, and that there is a deliberate gap between them so the reading is not flipping across a single line. Check what the indicator typically reads on your instrument before trusting either number, and treat it as choosing which toolkit to use rather than as a signal.</div>
+<h2>Avoid indicator overload</h2>
     <p>RSI, stochastic and MACD are all built from the same closing prices, so using all three is like asking the same question three times. Pick one momentum tool and one trend-strength tool, learn them deeply, and test any rule you build from them.</p>
+        <div class="sec-how"><span class="hl">How to apply</span>This is worth taking literally — the three named tools are all transformations of closing prices, so their agreement carries almost no extra information. A quick way to see it on your own chart: when they disagree, note how often it is at a turning point rather than in the middle of a move.</div>
+
     <div class="keys"><span class="lab">Key points</span>
       <ul>
         <li>RSI ranges shift with the trend; divergence is a warning, not a signal.</li>

@@ -47,6 +47,10 @@
     .doc th, .doc td { padding: 7px 8px; }
     .doc td.num, .doc th.num { white-space: nowrap; }
   }
+
+  .sec-how{margin:12px 0 2px;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:0.95rem;line-height:1.6;color:var(--muted)}
+  .sec-how b{color:var(--ink)}
+  .sec-how .hl{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--brand,#0a8c74);margin-bottom:5px}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -81,24 +85,30 @@
     <p class="lead">Expiry days in India have their own personality: fast decay, sudden swings and "pinning" near big strikes. Part of the reason is how option sellers and market makers hedge their books. Understanding this helps you avoid the most common expiry-day traps.</p>
     <h2>Hedging flows in plain words</h2>
     <p>Market makers who sell options usually hedge with futures to stay neutral. If they are short calls and the market rises, their position loses, so they buy futures to hedge, which can push the market up further. If they are long options, their hedging works the other way: they sell into rises and buy into falls, calming the market. Which effect dominates depends on who holds what, which you can only estimate.</p>
-    <h2>Pinning</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The honest limit is in the last sentence: the direction of the effect depends on who holds what, and that is not something retail data shows. Treat hedging-flow explanations as one possible account of a move rather than a mechanism you can trade, since the same price action is consistent with the opposite positioning.</div>
+<h2>Pinning</h2>
     <p>Near expiry, very large open interest at a strike (often a round number) can coincide with price drifting towards that strike and staying near it, because hedging flows on both sides tend to push price back. It is a tendency, not a law; strong news or flows break it easily.</p>
-    <h2>Expiry-day dynamics</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The second sentence is the operative one — a tendency, not a law. Note that the strike with the largest open interest is visible, but whether the holders are hedged elsewhere is not, so the condition the explanation rests on cannot be verified from your screen.</div>
+<h2>Expiry-day dynamics</h2>
     <ul>
       <li>ATM options lose value very quickly through the day (theta), then can explode in the last hour if price moves (gamma).</li>
       <li>Premiums that look tiny (₹2–5) are tempting but usually expire worthless.</li>
       <li>Sharp late-day moves can happen as positions are closed or hedged.</li>
       <li>SEBI's rules add extra margin (2% ELM) for short options on expiry day and remove the calendar-spread margin benefit, which changed expiry-day behaviour.</li>
     </ul>
-    <h2>A regulatory case to know</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The first line describes the trap in expiry-day option buying: the same gamma that makes a cheap option explode is what makes it expire worthless most of the time, and both follow from the same arithmetic. The margin rules in the last line are current requirements that have changed before and need checking.</div>
+<h2>A regulatory case to know</h2>
     <p>In July 2025, SEBI passed an interim order against a large global trading firm (Jane Street), alleging that it manipulated index levels on certain expiry days by trading large amounts in the cash and futures markets while holding big option positions, and impounded several thousand crore rupees of alleged gains. Whatever the final outcome, it shows that expiry-day prices can be driven by very large players, and that retail option buyers on expiry are often on the other side of sophisticated flows.</p>
-    <h2>Practical expiry rules</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>This is an interim regulatory order, so the allegations in it were not final findings when this was written — check the current status before drawing conclusions about the firm. The transferable point is the structural one: expiry-day prices can be influenced by participants far larger than you, which is an argument about size rather than about any particular firm.</div>
+<h2>Practical expiry rules</h2>
     <ul>
       <li>Trade expiry days only with a specific, tested plan and small size.</li>
       <li>Avoid buying cheap far OTM options "for a jackpot".</li>
       <li>Avoid holding short options into the last hour without protection.</li>
       <li>Respect the clock: a move that starts at 2:45 PM can be large and fast.</li>
     </ul>
+        <div class="sec-how"><span class="hl">How to apply</span>The second line is the most commonly ignored: a very cheap far out-of-the-money option is cheap because it almost always expires worthless, which the premium correctly reflects. The first line is the enforceable one — a tested plan and small size, decided before the day begins.</div>
+
     <div class="keys"><span class="lab">Key points</span>
       <ul>
         <li>Option sellers' hedging can amplify or dampen moves.</li>

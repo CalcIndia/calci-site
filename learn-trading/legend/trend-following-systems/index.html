@@ -47,6 +47,10 @@
     .doc th, .doc td { padding: 7px 8px; }
     .doc td.num, .doc th.num { white-space: nowrap; }
   }
+
+  .sec-how{margin:12px 0 2px;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:0.95rem;line-height:1.6;color:var(--muted)}
+  .sec-how b{color:var(--ink)}
+  .sec-how .hl{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--brand,#0a8c74);margin-bottom:5px}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -81,22 +85,27 @@
     <p class="lead">Trend following is one of the oldest and best-documented trading approaches in the world. It accepts many small losses to catch a few large trends. It is simple to describe, hard to stick with, and it rewards patience more than intelligence.</p>
     <h2>The core idea</h2>
     <p>Markets sometimes move far in one direction for longer than anyone expects (because of slow-moving news, policy changes, crowd behaviour). Trend followers don't predict these moves; they enter after a move has started and stay in until it ends, cutting losers quickly. Results are typically: win rate 30–45%, average win several times the average loss, long flat periods and occasional large gains.</p>
-    <h2>Classic systems</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The quoted profile — low win rate, large average win, long flat periods — is a description of what this style of exit produces, not a performance expectation. Note the three come as a package: you cannot keep the large winners without accepting the frequent small losses and the flat stretches, because they are the same rule seen from different angles.</div>
+<h2>Classic systems</h2>
     <ul>
       <li><b>Breakout (Donchian channel):</b> buy when price closes above the highest high of the last N days (e.g. 20 or 55); exit below the lowest low of a shorter period (e.g. 10 or 20). This is the core of the famous "Turtle" rules.</li>
       <li><b>Moving-average trend:</b> long when a fast average is above a slow one (e.g. 50 and 200 days); flat or short otherwise.</li>
       <li><b>Time-series momentum:</b> long if the last 12-month return is positive, short or flat if negative.</li>
       <li>Position size by volatility (ATR) so each market risks the same amount.</li>
     </ul>
-    <h2>The intraday version</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The lookbacks here (20, 55, 10, 50, 200, 12 months) are the published settings of well-known systems, which is why they are quoted — not because those values are optimal. A breakout rule that works at 20 days and fails at 15 and 25 is fitted; check the neighbourhood before trusting any of them.</div>
+<h2>The intraday version</h2>
     <p>The tested Trend follow rule in the Amateur and Pro levels is a short-term cousin: it enters when Nifty and Bank Nifty break to new day highs together (or when the afternoon trend is strong), with a small stop and an exit at 15:15. It showed the classic trend-following profile: about 42% winners, profits in 12 of 12 years in the long test, and long flat stretches.</p>
-    <h2>Why it's hard to follow</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>Read this as the result of one test on one history: the profile it showed is a property of that period, and nothing here indicates what the rule would do next. The transferable part is the shape — a low win rate with long flat stretches is what this exit style produces, and recognising that is what makes it possible to follow.</div>
+<h2>Why it's hard to follow</h2>
     <ul>
       <li>Most trades lose; streaks of 8–10 losses are normal.</li>
       <li>The biggest gains come from a few trades you cannot predict; missing them ruins the result.</li>
       <li>Long flat or losing periods (months) test patience.</li>
       <li>Diversifying across many markets (indices, commodities, currencies) is what makes professional trend following work; one market alone is lumpy.</li>
     </ul>
+        <div class="sec-how"><span class="hl">How to apply</span>The second line is the one that defeats most people who try this style: the result depends on a few trades you cannot identify in advance, so skipping signals that look poor removes the ones that pay. The last line is the honest limit — the professional version diversifies across many markets, which a single-market retail trader cannot replicate.</div>
+
     <div class="keys"><span class="lab">Key points</span>
       <ul>
         <li>Trend following: small losses, few large wins, long flat periods.</li>

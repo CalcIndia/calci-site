@@ -47,6 +47,10 @@
     .doc th, .doc td { padding: 7px 8px; }
     .doc td.num, .doc th.num { white-space: nowrap; }
   }
+
+  .sec-how{margin:12px 0 2px;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:0.95rem;line-height:1.6;color:var(--muted)}
+  .sec-how b{color:var(--ink)}
+  .sec-how .hl{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--brand,#0a8c74);margin-bottom:5px}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -81,19 +85,25 @@
     <p class="lead">Most traders bet on direction. Volatility traders bet on the size of the move instead. To do this well you need to compare implied volatility (what options charge) with the movement that actually happens.</p>
     <h2>Long straddle: betting on a big move</h2>
     <p>Buy a call and a put at the same strike (at the money). You profit if the market moves far enough in either direction to cover both premiums. Example: Nifty 25,000, 25,000 call 120 + 25,000 put 115 = 235. Breakevens at expiry: 24,765 and 25,235. Inside that band, you lose; the maximum loss is 235 if Nifty ends exactly at 25,000.</p>
-    <h2>Long strangle</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>Compute the breakevens before entering, since they are simply the strike plus and minus the total premium — and compare that required move against the expected move from the IV formula in the Pro chapter. If the breakevens sit outside the expected move, the structure needs an unusually large day to pay.</div>
+<h2>Long strangle</h2>
     <p>Buy an out-of-the-money call and an out-of-the-money put. Cheaper than a straddle, but needs a bigger move. Popular before events, but remember the IV crush: if the event move is smaller than what options priced in, both legs lose.</p>
-    <h2>Short straddle and strangle: selling volatility</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The IV-crush point is the one that decides most event trades of this kind: the premium already contains the market's expectation, so a move merely as large as expected is not enough. Compare the structure's breakeven width with what the instrument actually did on similar past events before paying for it.</div>
+<h2>Short straddle and strangle: selling volatility</h2>
     <p>Selling the same structures collects both premiums and profits if the market stays inside the breakevens. Because implied volatility is usually a little higher than realised volatility, sellers win often. But the loss is unlimited, and fat tails mean the rare big moves can wipe out many months of gains. Never sell naked straddles or strangles without a defined-risk version or strict stop rules (next chapter).</p>
-    <h2>Is volatility cheap or expensive?</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The asymmetry in this section is the important part: “sellers win often” and “the loss is unlimited” are both true, and the first is what makes the second dangerous, because a long run of wins is exactly what encourages larger size. The volatility premium is real over long periods and is compensation for crash risk, not a yield.</div>
+<h2>Is volatility cheap or expensive?</h2>
     <ul>
       <li>Compare IV with recent realised volatility: IV far above realised = options expensive; IV below = cheap.</li>
       <li><b>IV rank:</b> where today's IV sits within its range over the last year (0 = lowest, 100 = highest).</li>
       <li>Compare the event's expected move (from the straddle price) with how much the market moved on similar past events.</li>
       <li>Buy volatility when it is cheap and a catalyst is ahead; sell it when it is expensive and you can cap the risk.</li>
     </ul>
-    <h2>The volatility risk premium</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>IV rank in the second line is what makes “high” or “low” meaningful, since the absolute number means nothing without the instrument's own range. The third line is the most concrete check available: the straddle price tells you the move being priced, and past events tell you what actually happened.</div>
+<h2>The volatility risk premium</h2>
     <p>Over long periods, option sellers have earned a small premium because buyers pay for protection. It is real, but it is compensation for taking crash risk. It comes in small amounts and leaves in large ones. Legends size volatility-selling trades so that the worst historical day is survivable.</p>
+        <div class="sec-how"><span class="hl">How to apply</span>The second sentence is the correct way to hold this: a premium earned for taking crash risk is not a mispricing. The phrasing in the third sentence — small amounts in, large amounts out — is the shape to size against, which is why the last line sets the worst historical day as the test.</div>
+
     <div class="keys"><span class="lab">Key points</span>
       <ul>
         <li>Straddle/strangle bet on the size of the move, not the direction.</li>

@@ -47,6 +47,10 @@
     .doc th, .doc td { padding: 7px 8px; }
     .doc td.num, .doc th.num { white-space: nowrap; }
   }
+
+  .sec-how{margin:12px 0 2px;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:0.95rem;line-height:1.6;color:var(--muted)}
+  .sec-how b{color:var(--ink)}
+  .sec-how .hl{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--brand,#0a8c74);margin-bottom:5px}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -88,7 +92,8 @@
       <li>Add realistic charges and 1–2 points of slippage per side.</li>
       <li>Only after finishing, calculate win rate, average win/loss, expectancy, profit factor and max drawdown.</li>
     </ul>
-    <h2>Spreadsheet columns</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The two steps that do the real work are hiding the future and writing the rules first. A replay mode enforces the first mechanically, which is why it is worth using over scrolling a chart — the eye cannot unsee what is to the right of the candle.</div>
+<h2>Spreadsheet columns</h2>
     <div class="tbl-scroll"><table>
       <thead><tr><th>Column</th><th>Example</th></tr></thead>
       <tbody>
@@ -105,21 +110,26 @@
         <tr><td>Net R</td><td>+2.0</td></tr>
       </tbody>
     </table></div>
-    <h2>Avoiding self-deception</h2>
+    <div class="sec-how"><b>How to read this</b> — The two columns that are usually missing from home-made journals are the exit reason and the charges in R. Without the first you cannot tell which exit rule is paying; without the second every result is overstated.</div>
+<h2>Avoiding self-deception</h2>
     <ul>
       <li>Don't peek ahead: decide each signal before revealing the next candles.</li>
       <li>Don't skip "ugly" signals; take every one the rules give.</li>
       <li>Don't change rules halfway; if you want a change, start a new test.</li>
       <li>Get a second person to check a sample of your trades against the rules if possible.</li>
     </ul>
-    <h2>Paper trading properly</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The third line is the one that quietly invalidates tests: changing a rule halfway means the result belongs to no single rule. Start a new sheet instead, and keep the old one — the count of versions you tried is itself information about how much to trust the best of them.</div>
+<h2>Paper trading properly</h2>
     <p>Paper trading tests whether you can execute the rules in real time, with real emotions and real prices. Record the price available at the signal time (not a better one), take every signal, and keep the same journal you would use with money. Twenty trades is a minimum; compare the paper results with the backtest. If they differ a lot, find out why before going live.</p>
-    <h2>From paper to money</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The discipline that makes paper trading informative is taking every signal, including the ones you would have talked yourself out of. Note what this stage can and cannot test: it tests execution and data, not the edge, since twenty trades cannot distinguish a small edge from luck.</div>
+<h2>From paper to money</h2>
     <ul>
       <li>Start with the smallest possible size (1 lot or a few shares).</li>
       <li>Keep the journal identical.</li>
       <li>Increase size only after a meaningful number of live trades confirms the edge.</li>
     </ul>
+        <div class="sec-how"><span class="hl">How to apply</span>The point of starting at minimum size is that behaviour changes with money at risk in ways paper trading cannot reveal. “A meaningful number of live trades” means a sample large enough that a good run does not explain it — the Legend statistics chapter gives the arithmetic for deciding what that is.</div>
+
     <div class="keys"><span class="lab">Key points</span>
       <ul>
         <li>Manual backtests: exact rules, no peeking, every signal, realistic costs.</li>

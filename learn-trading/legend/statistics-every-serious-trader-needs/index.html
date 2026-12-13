@@ -47,6 +47,10 @@
     .doc th, .doc td { padding: 7px 8px; }
     .doc td.num, .doc th.num { white-space: nowrap; }
   }
+
+  .sec-how{margin:12px 0 2px;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:0.95rem;line-height:1.6;color:var(--muted)}
+  .sec-how b{color:var(--ink)}
+  .sec-how .hl{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--brand,#0a8c74);margin-bottom:5px}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -81,19 +85,24 @@
     <p class="lead">You don't need a degree in statistics, but you do need a handful of ideas to judge whether results are real or luck: averages and spread, sample size, standard error and correlation.</p>
     <h2>Average and spread</h2>
     <p>The <b>mean</b> is the average result per trade; the <b>median</b> is the middle result. Trading results are skewed (a few big winners), so the mean is often well above the median. The <b>standard deviation</b> measures how spread out the results are. A strategy with average +0.2R and standard deviation 1.5R is very noisy: individual trades tell you almost nothing.</p>
-    <h2>Is the edge real? The standard error</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The gap between mean and median is itself informative: a mean well above the median means the average is being carried by a few trades, so losing those few would change the picture entirely. Compute both on your own records, and look at the largest single winner next to them.</div>
+<h2>Is the edge real? The standard error</h2>
     <p>The uncertainty of an average shrinks with the square root of the number of trades: <b>standard error = standard deviation ÷ √N</b>. With SD 1.5R and 100 trades, SE = 0.15R. An average of +0.2R is then only about 1.3 standard errors above zero, which happens by luck fairly often. With 400 trades, SE = 0.075R and +0.2R is about 2.7 SE above zero: much more convincing.</p>
     <p>A rough rule: an average result about 2 or more standard errors above zero (a t-statistic above 2) is worth taking seriously, and even more is needed if you tested many ideas before picking this one.</p>
     <p class="note">This section has an interactive calculator. <a href="/learn-trading/#legend-2">Open the chapter in the course player</a> to use it.</p>
-    <h2>Correlation</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>Where the t-above-2 rule comes from: 2 standard errors is roughly the conventional 5% significance level in statistics, imported into trading research as a rough bar. The caveat in the last sentence matters more than the number — the bar applies to one pre-specified test, and if you tried forty variants before choosing this one, the conventional threshold no longer means what it says.</div>
+<h2>Correlation</h2>
     <p>Correlation (from −1 to +1) measures how two series move together. Nifty and Bank Nifty have high positive correlation, so trading both doubles exposure rather than diversifying. Correlations change: in crashes, most assets become highly correlated at exactly the wrong time.</p>
-    <h2>Common statistical traps</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>Correlation is estimated over a chosen window, so quoting one without the period is meaningless — and the last sentence is why it cannot be relied on when it matters: correlations computed in calm periods do not describe crises. Check the correlation of anything you intend to hold together over a falling period, not over the whole history.</div>
+<h2>Common statistical traps</h2>
     <ul>
       <li>Small samples: 20 trades can't show a small edge.</li>
       <li>Averages hiding disasters: a good average with one −20R trade is a dangerous strategy.</li>
       <li>Survivorship: you only hear about traders who succeeded.</li>
       <li>Regression to the mean: an unusually good month is often followed by an ordinary one; don't scale up because of it.</li>
     </ul>
+        <div class="sec-how"><span class="hl">How to apply</span>The fourth trap has a practical form worth watching for in yourself: an unusually good month invites larger size, which arrives just as results return to normal. The defence is to let size follow a written rule rather than recent results.</div>
+
     <div class="keys"><span class="lab">Key points</span>
       <ul>
         <li>Mean vs median; trading results are skewed.</li>

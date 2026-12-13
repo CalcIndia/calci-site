@@ -47,6 +47,10 @@
     .doc th, .doc td { padding: 7px 8px; }
     .doc td.num, .doc th.num { white-space: nowrap; }
   }
+
+  .sec-how{margin:12px 0 2px;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:0.95rem;line-height:1.6;color:var(--muted)}
+  .sec-how b{color:var(--ink)}
+  .sec-how .hl{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--brand,#0a8c74);margin-bottom:5px}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5003275200488979" crossorigin="anonymous"></script>
 </head>
@@ -81,11 +85,14 @@
     <p class="lead">Fixed 1% risk per trade is a great start. Professionals go further: they size every position so that each one contributes a planned amount of volatility, and they adjust the whole book as markets get calmer or wilder.</p>
     <h2>Volatility-based sizing</h2>
     <p>Position size = (account × risk %) ÷ (ATR × multiple × point value). On a calm day with ATR 15, you can hold more lots than on a wild day with ATR 40, while the expected rupee swing stays similar. This is what makes trend-following systems comparable across markets as different as Nifty and crude.</p>
-    <h2>Volatility targeting the whole account</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The formula's effect is counter-intuitive and deliberate: it cuts size exactly when daily moves are largest, so the rupee swing stays roughly constant. Note it needs the ATR of the timeframe you trade and the correct point value — those two inputs are where the arithmetic usually goes wrong.</div>
+<h2>Volatility targeting the whole account</h2>
     <p>Decide a target annual volatility for the account (say 10–15%). If recent realised volatility of the portfolio rises above target, reduce all positions proportionally; if it falls below, increase them (within limits). This tends to cut exposure during turbulent periods, which is often when the worst losses happen.</p>
-    <h2>Risk parity across strategies</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>The 10–15% target is a choice about how much variability you want, not a derived figure. Note the mechanism's known weakness: it measures recent realised volatility, so it reduces exposure after turbulence has begun rather than before, and it increases exposure during calm periods that can end abruptly.</div>
+<h2>Risk parity across strategies</h2>
     <p>Instead of giving each strategy equal money, give each one equal <b>risk</b>. A volatile option-buying strategy gets less capital than a calm swing strategy, so neither dominates the account's ups and downs. Correlations matter too: two strategies that move together should share one risk budget.</p>
-    <h2>Caps and floors</h2>
+    <div class="sec-how"><span class="hl">How to apply</span>This is the same equal-risk principle as the portfolio chapter, applied to capital allocation. The last sentence is the condition that makes it work — two strategies that move together need one shared risk budget, or the account is more concentrated than the allocation suggests.</div>
+<h2>Caps and floors</h2>
     <ul>
       <li>Maximum lots per instrument, whatever the formula says.</li>
       <li>Maximum total open risk (e.g. 3% of the account at stops).</li>
@@ -94,6 +101,8 @@
       <li>Never increase size to recover losses.</li>
     </ul>
     <p class="note">This section has an interactive calculator. <a href="/learn-trading/#legend-23">Open the chapter in the course player</a> to use it.</p>
+        <div class="sec-how"><span class="hl">How to apply</span>The caps exist because every sizing formula can return a number larger than judgement would allow, usually when volatility is unusually low. The last two lines are a pair: reducing size after a drawdown threshold is a rule, and never increasing size to recover is the rule that makes the first one survivable.</div>
+
     <div class="keys"><span class="lab">Key points</span>
       <ul>
         <li>Size by volatility so each position risks similar rupees.</li>
